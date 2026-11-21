@@ -40,43 +40,24 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Echo en nagalm",
-        "hint": "Het oor heeft ongeveer 0,1 seconde nodig tussen twee geluiden om ze van elkaar te onderscheiden: de muur moet meer dan 17 meter verderop staan om een echo te kunnen horen.",
-        "clap": "Klap",
-        "noAudio": "Uw browser kan geen geluid afspelen.",
-        "note": "Geluid en golven in werkelijke tijd",
-        "distance": "Afstand tot de muur",
-        "delay": "Echovertraging",
-        "heard": "Wat u hoort",
-        "echo": "Echo: twee geluiden",
-        "reverb": "Nagalm: een langer geluid",
-        "person": "U",
-        "wall": "muur",
-        "timeAxis": "tijd (ms)",
-        "fusion": "samengesmolten door het oor",
-        "direct": "Klap",
-        "reflected": "echo",
-        "canvasLabel": "Een persoon voor een muur, en een tijdlijn met het applaus en de echo ervan."
-    },
-    "fr": {
-        "_name": "Écho et réverbération",
-        "hint": "L'oreille a besoin d'environ 0,1 s entre deux sons pour les distinguer : le mur doit être à plus de 17 m pour entendre un écho",
-        "clap": "Taper dans les mains",
-        "noAudio": "Votre navigateur ne peut pas jouer de son",
-        "note": "Son et onde en temps réel",
-        "distance": "Distance au mur",
-        "delay": "Retard de l'écho",
-        "heard": "Ce que vous entendez",
-        "echo": "Écho : deux sons",
-        "reverb": "Réverbération : un son plus long",
-        "person": "vous",
-        "wall": "mur",
-        "timeAxis": "temps (ms)",
-        "fusion": "fusionnés par l'oreille",
-        "direct": "claquement",
-        "reflected": "écho",
-        "canvasLabel": "Une personne devant un mur, et une ligne de temps avec le claquement et son écho."
+    "es": {
+        "_name": "Eco y reverberación",
+        "hint": "El oído necesita unos 0,1 s entre dos sonidos para distinguirlos: la pared debe estar a más de 17 m para oír eco",
+        "clap": "Dar una palmada",
+        "noAudio": "Tu navegador no puede reproducir sonido",
+        "note": "Sonido y onda en tiempo real",
+        "distance": "Distancia a la pared",
+        "delay": "Retraso del eco",
+        "heard": "Lo que oyes",
+        "echo": "Eco: dos sonidos",
+        "reverb": "Reverberación: un sonido más largo",
+        "person": "tú",
+        "wall": "pared",
+        "timeAxis": "tiempo (ms)",
+        "fusion": "el oído los une",
+        "direct": "palmada",
+        "reflected": "eco",
+        "canvasLabel": "Una persona frente a una pared y una línea de tiempo con la palmada y su eco."
     },
     "eu": {
         "_name": "Oihartzuna eta erreberberazioa",
@@ -116,12 +97,47 @@ var messages = /* I18N_START */ {
         "reflected": "ozvena",
         "canvasLabel": "Človek pred stenou a časová os s tlesknutím a jeho ozvenou."
     },
+    "fr": {
+        "_name": "Écho et réverbération",
+        "hint": "L'oreille a besoin d'environ 0,1 s entre deux sons pour les distinguer : le mur doit être à plus de 17 m pour entendre un écho",
+        "clap": "Taper dans les mains",
+        "noAudio": "Votre navigateur ne peut pas jouer de son",
+        "note": "Son et onde en temps réel",
+        "distance": "Distance au mur",
+        "delay": "Retard de l'écho",
+        "heard": "Ce que vous entendez",
+        "echo": "Écho : deux sons",
+        "reverb": "Réverbération : un son plus long",
+        "person": "vous",
+        "wall": "mur",
+        "timeAxis": "temps (ms)",
+        "fusion": "fusionnés par l'oreille",
+        "direct": "claquement",
+        "reflected": "écho",
+        "canvasLabel": "Une personne devant un mur, et une ligne de temps avec le claquement et son écho."
+    },
+    "nl": {
+        "_name": "Echo en nagalm",
+        "hint": "Het oor heeft ongeveer 0,1 seconde nodig tussen twee geluiden om ze van elkaar te onderscheiden: de muur moet meer dan 17 meter verderop staan om een echo te kunnen horen.",
+        "clap": "Klap",
+        "noAudio": "Uw browser kan geen geluid afspelen.",
+        "note": "Geluid en golven in werkelijke tijd",
+        "distance": "Afstand tot de muur",
+        "delay": "Echovertraging",
+        "heard": "Wat u hoort",
+        "echo": "Echo: twee geluiden",
+        "reverb": "Nagalm: een langer geluid",
+        "person": "U",
+        "wall": "muur",
+        "timeAxis": "tijd (ms)",
+        "fusion": "samengesmolten door het oor",
+        "direct": "Klap",
+        "reflected": "echo",
+        "canvasLabel": "Een persoon voor een muur, en een tijdlijn met het applaus en de echo ervan."
+    },
     "skr-arab": {
         "person": "تساں",
         "wall": "کندھ"
-    },
-    "lb": {
-        "timeAxis": "Zäit (ms)"
     },
     "en": {
         "_name": "Echo and reverberation",
@@ -142,6 +158,9 @@ var messages = /* I18N_START */ {
         "reflected": "echo",
         "canvasLabel": "A person in front of a wall, and a timeline with the clap and its echo."
     },
+    "lb": {
+        "timeAxis": "Zäit (ms)"
+    },
     "qqq": {
         "_name": "Name of the Echo module",
         "hint": "Instruction text shown in the footer. Explains the 0.1 s / 17 m threshold.",
@@ -160,25 +179,6 @@ var messages = /* I18N_START */ {
         "direct": "Timeline label of the original clap.",
         "reflected": "Timeline label of the reflected sound.",
         "canvasLabel": "Accessible label of the canvas."
-    },
-    "es": {
-        "_name": "Eco y reverberación",
-        "hint": "El oído necesita unos 0,1 s entre dos sonidos para distinguirlos: la pared debe estar a más de 17 m para oír eco",
-        "clap": "Dar una palmada",
-        "noAudio": "Tu navegador no puede reproducir sonido",
-        "note": "Sonido y onda en tiempo real",
-        "distance": "Distancia a la pared",
-        "delay": "Retraso del eco",
-        "heard": "Lo que oyes",
-        "echo": "Eco: dos sonidos",
-        "reverb": "Reverberación: un sonido más largo",
-        "person": "tú",
-        "wall": "pared",
-        "timeAxis": "tiempo (ms)",
-        "fusion": "el oído los une",
-        "direct": "palmada",
-        "reflected": "eco",
-        "canvasLabel": "Una persona frente a una pared y una línea de tiempo con la palmada y su eco."
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

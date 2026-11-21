@@ -21,50 +21,21 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Percentages",
+    "es": {
+        "_name": "Porcentajes",
         "axis_neg": "−100%",
         "axis_pos": "+100%",
         "axis_zero": "0%",
-        "hint": "Sleep de schuifregelaar naar links voor verlies, naar rechts voor winst.",
-        "insight_full_loss": "Een verlies van <strong>100%</strong> brengt de waarde naar <strong>0</strong>. Herstel vanaf nul is <strong>onmogelijk</strong> — elk percentage van 0 is nog steeds 0.",
-        "insight_gain": "Een winst van <strong>+$1%</strong> brengt 100 omhoog naar <strong>$2</strong>. De groene balk bovenaan en de rode balk onderaan zijn even breed — maar de percentages verschillen. Om terug te keren naar 100 is slechts <strong>$3%</strong> nodig, niet −$1%.",
-        "insight_loss": "Een verlies van <strong>$1%</strong> brengt 100 terug naar <strong>$2</strong>. De rode balk bovenaan en de groene balk onderaan bedekken dezelfde fysieke afstand — maar de percentages verschillen omdat ze op verschillende bases worden toegepast. Om te herstellen is <strong>+$3%</strong> nodig, niet +$1%.",
-        "insight_zero": "Geen wijziging toegepast. Sleep de schuifregelaar om te verkennen.",
-        "label_after": "na wijziging",
-        "label_apply": "PAS EEN PROCENTUELE AANPASSING TOE",
-        "label_recovered": "hersteld",
-        "label_scale": "SCHAAL: VOLLEDIGE BREEDTE = 200",
-        "label_start": "begin"
-    },
-    "fr": {
-        "_name": "Pourcentages",
-        "axis_neg": "−100%",
-        "axis_pos": "+100%",
-        "axis_zero": "0%",
-        "hint": "Faites glisser le curseur vers la gauche pour une perte, vers la droite pour un gain.",
-        "insight_full_loss": "Une perte de <strong>100%</strong> ramène la valeur à <strong>0</strong>. La récupération à partir de zéro est <strong>impossible</strong> — n'importe quel pourcentage de 0 est toujours 0.",
-        "insight_gain": "Un gain de <strong>+$1%</strong> porte 100 à <strong>$2</strong>. La barre verte en haut et la barre rouge en bas ont la même largeur — mais les pourcentages diffèrent. Revenir à 100 ne prend que <strong>$3%</strong>, pas −$1%.",
-        "insight_loss": "Une perte de <strong>$1%</strong> ramène 100 à <strong>$2</strong>. La barre rouge en haut et la barre verte en bas couvrent la même distance physique — mais les pourcentages diffèrent car ils s'appliquent à des bases différentes. La récupération nécessite <strong>+$3%</strong>, pas +$1%.",
-        "insight_zero": "Aucun changement appliqué. Faites glisser le curseur pour explorer.",
-        "label_after": "après changement",
-        "label_apply": "APPLIQUER UN CHANGEMENT EN POURCENTAGE",
-        "label_recovered": "récupéré",
-        "label_scale": "ÉCHELLE : LARGEUR TOTALE DE LA BARRE = 200",
-        "label_start": "début"
-    },
-    "tr": {
-        "_name": "Yüzdeler",
-        "axis_neg": "−%100",
-        "axis_pos": "+%100",
-        "axis_zero": "%0",
-        "hint": "Kaydırıcıyı sola kaydırarak değerini azaltın, sağa kaydırarak artırın.",
-        "insight_zero": "Değişiklik uygulanmadı. Keşfetmek için kaydırıcıyı sürükleyin.",
-        "label_after": "değişiklikten sonra",
-        "label_apply": "YÜZDE DEĞİŞİKLİĞİNİ UYGULA",
-        "label_recovered": "düzelmiş",
-        "label_scale": "ÖLÇEK: TAM ÇUBUK GENİŞLİĞİ = 200",
-        "label_start": "başlangıç"
+        "hint": "Arrastra el control deslizante a la izquierda para una pérdida, a la derecha para una ganancia.",
+        "insight_full_loss": "Una pérdida del <strong>100%</strong> lleva el valor a <strong>0</strong>. La recuperación desde cero es <strong>imposible</strong> — cualquier porcentaje de 0 sigue siendo 0.",
+        "insight_gain": "Una ganancia del <strong>+$1%</strong> aumenta 100 a <strong>$2</strong>. La barra verde de arriba y la barra roja de abajo tienen el mismo ancho — pero los porcentajes difieren. Volver a 100 sólo requiere <strong>$3%</strong>, no −$1%.",
+        "insight_loss": "Una pérdida del <strong>$1%</strong> reduce 100 a <strong>$2</strong>. La barra roja de arriba y la barra verde de abajo cubren la misma distancia física, pero los porcentajes difieren porque se aplican a bases diferentes. Para recuperarse se necesita <strong>+$3%</strong>, no +$1%.",
+        "insight_zero": "No se ha aplicado ningún cambio. Arrastra el control para explorar.",
+        "label_after": "después del cambio",
+        "label_apply": "APLICAR UN CAMBIO PORCENTUAL",
+        "label_recovered": "recuperado",
+        "label_scale": "ESCALA: ANCHO TOTAL = 200",
+        "label_start": "inicio"
     },
     "eu": {
         "_name": "Ehunekoak",
@@ -98,6 +69,63 @@ var messages = /* I18N_START */ {
         "label_scale": "MIERKA: PLNÁ ŠÍRKA PRUHU = 200",
         "label_start": "začiatok"
     },
+    "tr": {
+        "_name": "Yüzdeler",
+        "axis_neg": "−%100",
+        "axis_pos": "+%100",
+        "axis_zero": "%0",
+        "hint": "Kaydırıcıyı sola kaydırarak değerini azaltın, sağa kaydırarak artırın.",
+        "insight_zero": "Değişiklik uygulanmadı. Keşfetmek için kaydırıcıyı sürükleyin.",
+        "label_after": "değişiklikten sonra",
+        "label_apply": "YÜZDE DEĞİŞİKLİĞİNİ UYGULA",
+        "label_recovered": "düzelmiş",
+        "label_scale": "ÖLÇEK: TAM ÇUBUK GENİŞLİĞİ = 200",
+        "label_start": "başlangıç"
+    },
+    "it": {
+        "_name": "Percentuali"
+    },
+    "ca": {
+        "_name": "Percentatges",
+        "axis_neg": "−100%",
+        "axis_pos": "+100%",
+        "axis_zero": "0%",
+        "label_after": "després del canvi",
+        "label_recovered": "recuperat",
+        "label_start": "inicia"
+    },
+    "fr": {
+        "_name": "Pourcentages",
+        "axis_neg": "−100%",
+        "axis_pos": "+100%",
+        "axis_zero": "0%",
+        "hint": "Faites glisser le curseur vers la gauche pour une perte, vers la droite pour un gain.",
+        "insight_full_loss": "Une perte de <strong>100%</strong> ramène la valeur à <strong>0</strong>. La récupération à partir de zéro est <strong>impossible</strong> — n'importe quel pourcentage de 0 est toujours 0.",
+        "insight_gain": "Un gain de <strong>+$1%</strong> porte 100 à <strong>$2</strong>. La barre verte en haut et la barre rouge en bas ont la même largeur — mais les pourcentages diffèrent. Revenir à 100 ne prend que <strong>$3%</strong>, pas −$1%.",
+        "insight_loss": "Une perte de <strong>$1%</strong> ramène 100 à <strong>$2</strong>. La barre rouge en haut et la barre verte en bas couvrent la même distance physique — mais les pourcentages diffèrent car ils s'appliquent à des bases différentes. La récupération nécessite <strong>+$3%</strong>, pas +$1%.",
+        "insight_zero": "Aucun changement appliqué. Faites glisser le curseur pour explorer.",
+        "label_after": "après changement",
+        "label_apply": "APPLIQUER UN CHANGEMENT EN POURCENTAGE",
+        "label_recovered": "récupéré",
+        "label_scale": "ÉCHELLE : LARGEUR TOTALE DE LA BARRE = 200",
+        "label_start": "début"
+    },
+    "nl": {
+        "_name": "Percentages",
+        "axis_neg": "−100%",
+        "axis_pos": "+100%",
+        "axis_zero": "0%",
+        "hint": "Sleep de schuifregelaar naar links voor verlies, naar rechts voor winst.",
+        "insight_full_loss": "Een verlies van <strong>100%</strong> brengt de waarde naar <strong>0</strong>. Herstel vanaf nul is <strong>onmogelijk</strong> — elk percentage van 0 is nog steeds 0.",
+        "insight_gain": "Een winst van <strong>+$1%</strong> brengt 100 omhoog naar <strong>$2</strong>. De groene balk bovenaan en de rode balk onderaan zijn even breed — maar de percentages verschillen. Om terug te keren naar 100 is slechts <strong>$3%</strong> nodig, niet −$1%.",
+        "insight_loss": "Een verlies van <strong>$1%</strong> brengt 100 terug naar <strong>$2</strong>. De rode balk bovenaan en de groene balk onderaan bedekken dezelfde fysieke afstand — maar de percentages verschillen omdat ze op verschillende bases worden toegepast. Om te herstellen is <strong>+$3%</strong> nodig, niet +$1%.",
+        "insight_zero": "Geen wijziging toegepast. Sleep de schuifregelaar om te verkennen.",
+        "label_after": "na wijziging",
+        "label_apply": "PAS EEN PROCENTUELE AANPASSING TOE",
+        "label_recovered": "hersteld",
+        "label_scale": "SCHAAL: VOLLEDIGE BREEDTE = 200",
+        "label_start": "begin"
+    },
     "skr-arab": {
         "_name": "فیصد",
         "axis_neg": "−100%",
@@ -113,25 +141,6 @@ var messages = /* I18N_START */ {
         "label_recovered": "بحال",
         "label_scale": "پیمانہ: پٹی دی پوری چوڑائی = 200",
         "label_start": "شروع"
-    },
-    "lb": {
-        "axis_zero": "0 %"
-    },
-    "ko": {
-        "_name": "백분율",
-        "axis_neg": "−100%",
-        "axis_pos": "+100%",
-        "axis_zero": "0%",
-        "hint": "슬라이더를 왼쪽으로 당기면 손실, 오른쪽으로 당기면 이익이 발생합니다.",
-        "insight_full_loss": "<strong>100%</strong> 손실은 가치를 <strong>0</strong> 으로 만듭니다. 0에서 회복하는 것은 <strong>불가능합니다</strong>. 0의 어떤 백분율도 여전히 0입니다.",
-        "insight_gain": "<strong>+$1%</strong> 이익은 100을 <strong>$2</strong>(으)로 만듭니다. 위쪽의 녹색 영역과 아래쪽의 빨간색 영역의 너비는 같지만 백분율은 다릅니다. 100으로 돌아가려면 -$1%가 아니라 <strong>$3%</strong>만 필요합니다.",
-        "insight_loss": "<strong>$1%</strong> 손실은 100을 <strong>$2</strong>(으)로 만듭니다. 위쪽의 빨간색 영역과 아래쪽의 초록색 영역은 물리적으로 같은 거리를 나타내지만, 적용 기준이 다르기 때문에 백분율도 다릅니다. 회복에는 +$1% 가 아닌 <strong>+$3%</strong>가 필요합니다.",
-        "insight_zero": "변경 사항이 적용되지 않았습니다. 슬라이더를 드래그하여 변경 사항을 확인하세요.",
-        "label_after": "변경 이후",
-        "label_apply": "백분율 변화를 적용",
-        "label_recovered": "복원됨",
-        "label_scale": "축척: 전체 바 너비 = 200",
-        "label_start": "시작"
     },
     "en": {
         "_name": "Percentages",
@@ -149,33 +158,40 @@ var messages = /* I18N_START */ {
         "label_scale": "SCALE: FULL BAR WIDTH = 200",
         "label_start": "start"
     },
-    "it": {
-        "_name": "Percentuali"
-    },
-    "ca": {
-        "_name": "Percentatges",
+    "ko": {
+        "_name": "백분율",
         "axis_neg": "−100%",
         "axis_pos": "+100%",
         "axis_zero": "0%",
-        "label_after": "després del canvi",
-        "label_recovered": "recuperat",
-        "label_start": "inicia"
+        "hint": "슬라이더를 왼쪽으로 당기면 손실, 오른쪽으로 당기면 이익이 발생합니다.",
+        "insight_full_loss": "<strong>100%</strong> 손실은 가치를 <strong>0</strong> 으로 만듭니다. 0에서 회복하는 것은 <strong>불가능합니다</strong>. 0의 어떤 백분율도 여전히 0입니다.",
+        "insight_gain": "<strong>+$1%</strong> 이익은 100을 <strong>$2</strong>(으)로 만듭니다. 위쪽의 녹색 영역과 아래쪽의 빨간색 영역의 너비는 같지만 백분율은 다릅니다. 100으로 돌아가려면 -$1%가 아니라 <strong>$3%</strong>만 필요합니다.",
+        "insight_loss": "<strong>$1%</strong> 손실은 100을 <strong>$2</strong>(으)로 만듭니다. 위쪽의 빨간색 영역과 아래쪽의 초록색 영역은 물리적으로 같은 거리를 나타내지만, 적용 기준이 다르기 때문에 백분율도 다릅니다. 회복에는 +$1% 가 아닌 <strong>+$3%</strong>가 필요합니다.",
+        "insight_zero": "변경 사항이 적용되지 않았습니다. 슬라이더를 드래그하여 변경 사항을 확인하세요.",
+        "label_after": "변경 이후",
+        "label_apply": "백분율 변화를 적용",
+        "label_recovered": "복원됨",
+        "label_scale": "축척: 전체 바 너비 = 200",
+        "label_start": "시작"
     },
-    "qqq": {
-        "_name": "Name of the Percentages module",
-        "axis_neg": "Label at the left end of the slider axis (−100%)",
-        "axis_pos": "Label at the right end of the slider axis (+100%)",
-        "axis_zero": "Label at the centre of the slider axis (0%)",
-        "hint": "Instruction text explaining how to use the slider",
-        "insight_full_loss": "Insight text shown when the loss is exactly 100%. Uses HTML.",
-        "insight_gain": "Insight text shown for a percentage gain. Uses HTML. Parameters: $1 = percentage applied, $2 = value after gain, $3 = percentage needed to return to 100.",
-        "insight_loss": "Insight text shown for a percentage loss. Uses HTML. Parameters: $1 = percentage applied, $2 = value after loss, $3 = percentage needed to return to 100.",
-        "insight_zero": "Insight text shown when the slider is at zero (no change)",
-        "label_after": "Label on the bar visualisation for the value after the percentage change",
-        "label_apply": "Heading for the percentage change control section",
-        "label_recovered": "Label on the bar visualisation for the recovery bar",
-        "label_scale": "Label explaining the scale of the bar visualisation",
-        "label_start": "Label on the bar visualisation for the starting value"
+    "mk": {
+        "_name": "Постотоци",
+        "axis_neg": "−100 %",
+        "axis_pos": "+100 %",
+        "axis_zero": "0 %",
+        "hint": "Повлечете го лизгачот лево за пад, десно за пораст.",
+        "insight_full_loss": "Пад од <strong>100 %</strong> ја доведува вредноста на <strong>0</strong>. Повратокот од нула е <strong>невозможен</strong> — секој постоток од 0 е сепак 0.",
+        "insight_gain": "Пораст од <strong>+$1 %</strong> ја доведува вредноста 100 на <strong>$2</strong>. Зелениот лак горе и црвениот лак долу имаат иста ширина — но постотоците се различни. За повраток на 100 ни треба само <strong>$3 %</strong>, а не −$1 %.",
+        "insight_loss": "Пад од <strong>$1 %</strong> ја намалува вредноста 100 на <strong>$2</strong>. Црвениот лак горе и зелениот лак долу го опфаќаат истото физичко растојание — но постотоците се разликуваат бидејќи се однесуваат на различни основи. За повраток ни треба <strong>+$3 %</strong>, а не +$1 %.",
+        "insight_zero": "Нема напраевено промена. Повлечете го лизгачот за да истражите.",
+        "label_after": "по промената",
+        "label_apply": "ПРИМЕНИ ПОСТОТНА ПРОМЕНА",
+        "label_recovered": "повратено",
+        "label_scale": "РАЗМЕР: ПОЛНА ШИРИНА НА СТОЛБОТ = 200",
+        "label_start": "почеток"
+    },
+    "lb": {
+        "axis_zero": "0 %"
     },
     "ga": {
         "_name": "Céatadáin",
@@ -193,37 +209,21 @@ var messages = /* I18N_START */ {
         "label_scale": "SCÁLA: LEITHEAD AN BHARRA IOMLÁN = 200",
         "label_start": "tús"
     },
-    "es": {
-        "_name": "Porcentajes",
-        "axis_neg": "−100%",
-        "axis_pos": "+100%",
-        "axis_zero": "0%",
-        "hint": "Arrastra el control deslizante a la izquierda para una pérdida, a la derecha para una ganancia.",
-        "insight_full_loss": "Una pérdida del <strong>100%</strong> lleva el valor a <strong>0</strong>. La recuperación desde cero es <strong>imposible</strong> — cualquier porcentaje de 0 sigue siendo 0.",
-        "insight_gain": "Una ganancia del <strong>+$1%</strong> aumenta 100 a <strong>$2</strong>. La barra verde de arriba y la barra roja de abajo tienen el mismo ancho — pero los porcentajes difieren. Volver a 100 sólo requiere <strong>$3%</strong>, no −$1%.",
-        "insight_loss": "Una pérdida del <strong>$1%</strong> reduce 100 a <strong>$2</strong>. La barra roja de arriba y la barra verde de abajo cubren la misma distancia física, pero los porcentajes difieren porque se aplican a bases diferentes. Para recuperarse se necesita <strong>+$3%</strong>, no +$1%.",
-        "insight_zero": "No se ha aplicado ningún cambio. Arrastra el control para explorar.",
-        "label_after": "después del cambio",
-        "label_apply": "APLICAR UN CAMBIO PORCENTUAL",
-        "label_recovered": "recuperado",
-        "label_scale": "ESCALA: ANCHO TOTAL = 200",
-        "label_start": "inicio"
-    },
-    "mk": {
-        "_name": "Постотоци",
-        "axis_neg": "−100 %",
-        "axis_pos": "+100 %",
-        "axis_zero": "0 %",
-        "hint": "Повлечете го лизгачот лево за пад, десно за пораст.",
-        "insight_full_loss": "Пад од <strong>100 %</strong> ја доведува вредноста на <strong>0</strong>. Повратокот од нула е <strong>невозможен</strong> — секој постоток од 0 е сепак 0.",
-        "insight_gain": "Пораст од <strong>+$1 %</strong> ја доведува вредноста 100 на <strong>$2</strong>. Зелениот лак горе и црвениот лак долу имаат иста ширина — но постотоците се различни. За повраток на 100 ни треба само <strong>$3 %</strong>, а не −$1 %.",
-        "insight_loss": "Пад од <strong>$1 %</strong> ја намалува вредноста 100 на <strong>$2</strong>. Црвениот лак горе и зелениот лак долу го опфаќаат истото физичко растојание — но постотоците се разликуваат бидејќи се однесуваат на различни основи. За повраток ни треба <strong>+$3 %</strong>, а не +$1 %.",
-        "insight_zero": "Нема напраевено промена. Повлечете го лизгачот за да истражите.",
-        "label_after": "по промената",
-        "label_apply": "ПРИМЕНИ ПОСТОТНА ПРОМЕНА",
-        "label_recovered": "повратено",
-        "label_scale": "РАЗМЕР: ПОЛНА ШИРИНА НА СТОЛБОТ = 200",
-        "label_start": "почеток"
+    "qqq": {
+        "_name": "Name of the Percentages module",
+        "axis_neg": "Label at the left end of the slider axis (−100%)",
+        "axis_pos": "Label at the right end of the slider axis (+100%)",
+        "axis_zero": "Label at the centre of the slider axis (0%)",
+        "hint": "Instruction text explaining how to use the slider",
+        "insight_full_loss": "Insight text shown when the loss is exactly 100%. Uses HTML.",
+        "insight_gain": "Insight text shown for a percentage gain. Uses HTML. Parameters: $1 = percentage applied, $2 = value after gain, $3 = percentage needed to return to 100.",
+        "insight_loss": "Insight text shown for a percentage loss. Uses HTML. Parameters: $1 = percentage applied, $2 = value after loss, $3 = percentage needed to return to 100.",
+        "insight_zero": "Insight text shown when the slider is at zero (no change)",
+        "label_after": "Label on the bar visualisation for the value after the percentage change",
+        "label_apply": "Heading for the percentage change control section",
+        "label_recovered": "Label on the bar visualisation for the recovery bar",
+        "label_scale": "Label explaining the scale of the bar visualisation",
+        "label_start": "Label on the bar visualisation for the starting value"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

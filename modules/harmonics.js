@@ -28,47 +28,26 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Harmonischen en klankkleur",
-        "hint": "Dezelfde toonhoogte en luidheid, maar een andere klankkleur: verander de harmonischen en luister.",
-        "play": "Luister",
-        "stop": "Stop",
-        "noAudio": "Uw browser kan geen geluid afspelen.",
-        "showComponents": "Toon componenten",
-        "presets": "Voorinstellingen",
-        "presetSine": "Echte sinus",
-        "presetFlute": "Fluit",
-        "presetClarinet": "Klarinet",
-        "presetViolin": "Viool",
-        "presetOboe": "Hobo",
-        "harmonics": "Harmonische (sterkte)",
-        "removeFundamental": "Verwijder de fundamentele",
-        "harmonicAria": "Sterkte van de harmonische $1",
-        "fundamental": "Grondfrequentie",
-        "periods": "3 periodes",
-        "timeAxis": "tijd →",
-        "silence": "Stilte: elke harmonische is nul."
-    },
-    "fr": {
-        "_name": "Harmoniques et timbre",
-        "hint": "Même hauteur et même intensité, timbre différent : modifiez les harmoniques et écoutez",
-        "play": "Écouter",
-        "stop": "Arrêter",
-        "noAudio": "Votre navigateur ne peut pas jouer de son",
-        "showComponents": "Afficher les composantes",
-        "presets": "Préréglages",
-        "presetSine": "Sinus pur",
-        "presetFlute": "Flûte",
-        "presetClarinet": "Clarinette",
-        "presetViolin": "Violon",
-        "presetOboe": "Hautbois",
-        "harmonics": "Harmoniques (intensité)",
-        "removeFundamental": "Supprimer la fondamentale",
-        "harmonicAria": "Intensité de l'harmonique $1",
-        "fundamental": "Fréquence fondamentale",
-        "periods": "3 périodes",
-        "timeAxis": "temps →",
-        "silence": "Silence : toutes les harmoniques sont à zéro"
+    "es": {
+        "_name": "Armónicos y timbre",
+        "hint": "Misma altura e intensidad, distinto timbre: cambia los armónicos y escucha",
+        "play": "Escuchar",
+        "stop": "Detener",
+        "noAudio": "Tu navegador no puede reproducir sonido",
+        "showComponents": "Mostrar componentes",
+        "presets": "Ajustes",
+        "presetSine": "Seno puro",
+        "presetFlute": "Flauta",
+        "presetClarinet": "Clarinete",
+        "presetViolin": "Violín",
+        "presetOboe": "Oboe",
+        "harmonics": "Armónicos (intensidad)",
+        "removeFundamental": "Quitar la fundamental",
+        "harmonicAria": "Intensidad del armónico $1",
+        "fundamental": "Frecuencia fundamental",
+        "periods": "3 periodos",
+        "timeAxis": "tiempo →",
+        "silence": "Silencio: todos los armónicos están a cero"
     },
     "eu": {
         "_name": "Harmonikoak eta tinbrea",
@@ -112,19 +91,52 @@ var messages = /* I18N_START */ {
         "timeAxis": "čas →",
         "silence": "Ticho: všetky harmonické sú na nule"
     },
+    "fr": {
+        "_name": "Harmoniques et timbre",
+        "hint": "Même hauteur et même intensité, timbre différent : modifiez les harmoniques et écoutez",
+        "play": "Écouter",
+        "stop": "Arrêter",
+        "noAudio": "Votre navigateur ne peut pas jouer de son",
+        "showComponents": "Afficher les composantes",
+        "presets": "Préréglages",
+        "presetSine": "Sinus pur",
+        "presetFlute": "Flûte",
+        "presetClarinet": "Clarinette",
+        "presetViolin": "Violon",
+        "presetOboe": "Hautbois",
+        "harmonics": "Harmoniques (intensité)",
+        "removeFundamental": "Supprimer la fondamentale",
+        "harmonicAria": "Intensité de l'harmonique $1",
+        "fundamental": "Fréquence fondamentale",
+        "periods": "3 périodes",
+        "timeAxis": "temps →",
+        "silence": "Silence : toutes les harmoniques sont à zéro"
+    },
+    "nl": {
+        "_name": "Harmonischen en klankkleur",
+        "hint": "Dezelfde toonhoogte en luidheid, maar een andere klankkleur: verander de harmonischen en luister.",
+        "play": "Luister",
+        "stop": "Stop",
+        "noAudio": "Uw browser kan geen geluid afspelen.",
+        "showComponents": "Toon componenten",
+        "presets": "Voorinstellingen",
+        "presetSine": "Echte sinus",
+        "presetFlute": "Fluit",
+        "presetClarinet": "Klarinet",
+        "presetViolin": "Viool",
+        "presetOboe": "Hobo",
+        "harmonics": "Harmonische (sterkte)",
+        "removeFundamental": "Verwijder de fundamentele",
+        "harmonicAria": "Sterkte van de harmonische $1",
+        "fundamental": "Grondfrequentie",
+        "periods": "3 periodes",
+        "timeAxis": "tijd →",
+        "silence": "Stilte: elke harmonische is nul."
+    },
     "skr-arab": {
         "play": "سݨو",
         "presets": "پہلے توں طے شدہ",
         "presetViolin": "وایلن"
-    },
-    "lb": {
-        "play": "Lauschteren",
-        "presets": "Virastellungen",
-        "presetFlute": "Flütt",
-        "presetClarinet": "Klarinett",
-        "presetViolin": "Gei",
-        "periods": "3 Perioden",
-        "timeAxis": "Zäit →"
     },
     "en": {
         "_name": "Harmonics and timbre",
@@ -147,6 +159,15 @@ var messages = /* I18N_START */ {
         "timeAxis": "time →",
         "silence": "Silence: every harmonic is at zero"
     },
+    "lb": {
+        "play": "Lauschteren",
+        "presets": "Virastellungen",
+        "presetFlute": "Flütt",
+        "presetClarinet": "Klarinett",
+        "presetViolin": "Gei",
+        "periods": "3 Perioden",
+        "timeAxis": "Zäit →"
+    },
     "qqq": {
         "_name": "Name of the Harmonics module",
         "hint": "Instruction text shown in the footer.",
@@ -167,27 +188,6 @@ var messages = /* I18N_START */ {
         "periods": "Left label under the graph: how many periods are shown.",
         "timeAxis": "Centre label under the graph.",
         "silence": "Canvas message when all harmonics are zero."
-    },
-    "es": {
-        "_name": "Armónicos y timbre",
-        "hint": "Misma altura e intensidad, distinto timbre: cambia los armónicos y escucha",
-        "play": "Escuchar",
-        "stop": "Detener",
-        "noAudio": "Tu navegador no puede reproducir sonido",
-        "showComponents": "Mostrar componentes",
-        "presets": "Ajustes",
-        "presetSine": "Seno puro",
-        "presetFlute": "Flauta",
-        "presetClarinet": "Clarinete",
-        "presetViolin": "Violín",
-        "presetOboe": "Oboe",
-        "harmonics": "Armónicos (intensidad)",
-        "removeFundamental": "Quitar la fundamental",
-        "harmonicAria": "Intensidad del armónico $1",
-        "fundamental": "Frecuencia fundamental",
-        "periods": "3 periodos",
-        "timeAxis": "tiempo →",
-        "silence": "Silencio: todos los armónicos están a cero"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

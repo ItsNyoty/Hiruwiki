@@ -10,29 +10,13 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Hoeken van een vierhoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "Opnieuw instellen",
-        "sum": "Som",
-        "total": "Totaal",
-        "hint": "Sleep de hoekpunten om de som van de binnenhoeken te zien"
-    },
-    "fr": {
-        "_name": "Angles du quadrilatère",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "Réinitialiser",
-        "sum": "Somme",
+    "es": {
+        "_name": "Ángulos del cuadrilátero",
+        "interiorAngles": "Ángulos interiores",
+        "reset": "Reiniciar",
+        "sum": "Suma",
         "total": "Total",
-        "hint": "Faites glisser les sommets pour voir la somme des angles intérieurs."
-    },
-    "tr": {
-        "_name": "Dörtgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "Sıfırla",
-        "sum": "Toplam",
-        "total": "Toplam",
-        "hint": "Köşeleri sürükleyerek iç açıların toplamını görün."
+        "hint": "Arrastra los vértices para ver la suma de los ángulos interiores"
     },
     "eu": {
         "_name": "Koadrilateroaren angeluak",
@@ -50,6 +34,36 @@ var messages = /* I18N_START */ {
         "total": "Spolu",
         "hint": "Potiahnutím vrcholov uvidíte súčet vnútorných uhlov"
     },
+    "tr": {
+        "_name": "Dörtgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "Sıfırla",
+        "sum": "Toplam",
+        "total": "Toplam",
+        "hint": "Köşeleri sürükleyerek iç açıların toplamını görün."
+    },
+    "ca": {
+        "interiorAngles": "Angles interiors",
+        "reset": "Reinicia",
+        "sum": "Suma",
+        "total": "Total"
+    },
+    "fr": {
+        "_name": "Angles du quadrilatère",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "Réinitialiser",
+        "sum": "Somme",
+        "total": "Total",
+        "hint": "Faites glisser les sommets pour voir la somme des angles intérieurs."
+    },
+    "nl": {
+        "_name": "Hoeken van een vierhoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "Opnieuw instellen",
+        "sum": "Som",
+        "total": "Totaal",
+        "hint": "Sleep de hoekpunten om de som van de binnenhoeken te zien"
+    },
     "skr-arab": {
         "_name": "چوکور زاویے",
         "interiorAngles": "اندرونی زاوے",
@@ -57,14 +71,6 @@ var messages = /* I18N_START */ {
         "sum": "مجموعہ",
         "total": "کل",
         "hint": "اندرونی زاویاں دا مجموعہ ویکھݨ کیتے سراں کوں گھسیٹو"
-    },
-    "ko": {
-        "_name": "사각형의 각도",
-        "interiorAngles": "내부 각들",
-        "reset": "초기화",
-        "sum": "총합",
-        "total": "합계",
-        "hint": "꼭짓점을 드래그하여 내각의 합을 확인하세요."
     },
     "en": {
         "_name": "Quadrangle Angles",
@@ -74,19 +80,21 @@ var messages = /* I18N_START */ {
         "total": "Total",
         "hint": "Drag vertices to see the sum of interior angles"
     },
-    "ca": {
-        "interiorAngles": "Angles interiors",
-        "reset": "Reinicia",
-        "sum": "Suma",
-        "total": "Total"
+    "ko": {
+        "_name": "사각형의 각도",
+        "interiorAngles": "내부 각들",
+        "reset": "초기화",
+        "sum": "총합",
+        "total": "합계",
+        "hint": "꼭짓점을 드래그하여 내각의 합을 확인하세요."
     },
-    "qqq": {
-        "_name": "Name of the Quadrangle Angles module",
-        "interiorAngles": "Heading for the interior angles section",
-        "reset": "Button label to reset the visualisation",
-        "sum": "Label for the sum of angles",
-        "total": "Label for the total sum of interior angles",
-        "hint": "Instruction text for the quadrangle angle interaction"
+    "mk": {
+        "_name": "Агли на четириаголник",
+        "interiorAngles": "Внатрешни агли",
+        "reset": "Одново",
+        "sum": "Збир",
+        "total": "Вкупно",
+        "hint": "Повлечете ги темињата за да го видите збирот на внатрешните агли"
     },
     "ga": {
         "_name": "Uillinneacha Ceathairshleasacha",
@@ -96,21 +104,13 @@ var messages = /* I18N_START */ {
         "total": "Iomlán",
         "hint": "Tarraing buaicphointí chun suim na n-uillinneacha inmheánacha a fheiceáil"
     },
-    "es": {
-        "_name": "Ángulos del cuadrilátero",
-        "interiorAngles": "Ángulos interiores",
-        "reset": "Reiniciar",
-        "sum": "Suma",
-        "total": "Total",
-        "hint": "Arrastra los vértices para ver la suma de los ángulos interiores"
-    },
-    "mk": {
-        "_name": "Агли на четириаголник",
-        "interiorAngles": "Внатрешни агли",
-        "reset": "Одново",
-        "sum": "Збир",
-        "total": "Вкупно",
-        "hint": "Повлечете ги темињата за да го видите збирот на внатрешните агли"
+    "qqq": {
+        "_name": "Name of the Quadrangle Angles module",
+        "interiorAngles": "Heading for the interior angles section",
+        "reset": "Button label to reset the visualisation",
+        "sum": "Label for the sum of angles",
+        "total": "Label for the total sum of interior angles",
+        "hint": "Instruction text for the quadrangle angle interaction"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

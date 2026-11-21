@@ -12,46 +12,18 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Rechte van Euler",
-        "triangle": "Driehoek",
-        "eulerLine": "Rechte van Euler",
-        "hint": "Sleep een hoekpunt · Schaal: 1 cm = 40 px",
-        "sideA": "Zijde a (BC)",
-        "sideB": "Zijde b (CA)",
-        "sideC": "Zijde c (AB)",
-        "perimeter": "Omtrek",
-        "circumcenter": "Middelpunt omgeschreven cirkel O",
-        "centroid": "Zwaartepunt G",
-        "orthocentre": "Hoogtepunt H",
-        "scaleUnit": "cm"
-    },
-    "fr": {
-        "_name": "Droite d'Euler",
-        "triangle": "Triangle",
-        "eulerLine": "Droite d'Euler",
-        "hint": "Faites glisser un sommet · Échelle : 1 cm = 40 px",
-        "sideA": "Côté a (BC)",
-        "sideB": "Côté b (CA)",
-        "sideC": "Côté c (AB)",
-        "perimeter": "Périmètre",
-        "circumcenter": "Circoncentre O",
-        "centroid": "Centre de gravité G",
-        "orthocentre": "Orthocentre H",
-        "scaleUnit": "cm"
-    },
-    "tr": {
-        "_name": "Euler Doğrusu",
-        "triangle": "Üçgen",
-        "eulerLine": "Euler Doğrusu",
-        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 piksel",
-        "sideA": "a kenarı (BC)",
-        "sideB": "b kenarı (CA)",
-        "sideC": "c kenarı (AB)",
-        "perimeter": "Çevre",
-        "circumcenter": "Çevre merkez O",
-        "centroid": "Merkez G",
-        "orthocentre": "Yükseklik merkezi H",
+    "es": {
+        "_name": "Recta de Euler",
+        "triangle": "Triángulo",
+        "eulerLine": "Recta de Euler",
+        "hint": "Arrastra un vértice · Escala: 1 cm = 40 px",
+        "sideA": "Lado a (BC)",
+        "sideB": "Lado b (CA)",
+        "sideC": "Lado c (AB)",
+        "perimeter": "Perímetro",
+        "circumcenter": "Circuncentro O",
+        "centroid": "Baricentro G",
+        "orthocentre": "Ortocentro H",
         "scaleUnit": "cm"
     },
     "eu": {
@@ -82,6 +54,48 @@ var messages = /* I18N_START */ {
         "orthocentre": "Ortocentrum H",
         "scaleUnit": "cm"
     },
+    "tr": {
+        "_name": "Euler Doğrusu",
+        "triangle": "Üçgen",
+        "eulerLine": "Euler Doğrusu",
+        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 piksel",
+        "sideA": "a kenarı (BC)",
+        "sideB": "b kenarı (CA)",
+        "sideC": "c kenarı (AB)",
+        "perimeter": "Çevre",
+        "circumcenter": "Çevre merkez O",
+        "centroid": "Merkez G",
+        "orthocentre": "Yükseklik merkezi H",
+        "scaleUnit": "cm"
+    },
+    "fr": {
+        "_name": "Droite d'Euler",
+        "triangle": "Triangle",
+        "eulerLine": "Droite d'Euler",
+        "hint": "Faites glisser un sommet · Échelle : 1 cm = 40 px",
+        "sideA": "Côté a (BC)",
+        "sideB": "Côté b (CA)",
+        "sideC": "Côté c (AB)",
+        "perimeter": "Périmètre",
+        "circumcenter": "Circoncentre O",
+        "centroid": "Centre de gravité G",
+        "orthocentre": "Orthocentre H",
+        "scaleUnit": "cm"
+    },
+    "nl": {
+        "_name": "Rechte van Euler",
+        "triangle": "Driehoek",
+        "eulerLine": "Rechte van Euler",
+        "hint": "Sleep een hoekpunt · Schaal: 1 cm = 40 px",
+        "sideA": "Zijde a (BC)",
+        "sideB": "Zijde b (CA)",
+        "sideC": "Zijde c (AB)",
+        "perimeter": "Omtrek",
+        "circumcenter": "Middelpunt omgeschreven cirkel O",
+        "centroid": "Zwaartepunt G",
+        "orthocentre": "Hoogtepunt H",
+        "scaleUnit": "cm"
+    },
     "skr-arab": {
         "_name": "آئلر لکیر",
         "triangle": "مثلث",
@@ -94,27 +108,6 @@ var messages = /* I18N_START */ {
         "circumcenter": "گرد مرکز O",
         "centroid": "ثقل مرکز G",
         "orthocentre": "قائم مرکز H",
-        "scaleUnit": "cm"
-    },
-    "lb": {
-        "triangle": "Dräieck",
-        "sideA": "Säit a (BC)",
-        "sideB": "Säit b (CA)",
-        "sideC": "Säit c (AB)",
-        "scaleUnit": "cm"
-    },
-    "ko": {
-        "_name": "오일러 선",
-        "triangle": "삼각형",
-        "eulerLine": "오일러 선",
-        "hint": "꼭짓점을 드래그하세요 · 축척: 1 cm = 40 px",
-        "sideA": "변 a (BC)",
-        "sideB": "변 b (CA)",
-        "sideC": "변 c (AB)",
-        "perimeter": "둘레",
-        "circumcenter": "외심 O",
-        "centroid": "무게중심 G",
-        "orthocentre": "수심 H",
         "scaleUnit": "cm"
     },
     "en": {
@@ -131,46 +124,18 @@ var messages = /* I18N_START */ {
         "orthocentre": "Orthocentre H",
         "scaleUnit": "cm"
     },
-    "qqq": {
-        "_name": "Name of the Euler Line module",
-        "triangle": "Section heading for the triangle properties card",
-        "eulerLine": "Section heading for the Euler line properties card",
-        "hint": "Instruction text shown in the footer. Includes scale information.",
-        "sideA": "Label for side a (BC) of the triangle",
-        "sideB": "Label for side b (CA) of the triangle",
-        "sideC": "Label for side c (AB) of the triangle",
-        "perimeter": "Label for the triangle perimeter",
-        "circumcenter": "Label for the circumcenter point O",
-        "centroid": "Label for the centroid point G",
-        "orthocentre": "Label for the orthocentre point H",
-        "scaleUnit": "Unit abbreviation used for measurements (centimetres)"
-    },
-    "ga": {
-        "_name": "Líne Euler",
-        "triangle": "Triantán",
-        "eulerLine": "Líne Euler",
-        "hint": "Tarraing aon bhuaicphointe · Scála: 1 cm = 40 px",
-        "sideA": "Taobh a (BC)",
-        "sideB": "Taobh b (CA)",
-        "sideC": "Taobh c (AB)",
-        "perimeter": "Imlíne",
-        "circumcenter": "Lárphointe imlíne O",
-        "centroid": "Lárphointe G",
-        "orthocentre": "Lárphointe ortaipéideach H",
-        "scaleUnit": "cm"
-    },
-    "es": {
-        "_name": "Recta de Euler",
-        "triangle": "Triángulo",
-        "eulerLine": "Recta de Euler",
-        "hint": "Arrastra un vértice · Escala: 1 cm = 40 px",
-        "sideA": "Lado a (BC)",
-        "sideB": "Lado b (CA)",
-        "sideC": "Lado c (AB)",
-        "perimeter": "Perímetro",
-        "circumcenter": "Circuncentro O",
-        "centroid": "Baricentro G",
-        "orthocentre": "Ortocentro H",
+    "ko": {
+        "_name": "오일러 선",
+        "triangle": "삼각형",
+        "eulerLine": "오일러 선",
+        "hint": "꼭짓점을 드래그하세요 · 축척: 1 cm = 40 px",
+        "sideA": "변 a (BC)",
+        "sideB": "변 b (CA)",
+        "sideC": "변 c (AB)",
+        "perimeter": "둘레",
+        "circumcenter": "외심 O",
+        "centroid": "무게중심 G",
+        "orthocentre": "수심 H",
         "scaleUnit": "cm"
     },
     "mk": {
@@ -186,6 +151,41 @@ var messages = /* I18N_START */ {
         "centroid": "Тежиште G",
         "orthocentre": "Ортоцентар H",
         "scaleUnit": "см"
+    },
+    "lb": {
+        "triangle": "Dräieck",
+        "sideA": "Säit a (BC)",
+        "sideB": "Säit b (CA)",
+        "sideC": "Säit c (AB)",
+        "scaleUnit": "cm"
+    },
+    "ga": {
+        "_name": "Líne Euler",
+        "triangle": "Triantán",
+        "eulerLine": "Líne Euler",
+        "hint": "Tarraing aon bhuaicphointe · Scála: 1 cm = 40 px",
+        "sideA": "Taobh a (BC)",
+        "sideB": "Taobh b (CA)",
+        "sideC": "Taobh c (AB)",
+        "perimeter": "Imlíne",
+        "circumcenter": "Lárphointe imlíne O",
+        "centroid": "Lárphointe G",
+        "orthocentre": "Lárphointe ortaipéideach H",
+        "scaleUnit": "cm"
+    },
+    "qqq": {
+        "_name": "Name of the Euler Line module",
+        "triangle": "Section heading for the triangle properties card",
+        "eulerLine": "Section heading for the Euler line properties card",
+        "hint": "Instruction text shown in the footer. Includes scale information.",
+        "sideA": "Label for side a (BC) of the triangle",
+        "sideB": "Label for side b (CA) of the triangle",
+        "sideC": "Label for side c (AB) of the triangle",
+        "perimeter": "Label for the triangle perimeter",
+        "circumcenter": "Label for the circumcenter point O",
+        "centroid": "Label for the centroid point G",
+        "orthocentre": "Label for the orthocentre point H",
+        "scaleUnit": "Unit abbreviation used for measurements (centimetres)"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

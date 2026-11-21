@@ -25,56 +25,23 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Priemfactoren",
+    "es": {
+        "_name": "Factores primos",
         "gcd_formula_eq": "=",
-        "gcd_none": "(geen — onderling ondeelbaar)",
-        "gcd_title": "GGD — behoud alleen gedeelde factoren",
-        "insight_coprime": "<strong>$1</strong> en <strong>$2</strong> zijn onderling ondeelbaar — ze delen geen priemfactoren, dus GGD = 1. Het KGV is simpelweg hun product. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>1 × $4 = $4</strong>.",
-        "insight_shared_many": "<strong>$1</strong> en <strong>$2</strong> delen de priemfactoren <strong>$7</strong>. De GGD neemt alleen de groene gedeelde blokken. Het KGV neemt alle blokken — groen gedeeld, blauw extra van A, rood extra van B — zonder een priemfactor twee keer te tellen. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>$3 × $4 = $6</strong>.",
-        "insight_shared_one": "<strong>$1</strong> en <strong>$2</strong> delen de priemfactor <strong>$7</strong>. De GGD neemt alleen de groene gedeelde blokken. Het KGV neemt alle blokken — groen gedeeld, blauw extra van A, rood extra van B — zonder een priemfactor twee keer te tellen. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>$3 × $4 = $6</strong>.",
-        "label_choose": "Kies twee getallen",
-        "label_factors": "Priemfactoren",
-        "label_how": "Hoe GGD en KGV worden opgebouwd",
+        "gcd_none": "(ninguno — coprimos)",
+        "gcd_title": "MCD — conservar solo los factores compartidos",
+        "insight_coprime": "<strong>$1</strong> y <strong>$2</strong> son coprimos — no comparten factores primos, por lo que el MCD = 1. El MCM es simplemente su producto. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>1 × $4 = $4</strong>.",
+        "insight_shared_many": "<strong>$1</strong> y <strong>$2</strong> comparten los primos <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos. El MCM toma todos los bloques — verdes compartidos, azules adicionales de A, rojos adicionales de B — sin contar ningún primo dos veces. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.",
+        "insight_shared_one": "<strong>$1</strong> y <strong>$2</strong> comparten el primo <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos. El MCM toma todos los bloques — verdes compartidos, azules adicionales de A, rojos adicionales de B — sin contar ningún primo dos veces. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.",
+        "label_choose": "Elige dos números",
+        "label_factors": "Factores primos",
+        "label_how": "Cómo se construyen el MCD y el MCM",
         "lcm_formula_eq": "=",
-        "lcm_title": "KGV — unie van alle factoren",
-        "legend_onlyA": "alleen van A",
-        "legend_onlyB": "alleen van B",
-        "legend_shared": "gedeeld (voor GGD)",
-        "hint": "Kies getallen om hun priemfactoren te zien"
-    },
-    "fr": {
-        "_name": "Facteurs premiers",
-        "gcd_formula_eq": "=",
-        "gcd_none": "(aucun — premiers entre eux)",
-        "gcd_title": "PGCD — ne garder que les facteurs partagés",
-        "insight_coprime": "<strong>$1</strong> et <strong>$2</strong> sont premiers entre eux — ils ne partagent aucun facteur premier, donc PGCD = 1. Le PPCM est simplement leur produit. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>1 × $4 = $4</strong>.",
-        "insight_shared_many": "<strong>$1</strong> et <strong>$2</strong> partagent les nombres premiers <strong>$7</strong>. Le PGCD ne prend que les blocs verts partagés. Le PPCM prend tous les blocs — verts partagés, bleus de A, rouges de B — sans compter aucun nombre premier deux fois. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>$3 × $4 = $6</strong>.",
-        "insight_shared_one": "<strong>$1</strong> et <strong>$2</strong> partagent le nombre premier <strong>$7</strong>. Le PGCD ne prend que les blocs verts partagés. Le PPCM prend tous les blocs — verts partagés, bleus de A, rouges de B — sans compter aucun nombre premier deux fois. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>$3 × $4 = $6</strong>.",
-        "label_choose": "Choisissez deux nombres",
-        "label_factors": "Facteurs premiers",
-        "label_how": "Comment le PGCD et le PPCM sont construits",
-        "lcm_formula_eq": "=",
-        "lcm_title": "PPCM — union de tous les facteurs",
-        "legend_onlyA": "unique à A",
-        "legend_onlyB": "unique à B",
-        "legend_shared": "partagé (utilisé pour le PGCD)",
-        "hint": "Choisissez des nombres pour voir leurs facteurs primaires"
-    },
-    "tr": {
-        "_name": "Asal Çarpanlar",
-        "gcd_formula_eq": "=",
-        "gcd_none": "(yok — aralarında asal)",
-        "gcd_title": "EBOB -  sadece ortak çarpanları hesapla",
-        "label_choose": "İki sayı seçin",
-        "label_factors": "Asal çarpanlar",
-        "label_how": "EBOB ve EKOK nasıl hesaplanır?",
-        "lcm_formula_eq": "=",
-        "lcm_title": "EKOK - tüm çarpanların birleşimi",
-        "legend_onlyA": "A'ya özgü",
-        "legend_onlyB": "B'ye özgü",
-        "legend_shared": "paylaşılan (EBOB için kullanılır)",
-        "hint": "Asal çarpanlarını görmek için sayıları seçin"
+        "lcm_title": "MCM — unión de todos los factores",
+        "legend_onlyA": "solo de A",
+        "legend_onlyB": "solo de B",
+        "legend_shared": "compartidos (usados para MCD)",
+        "hint": "Elige números para ver sus factores primos"
     },
     "eu": {
         "_name": "Faktore lehenak",
@@ -112,6 +79,68 @@ var messages = /* I18N_START */ {
         "legend_shared": "spoločné (použité pre NSD)",
         "hint": "Vyberte čísla a zobrazia sa ich prvočíselné činitele"
     },
+    "tr": {
+        "_name": "Asal Çarpanlar",
+        "gcd_formula_eq": "=",
+        "gcd_none": "(yok — aralarında asal)",
+        "gcd_title": "EBOB -  sadece ortak çarpanları hesapla",
+        "label_choose": "İki sayı seçin",
+        "label_factors": "Asal çarpanlar",
+        "label_how": "EBOB ve EKOK nasıl hesaplanır?",
+        "lcm_formula_eq": "=",
+        "lcm_title": "EKOK - tüm çarpanların birleşimi",
+        "legend_onlyA": "A'ya özgü",
+        "legend_onlyB": "B'ye özgü",
+        "legend_shared": "paylaşılan (EBOB için kullanılır)",
+        "hint": "Asal çarpanlarını görmek için sayıları seçin"
+    },
+    "it": {
+        "gcd_formula_eq": "=",
+        "gcd_none": "(nessuno — coprimo)",
+        "label_choose": "Scegli due numeri",
+        "lcm_formula_eq": "=",
+        "lcm_title": "mcm — unione di tutti i fattori"
+    },
+    "ca": {
+        "gcd_formula_eq": "=",
+        "lcm_formula_eq": "="
+    },
+    "fr": {
+        "_name": "Facteurs premiers",
+        "gcd_formula_eq": "=",
+        "gcd_none": "(aucun — premiers entre eux)",
+        "gcd_title": "PGCD — ne garder que les facteurs partagés",
+        "insight_coprime": "<strong>$1</strong> et <strong>$2</strong> sont premiers entre eux — ils ne partagent aucun facteur premier, donc PGCD = 1. Le PPCM est simplement leur produit. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>1 × $4 = $4</strong>.",
+        "insight_shared_many": "<strong>$1</strong> et <strong>$2</strong> partagent les nombres premiers <strong>$7</strong>. Le PGCD ne prend que les blocs verts partagés. Le PPCM prend tous les blocs — verts partagés, bleus de A, rouges de B — sans compter aucun nombre premier deux fois. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>$3 × $4 = $6</strong>.",
+        "insight_shared_one": "<strong>$1</strong> et <strong>$2</strong> partagent le nombre premier <strong>$7</strong>. Le PGCD ne prend que les blocs verts partagés. Le PPCM prend tous les blocs — verts partagés, bleus de A, rouges de B — sans compter aucun nombre premier deux fois. Toujours vrai : <strong>$1 × $2 = $5</strong> = PGCD × PPCM = <strong>$3 × $4 = $6</strong>.",
+        "label_choose": "Choisissez deux nombres",
+        "label_factors": "Facteurs premiers",
+        "label_how": "Comment le PGCD et le PPCM sont construits",
+        "lcm_formula_eq": "=",
+        "lcm_title": "PPCM — union de tous les facteurs",
+        "legend_onlyA": "unique à A",
+        "legend_onlyB": "unique à B",
+        "legend_shared": "partagé (utilisé pour le PGCD)",
+        "hint": "Choisissez des nombres pour voir leurs facteurs primaires"
+    },
+    "nl": {
+        "_name": "Priemfactoren",
+        "gcd_formula_eq": "=",
+        "gcd_none": "(geen — onderling ondeelbaar)",
+        "gcd_title": "GGD — behoud alleen gedeelde factoren",
+        "insight_coprime": "<strong>$1</strong> en <strong>$2</strong> zijn onderling ondeelbaar — ze delen geen priemfactoren, dus GGD = 1. Het KGV is simpelweg hun product. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>1 × $4 = $4</strong>.",
+        "insight_shared_many": "<strong>$1</strong> en <strong>$2</strong> delen de priemfactoren <strong>$7</strong>. De GGD neemt alleen de groene gedeelde blokken. Het KGV neemt alle blokken — groen gedeeld, blauw extra van A, rood extra van B — zonder een priemfactor twee keer te tellen. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>$3 × $4 = $6</strong>.",
+        "insight_shared_one": "<strong>$1</strong> en <strong>$2</strong> delen de priemfactor <strong>$7</strong>. De GGD neemt alleen de groene gedeelde blokken. Het KGV neemt alle blokken — groen gedeeld, blauw extra van A, rood extra van B — zonder een priemfactor twee keer te tellen. Altijd waar: <strong>$1 × $2 = $5</strong> = GGD × KGV = <strong>$3 × $4 = $6</strong>.",
+        "label_choose": "Kies twee getallen",
+        "label_factors": "Priemfactoren",
+        "label_how": "Hoe GGD en KGV worden opgebouwd",
+        "lcm_formula_eq": "=",
+        "lcm_title": "KGV — unie van alle factoren",
+        "legend_onlyA": "alleen van A",
+        "legend_onlyB": "alleen van B",
+        "legend_shared": "gedeeld (voor GGD)",
+        "hint": "Kies getallen om hun priemfactoren te zien"
+    },
     "skr-arab": {
         "_name": "اولی عوامل",
         "gcd_formula_eq": "=",
@@ -129,28 +158,6 @@ var messages = /* I18N_START */ {
         "legend_onlyB": "B کیتے نرالے",
         "legend_shared": "سانجھے (عاد اعظم کیتے)",
         "hint": "اولی عوامل ݙیکھݨ کیتے نمبر چݨو"
-    },
-    "lb": {
-        "gcd_formula_eq": "=",
-        "label_choose": "Wielt zwou Zuelen"
-    },
-    "ko": {
-        "_name": "소인수",
-        "gcd_formula_eq": "=",
-        "gcd_none": "(없음 — 서로소)",
-        "gcd_title": "최대공약수 — 공통 인수만 유지",
-        "insight_coprime": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 서로소입니다. 즉, 공통 소인수가 없으므로 최대공약수는 1입니다. 최소공배수는 두 달러의 곱입니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>1 × $4 = $4</strong>이(가) 성립합니다.",
-        "insight_shared_many": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 공통 소인수로 <strong>$7</strong>을(를) 갖습니다. 최대공약수는 공통으로 있는 초록색 블록만 사용합니다. 최소공배수는 모든 블록(공통 초록색 블록, A에서 추가된 파란색 블록, B에서 추가된 빨간색 블록)을 사용하며, 소수는 중복해서 계산되지 않습니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>$3 × $4 = $6</strong>이(가) 성립합니다.",
-        "insight_shared_one": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 공통 소인수로 <strong>$7</strong>을(를) 갖습니다. 최대공약수는 공통으로 있는 초록색 블록만 사용합니다. 최소공배수는 모든 블록(공통 초록색 블록, A에서 추가된 파란색 블록, B에서 추가된 빨간색 블록)을 사용하며, 소수는 중복해서 계산되지 않습니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>$3 × $4 = $6</strong>이(가) 성립합니다.",
-        "label_choose": "두 개의 숫자를 선택하세요",
-        "label_factors": "소인수",
-        "label_how": "최대공약수와 최소공약수의 원리를 알아보세요",
-        "lcm_formula_eq": "=",
-        "lcm_title": "최소공배수 — 모든 인수의 합집합",
-        "legend_onlyA": "A에만 있음",
-        "legend_onlyB": "B에만 있음",
-        "legend_shared": "공통 (최대공약수에 사용됨)",
-        "hint": "소인수분해를 보려면 숫자를 선택하세요"
     },
     "en": {
         "_name": "Prime Factors",
@@ -170,34 +177,45 @@ var messages = /* I18N_START */ {
         "legend_shared": "shared (used for GCD)",
         "hint": "Choose numbers to see their prime factors"
     },
-    "it": {
+    "ko": {
+        "_name": "소인수",
         "gcd_formula_eq": "=",
-        "gcd_none": "(nessuno — coprimo)",
-        "label_choose": "Scegli due numeri",
+        "gcd_none": "(없음 — 서로소)",
+        "gcd_title": "최대공약수 — 공통 인수만 유지",
+        "insight_coprime": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 서로소입니다. 즉, 공통 소인수가 없으므로 최대공약수는 1입니다. 최소공배수는 두 달러의 곱입니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>1 × $4 = $4</strong>이(가) 성립합니다.",
+        "insight_shared_many": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 공통 소인수로 <strong>$7</strong>을(를) 갖습니다. 최대공약수는 공통으로 있는 초록색 블록만 사용합니다. 최소공배수는 모든 블록(공통 초록색 블록, A에서 추가된 파란색 블록, B에서 추가된 빨간색 블록)을 사용하며, 소수는 중복해서 계산되지 않습니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>$3 × $4 = $6</strong>이(가) 성립합니다.",
+        "insight_shared_one": "<strong>$1</strong>와(과) <strong>$2</strong>은(는) 공통 소인수로 <strong>$7</strong>을(를) 갖습니다. 최대공약수는 공통으로 있는 초록색 블록만 사용합니다. 최소공배수는 모든 블록(공통 초록색 블록, A에서 추가된 파란색 블록, B에서 추가된 빨간색 블록)을 사용하며, 소수는 중복해서 계산되지 않습니다. 따라서 항상: <strong>$1 × $2 = $5</strong> = 최대공약수 × 최소공배수 = <strong>$3 × $4 = $6</strong>이(가) 성립합니다.",
+        "label_choose": "두 개의 숫자를 선택하세요",
+        "label_factors": "소인수",
+        "label_how": "최대공약수와 최소공약수의 원리를 알아보세요",
         "lcm_formula_eq": "=",
-        "lcm_title": "mcm — unione di tutti i fattori"
+        "lcm_title": "최소공배수 — 모든 인수의 합집합",
+        "legend_onlyA": "A에만 있음",
+        "legend_onlyB": "B에만 있음",
+        "legend_shared": "공통 (최대공약수에 사용됨)",
+        "hint": "소인수분해를 보려면 숫자를 선택하세요"
     },
-    "ca": {
+    "mk": {
+        "_name": "Прости делители",
         "gcd_formula_eq": "=",
-        "lcm_formula_eq": "="
+        "gcd_none": "(нема — заемно прости)",
+        "gcd_title": "НЗД — задржи само заеднички фактори",
+        "insight_coprime": "<strong>$1</strong> и <strong>$2</strong> се заемно прости — не делат прости делители, така што НЗС = 1. НЗМ е просто нивниот производ. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>1 × $4 = $4</strong>.",
+        "insight_shared_many": "<strong>$1</strong> и <strong>$2</strong> делат прости броеви <strong>$7</strong>. НЗД ги зема само зелените заеднички блокови. НЗС ги зема сите блокови — зелените заеднички, сините преостанати од A, црвените преостанати од B — при што ниеден прост делител не се брои двапати. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>$3 × $4 = $6</strong>.",
+        "insight_shared_one": "<strong>$1</strong> и <strong>$2</strong> го делат истиот прост делител <strong>$7</strong>. НЗД ги зема само зелените заеднички блокови. НЗС ги зема сите блокови — зелените заеднички, сините преостанати од A, црвените преостанати од B — при што ниеден прост делител не се брои двапати. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>$3 × $4 = $6</strong>.",
+        "label_choose": "Изберете два броја",
+        "label_factors": "Прости делители",
+        "label_how": "Како се изградени НЗД и НЗС",
+        "lcm_formula_eq": "=",
+        "lcm_title": "НЗС — унија на сите фактори",
+        "legend_onlyA": "само во A",
+        "legend_onlyB": "само во B",
+        "legend_shared": "заеднички (се користи за НЗД)",
+        "hint": "Изберете броеви за да ги видите нивните прости делители"
     },
-    "qqq": {
-        "_name": "Name of the Prime Factors module",
-        "gcd_formula_eq": "Equals sign used in the GCD formula display",
-        "gcd_none": "Text shown when two numbers share no prime factors (are coprime)",
-        "gcd_title": "Heading for the GCD (Greatest Common Divisor) section",
-        "insight_coprime": "Insight text shown when the two numbers are coprime. Uses HTML. Parameters: $1 = first number, $2 = second number, $5 = their product, $4 = LCM.",
-        "insight_shared_many": "Insight text shown when the two numbers share multiple prime factors. Uses HTML. Parameters: $1 = first number, $2 = second number, $7 = shared primes, $5 = product, $3 = GCD, $4 = LCM, $6 = GCD × LCM.",
-        "insight_shared_one": "Insight text shown when the two numbers share exactly one prime factor. Uses HTML. Parameters: $1 = first number, $2 = second number, $7 = shared prime, $5 = product, $3 = GCD, $4 = LCM, $6 = GCD × LCM.",
-        "label_choose": "Heading for the input section where the user selects two numbers",
-        "label_factors": "Heading for the prime factors display section",
-        "label_how": "Heading for the section explaining how GCD and LCM are built",
-        "lcm_formula_eq": "Equals sign used in the LCM formula display",
-        "lcm_title": "Heading for the LCM (Least Common Multiple) section",
-        "legend_onlyA": "Legend label for factor blocks unique to number A",
-        "legend_onlyB": "Legend label for factor blocks unique to number B",
-        "legend_shared": "Legend label for factor blocks shared between A and B (used for GCD)",
-        "hint": "Instruction text explaining how to use the number sliders"
+    "lb": {
+        "gcd_formula_eq": "=",
+        "label_choose": "Wielt zwou Zuelen"
     },
     "ga": {
         "_name": "Príomhfhachtóirí",
@@ -217,41 +235,23 @@ var messages = /* I18N_START */ {
         "legend_shared": "roinnte (a úsáidtear le haghaidh GCD)",
         "hint": "Roghnaigh uimhreacha chun a bpríomhfhachtóirí a fheiceáil"
     },
-    "es": {
-        "_name": "Factores primos",
-        "gcd_formula_eq": "=",
-        "gcd_none": "(ninguno — coprimos)",
-        "gcd_title": "MCD — conservar solo los factores compartidos",
-        "insight_coprime": "<strong>$1</strong> y <strong>$2</strong> son coprimos — no comparten factores primos, por lo que el MCD = 1. El MCM es simplemente su producto. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>1 × $4 = $4</strong>.",
-        "insight_shared_many": "<strong>$1</strong> y <strong>$2</strong> comparten los primos <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos. El MCM toma todos los bloques — verdes compartidos, azules adicionales de A, rojos adicionales de B — sin contar ningún primo dos veces. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.",
-        "insight_shared_one": "<strong>$1</strong> y <strong>$2</strong> comparten el primo <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos. El MCM toma todos los bloques — verdes compartidos, azules adicionales de A, rojos adicionales de B — sin contar ningún primo dos veces. Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.",
-        "label_choose": "Elige dos números",
-        "label_factors": "Factores primos",
-        "label_how": "Cómo se construyen el MCD y el MCM",
-        "lcm_formula_eq": "=",
-        "lcm_title": "MCM — unión de todos los factores",
-        "legend_onlyA": "solo de A",
-        "legend_onlyB": "solo de B",
-        "legend_shared": "compartidos (usados para MCD)",
-        "hint": "Elige números para ver sus factores primos"
-    },
-    "mk": {
-        "_name": "Прости делители",
-        "gcd_formula_eq": "=",
-        "gcd_none": "(нема — заемно прости)",
-        "gcd_title": "НЗД — задржи само заеднички фактори",
-        "insight_coprime": "<strong>$1</strong> и <strong>$2</strong> се заемно прости — не делат прости делители, така што НЗС = 1. НЗМ е просто нивниот производ. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>1 × $4 = $4</strong>.",
-        "insight_shared_many": "<strong>$1</strong> и <strong>$2</strong> делат прости броеви <strong>$7</strong>. НЗД ги зема само зелените заеднички блокови. НЗС ги зема сите блокови — зелените заеднички, сините преостанати од A, црвените преостанати од B — при што ниеден прост делител не се брои двапати. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>$3 × $4 = $6</strong>.",
-        "insight_shared_one": "<strong>$1</strong> и <strong>$2</strong> го делат истиот прост делител <strong>$7</strong>. НЗД ги зема само зелените заеднички блокови. НЗС ги зема сите блокови — зелените заеднички, сините преостанати од A, црвените преостанати од B — при што ниеден прост делител не се брои двапати. Секогаш точно: <strong>$1 × $2 = $5</strong> = НЗД × НЗС = <strong>$3 × $4 = $6</strong>.",
-        "label_choose": "Изберете два броја",
-        "label_factors": "Прости делители",
-        "label_how": "Како се изградени НЗД и НЗС",
-        "lcm_formula_eq": "=",
-        "lcm_title": "НЗС — унија на сите фактори",
-        "legend_onlyA": "само во A",
-        "legend_onlyB": "само во B",
-        "legend_shared": "заеднички (се користи за НЗД)",
-        "hint": "Изберете броеви за да ги видите нивните прости делители"
+    "qqq": {
+        "_name": "Name of the Prime Factors module",
+        "gcd_formula_eq": "Equals sign used in the GCD formula display",
+        "gcd_none": "Text shown when two numbers share no prime factors (are coprime)",
+        "gcd_title": "Heading for the GCD (Greatest Common Divisor) section",
+        "insight_coprime": "Insight text shown when the two numbers are coprime. Uses HTML. Parameters: $1 = first number, $2 = second number, $5 = their product, $4 = LCM.",
+        "insight_shared_many": "Insight text shown when the two numbers share multiple prime factors. Uses HTML. Parameters: $1 = first number, $2 = second number, $7 = shared primes, $5 = product, $3 = GCD, $4 = LCM, $6 = GCD × LCM.",
+        "insight_shared_one": "Insight text shown when the two numbers share exactly one prime factor. Uses HTML. Parameters: $1 = first number, $2 = second number, $7 = shared prime, $5 = product, $3 = GCD, $4 = LCM, $6 = GCD × LCM.",
+        "label_choose": "Heading for the input section where the user selects two numbers",
+        "label_factors": "Heading for the prime factors display section",
+        "label_how": "Heading for the section explaining how GCD and LCM are built",
+        "lcm_formula_eq": "Equals sign used in the LCM formula display",
+        "lcm_title": "Heading for the LCM (Least Common Multiple) section",
+        "legend_onlyA": "Legend label for factor blocks unique to number A",
+        "legend_onlyB": "Legend label for factor blocks unique to number B",
+        "legend_shared": "Legend label for factor blocks shared between A and B (used for GCD)",
+        "hint": "Instruction text explaining how to use the number sliders"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

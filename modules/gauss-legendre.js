@@ -4,39 +4,22 @@
 
     /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
     var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Gauss-Legendre-algoritme",
-        "iteration": "Iteratie",
-        "variable_a": "Rekenkundig gemiddelde (a)",
-        "variable_b": "Meetkundig gemiddelde (b)",
-        "variable_t": "Foutterm (t)",
-        "variable_p": "Machtsterm (p)",
-        "step": "Volgende stap",
-        "reset": "↺ Opnieuw instellen",
-        "pi_approx": "Benadering van π",
-        "correct_digits": "{{PLURAL:$1|$1 correct cijfer|$1 correcte cijfers}}",
-        "precision_note": "Convergeert kwadratisch: het aantal cijfers verdubbelt bij elke stap.",
-        "calculation_heading": "Hoe het wordt berekend",
-        "formula_label": "Formule",
-        "update_rules_heading": "Updateregels",
-        "hint": "Bereken iteraties om kwadratische convergentie te zien"
-    },
-    "fr": {
-        "_name": "Algorithme de Gauss-Legendre",
-        "iteration": "Itération",
-        "variable_a": "Moyenne arithmétique (a)",
-        "variable_b": "Moyenne géométrique (b)",
-        "variable_t": "Terme d'erreur (t)",
-        "variable_p": "Terme de puissance (p)",
-        "step": "Étape suivante",
-        "reset": "Réinitialiser",
-        "pi_approx": "Approximation de π",
-        "correct_digits": "{{PLURAL:$1|$1 chiffre correct|$1 chiffres corrects}}",
-        "precision_note": "Converge quadratiquement : le nombre de chiffres double à chaque étape.",
-        "calculation_heading": "Comment c'est calculé",
-        "formula_label": "Formule",
-        "update_rules_heading": "Règles de mise à jour",
-        "hint": "Calculez les itérations pour voir la convergence quadratique"
+    "es": {
+        "_name": "Algoritmo de Gauss-Legendre",
+        "iteration": "Iteración",
+        "variable_a": "Media aritmética (a)",
+        "variable_b": "Media geométrica (b)",
+        "variable_t": "Término de error (t)",
+        "variable_p": "Término de potencia (p)",
+        "step": "Próximo paso",
+        "reset": "Restablecer",
+        "pi_approx": "Aproximación de π",
+        "correct_digits": "{{PLURAL:$1|$1 dígito correcto|$1 dígitos correctos}}",
+        "precision_note": "Converge cuadráticamente: los dígitos se duplican en cada paso.",
+        "calculation_heading": "Cómo se calcula",
+        "formula_label": "Fórmula",
+        "update_rules_heading": "Reglas de actualización",
+        "hint": "Calcula las iteraciones para observar la convergencia cuadrática"
     },
     "eu": {
         "_name": "Gauss-Legendre algoritmoa",
@@ -72,6 +55,40 @@
         "update_rules_heading": "Pravidlá aktualizácie",
         "hint": "Vypočítajte iterácie a uvidíte kvadratickú konvergenciu"
     },
+    "fr": {
+        "_name": "Algorithme de Gauss-Legendre",
+        "iteration": "Itération",
+        "variable_a": "Moyenne arithmétique (a)",
+        "variable_b": "Moyenne géométrique (b)",
+        "variable_t": "Terme d'erreur (t)",
+        "variable_p": "Terme de puissance (p)",
+        "step": "Étape suivante",
+        "reset": "Réinitialiser",
+        "pi_approx": "Approximation de π",
+        "correct_digits": "{{PLURAL:$1|$1 chiffre correct|$1 chiffres corrects}}",
+        "precision_note": "Converge quadratiquement : le nombre de chiffres double à chaque étape.",
+        "calculation_heading": "Comment c'est calculé",
+        "formula_label": "Formule",
+        "update_rules_heading": "Règles de mise à jour",
+        "hint": "Calculez les itérations pour voir la convergence quadratique"
+    },
+    "nl": {
+        "_name": "Gauss-Legendre-algoritme",
+        "iteration": "Iteratie",
+        "variable_a": "Rekenkundig gemiddelde (a)",
+        "variable_b": "Meetkundig gemiddelde (b)",
+        "variable_t": "Foutterm (t)",
+        "variable_p": "Machtsterm (p)",
+        "step": "Volgende stap",
+        "reset": "↺ Opnieuw instellen",
+        "pi_approx": "Benadering van π",
+        "correct_digits": "{{PLURAL:$1|$1 correct cijfer|$1 correcte cijfers}}",
+        "precision_note": "Convergeert kwadratisch: het aantal cijfers verdubbelt bij elke stap.",
+        "calculation_heading": "Hoe het wordt berekend",
+        "formula_label": "Formule",
+        "update_rules_heading": "Updateregels",
+        "hint": "Bereken iteraties om kwadratische convergentie te zien"
+    },
     "skr-arab": {
         "_name": "گاؤس-لیجندر الگوردم",
         "iteration": "تکرار",
@@ -88,26 +105,6 @@
         "formula_label": "کلیہ",
         "update_rules_heading": "اپ ڈیٹ دے اصول",
         "hint": "تکراراں دا حساب کر کے دوڑی مطابقت ݙیکھو"
-    },
-    "lb": {
-        "formula_label": "Formel"
-    },
-    "ko": {
-        "_name": "가우스-르장드르 알고리즘",
-        "iteration": "반복 횟수",
-        "variable_a": "산술 평균 (a)",
-        "variable_b": "기하 평균 (b)",
-        "variable_t": "오차항 (t)",
-        "variable_p": "지수항 (p)",
-        "step": "다음 단계",
-        "reset": "초기화",
-        "pi_approx": "π의 근사값",
-        "correct_digits": "{{PLURAL:$1|올바른 자릿수 $1개}}",
-        "precision_note": "이차 함수적으로 수렴합니다. 즉, 각 단계에서 자릿수가 두 배가 됩니다.",
-        "calculation_heading": "산출 방법",
-        "formula_label": "공식",
-        "update_rules_heading": "규칙 업데이트",
-        "hint": "2차 수렴을 확인하기 위해 반복 계산을 수행하세요"
     },
     "en": {
         "_name": "Gauss-Legendre Algorithm",
@@ -126,22 +123,42 @@
         "update_rules_heading": "Update Rules",
         "hint": "Compute iterations to see quadratic convergence"
     },
-    "qqq": {
-        "_name": "Name of the Gauss-Legendre Algorithm module",
-        "iteration": "Label for the current iteration number",
-        "variable_a": "Label for the arithmetic mean variable 'a'",
-        "variable_b": "Label for the geometric mean variable 'b'",
-        "variable_t": "Label for the error term variable 't'",
-        "variable_p": "Label for the power term variable 'p'",
-        "step": "Button label to compute the next iteration",
-        "reset": "Button label to reset the algorithm to its initial state",
-        "pi_approx": "Label for the current approximation of π",
-        "correct_digits": "Label showing the number of correct digits found. Uses PLURAL. Parameters: $1 = the number of correct digits.",
-        "precision_note": "Note explaining the quadratic convergence of the algorithm",
-        "calculation_heading": "Heading for the step-by-step calculation breakdown",
-        "formula_label": "Label for the mathematical formula being used",
-        "update_rules_heading": "Heading for the section explaining how variables change each step",
-        "hint": "Instruction text for the Gauss-Legendre algorithm interaction"
+    "ko": {
+        "_name": "가우스-르장드르 알고리즘",
+        "iteration": "반복 횟수",
+        "variable_a": "산술 평균 (a)",
+        "variable_b": "기하 평균 (b)",
+        "variable_t": "오차항 (t)",
+        "variable_p": "지수항 (p)",
+        "step": "다음 단계",
+        "reset": "초기화",
+        "pi_approx": "π의 근사값",
+        "correct_digits": "{{PLURAL:$1|올바른 자릿수 $1개}}",
+        "precision_note": "이차 함수적으로 수렴합니다. 즉, 각 단계에서 자릿수가 두 배가 됩니다.",
+        "calculation_heading": "산출 방법",
+        "formula_label": "공식",
+        "update_rules_heading": "규칙 업데이트",
+        "hint": "2차 수렴을 확인하기 위해 반복 계산을 수행하세요"
+    },
+    "mk": {
+        "_name": "Гаус-Лежандров алгоритам",
+        "iteration": "Итерација",
+        "variable_a": "Аритметичка средина (a)",
+        "variable_b": "Геометриска средина (b)",
+        "variable_t": "Член на грешка (t)",
+        "variable_p": "Степенов член (p)",
+        "step": "Следен чекор",
+        "reset": "Одново",
+        "pi_approx": "Приближување на π",
+        "correct_digits": "{{PLURAL:$1|$1 точна цифра|$1 точни цифри}}",
+        "precision_note": "Конвергира квадратно: цифрите се удвојуваат на секој чекор.",
+        "calculation_heading": "Како се пресметува",
+        "formula_label": "Формула",
+        "update_rules_heading": "Правила на поднова",
+        "hint": "Пресметајте итерации за да видите квадратна конвергенција"
+    },
+    "lb": {
+        "formula_label": "Formel"
     },
     "ga": {
         "_name": "Algartam Gauss-Legendre",
@@ -160,39 +177,22 @@
         "update_rules_heading": "Rialacha Nuashonraithe",
         "hint": "Ríomh athrá chun cóineasú cearnach a fheiceáil"
     },
-    "es": {
-        "_name": "Algoritmo de Gauss-Legendre",
-        "iteration": "Iteración",
-        "variable_a": "Media aritmética (a)",
-        "variable_b": "Media geométrica (b)",
-        "variable_t": "Término de error (t)",
-        "variable_p": "Término de potencia (p)",
-        "step": "Próximo paso",
-        "reset": "Restablecer",
-        "pi_approx": "Aproximación de π",
-        "correct_digits": "{{PLURAL:$1|$1 dígito correcto|$1 dígitos correctos}}",
-        "precision_note": "Converge cuadráticamente: los dígitos se duplican en cada paso.",
-        "calculation_heading": "Cómo se calcula",
-        "formula_label": "Fórmula",
-        "update_rules_heading": "Reglas de actualización",
-        "hint": "Calcula las iteraciones para observar la convergencia cuadrática"
-    },
-    "mk": {
-        "_name": "Гаус-Лежандров алгоритам",
-        "iteration": "Итерација",
-        "variable_a": "Аритметичка средина (a)",
-        "variable_b": "Геометриска средина (b)",
-        "variable_t": "Член на грешка (t)",
-        "variable_p": "Степенов член (p)",
-        "step": "Следен чекор",
-        "reset": "Одново",
-        "pi_approx": "Приближување на π",
-        "correct_digits": "{{PLURAL:$1|$1 точна цифра|$1 точни цифри}}",
-        "precision_note": "Конвергира квадратно: цифрите се удвојуваат на секој чекор.",
-        "calculation_heading": "Како се пресметува",
-        "formula_label": "Формула",
-        "update_rules_heading": "Правила на поднова",
-        "hint": "Пресметајте итерации за да видите квадратна конвергенција"
+    "qqq": {
+        "_name": "Name of the Gauss-Legendre Algorithm module",
+        "iteration": "Label for the current iteration number",
+        "variable_a": "Label for the arithmetic mean variable 'a'",
+        "variable_b": "Label for the geometric mean variable 'b'",
+        "variable_t": "Label for the error term variable 't'",
+        "variable_p": "Label for the power term variable 'p'",
+        "step": "Button label to compute the next iteration",
+        "reset": "Button label to reset the algorithm to its initial state",
+        "pi_approx": "Label for the current approximation of π",
+        "correct_digits": "Label showing the number of correct digits found. Uses PLURAL. Parameters: $1 = the number of correct digits.",
+        "precision_note": "Note explaining the quadratic convergence of the algorithm",
+        "calculation_heading": "Heading for the step-by-step calculation breakdown",
+        "formula_label": "Label for the mathematical formula being used",
+        "update_rules_heading": "Heading for the section explaining how variables change each step",
+        "hint": "Instruction text for the Gauss-Legendre algorithm interaction"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

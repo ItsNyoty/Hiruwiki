@@ -10,29 +10,13 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "3triangles": "3 driehoeken × 180°",
-        "_name": "Hoeken van een vijfhoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "↺ Opnieuw instellen",
-        "total": "Totaal",
-        "hint": "Verplaats de hoeken om de figuur te vervormen"
-    },
-    "fr": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Angles du pentagone",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "↺ Réinitialiser",
+    "es": {
+        "3triangles": "3 triángulos × 180°",
+        "_name": "Ángulos del pentágono",
+        "interiorAngles": "Ángulos interiores",
+        "reset": "↺ Reiniciar",
         "total": "Total",
-        "hint": "Décomposer le pentagone en triangles"
-    },
-    "tr": {
-        "3triangles": "3 üçgen × 180°",
-        "_name": "Beşgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "↺ Sıfırla",
-        "total": "Toplam",
-        "hint": "Beşgeni üçgenlere ayırın"
+        "hint": "Descompone el pentágono en triángulos"
     },
     "eu": {
         "3triangles": "3 triangelu × 180°",
@@ -50,6 +34,36 @@ var messages = /* I18N_START */ {
         "total": "Spolu",
         "hint": "Rozložte päťuholník na trojuholníky"
     },
+    "tr": {
+        "3triangles": "3 üçgen × 180°",
+        "_name": "Beşgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "↺ Sıfırla",
+        "total": "Toplam",
+        "hint": "Beşgeni üçgenlere ayırın"
+    },
+    "ca": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Angles del Pentàgon",
+        "interiorAngles": "Angles interiors",
+        "total": "Total"
+    },
+    "fr": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Angles du pentagone",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "↺ Réinitialiser",
+        "total": "Total",
+        "hint": "Décomposer le pentagone en triangles"
+    },
+    "nl": {
+        "3triangles": "3 driehoeken × 180°",
+        "_name": "Hoeken van een vijfhoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "↺ Opnieuw instellen",
+        "total": "Totaal",
+        "hint": "Verplaats de hoeken om de figuur te vervormen"
+    },
     "skr-arab": {
         "3triangles": "3 مثلث × 180°",
         "_name": "پینٹاگون زاویے",
@@ -57,17 +71,6 @@ var messages = /* I18N_START */ {
         "reset": "↺ دوبارہ",
         "total": "کل",
         "hint": "پینٹاگون کوں مثلثاں وچ ونڈو"
-    },
-    "lb": {
-        "3triangles": "3 Dräiecken × 180°"
-    },
-    "ko": {
-        "3triangles": "3개의 삼각형 × 180°",
-        "_name": "오각형의 각들",
-        "interiorAngles": "내부 각들",
-        "reset": "↺ 초기화",
-        "total": "합계",
-        "hint": "오각형을 삼각형으로 분해하세요"
     },
     "en": {
         "3triangles": "3 triangles × 180°",
@@ -77,19 +80,24 @@ var messages = /* I18N_START */ {
         "total": "Total",
         "hint": "Decompose the pentagon into triangles"
     },
-    "ca": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Angles del Pentàgon",
-        "interiorAngles": "Angles interiors",
-        "total": "Total"
+    "ko": {
+        "3triangles": "3개의 삼각형 × 180°",
+        "_name": "오각형의 각들",
+        "interiorAngles": "내부 각들",
+        "reset": "↺ 초기화",
+        "total": "합계",
+        "hint": "오각형을 삼각형으로 분해하세요"
     },
-    "qqq": {
-        "3triangles": "Decomposition label showing 3 triangles × 180°",
-        "_name": "Name of the Pentagon Angles module",
-        "interiorAngles": "Heading for the interior angles section",
-        "reset": "Button label to reset the visualisation",
-        "total": "Label for the total sum of interior angles",
-        "hint": "Instruction text for the pentagon angle decomposition applet"
+    "mk": {
+        "3triangles": "3 триаголници × 180°",
+        "_name": "Агли на петаголник",
+        "interiorAngles": "Внатрешни агли",
+        "reset": "↺ Одново",
+        "total": "Вкупно",
+        "hint": "Разложи го петаголникот на триаголници"
+    },
+    "lb": {
+        "3triangles": "3 Dräiecken × 180°"
     },
     "ga": {
         "3triangles": "3 thriantán × 180°",
@@ -99,21 +107,13 @@ var messages = /* I18N_START */ {
         "total": "Iomlán",
         "hint": "Déan an peinteagán a dhíscaoileadh ina thriantáin"
     },
-    "es": {
-        "3triangles": "3 triángulos × 180°",
-        "_name": "Ángulos del pentágono",
-        "interiorAngles": "Ángulos interiores",
-        "reset": "↺ Reiniciar",
-        "total": "Total",
-        "hint": "Descompone el pentágono en triángulos"
-    },
-    "mk": {
-        "3triangles": "3 триаголници × 180°",
-        "_name": "Агли на петаголник",
-        "interiorAngles": "Внатрешни агли",
-        "reset": "↺ Одново",
-        "total": "Вкупно",
-        "hint": "Разложи го петаголникот на триаголници"
+    "qqq": {
+        "3triangles": "Decomposition label showing 3 triangles × 180°",
+        "_name": "Name of the Pentagon Angles module",
+        "interiorAngles": "Heading for the interior angles section",
+        "reset": "Button label to reset the visualisation",
+        "total": "Label for the total sum of interior angles",
+        "hint": "Instruction text for the pentagon angle decomposition applet"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

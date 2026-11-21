@@ -18,17 +18,9 @@
 	
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "_name": "Aangeschreven middelpunt",
-        "hint": "Sleep een hoekpunt om de ingeschreven cirkel te verkennen"
-    },
-    "fr": {
-        "_name": "Incentre",
-        "hint": "Tirez n'importe quel sommet pour explorer l'circoncircle"
-    },
-    "tr": {
-        "_name": "İç teğet çemberi merkezi",
-        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 px"
+    "es": {
+        "_name": "Incentro",
+        "hint": "Arrastra un vértice para explorar el incírculo"
     },
     "eu": {
         "_name": "Inzentroa",
@@ -38,36 +30,44 @@ var messages = /* I18N_START */ {
         "_name": "Stred vpísanej kružnice",
         "hint": "Potiahnutím ľubovoľného vrcholu preskúmate vpísanú kružnicu"
     },
+    "tr": {
+        "_name": "İç teğet çemberi merkezi",
+        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 px"
+    },
+    "it": {
+        "hint": "Trascina un vertice qualsiasi per esplorare il cerchio"
+    },
+    "fr": {
+        "_name": "Incentre",
+        "hint": "Tirez n'importe quel sommet pour explorer l'circoncircle"
+    },
+    "nl": {
+        "_name": "Aangeschreven middelpunt",
+        "hint": "Sleep een hoekpunt om de ingeschreven cirkel te verkennen"
+    },
     "skr-arab": {
         "_name": "اندرونی گرد مرکز",
         "hint": "اندرونی دائرہ ݙیکھݨ کیتے کوئی وی سرا گھسیٹو"
-    },
-    "ko": {
-        "_name": "내심",
-        "hint": "꼭짓점을 드래그해서 내접원을 탐구하세요"
     },
     "en": {
         "_name": "Incentre",
         "hint": "Drag any vertex to explore the incircle"
     },
-    "it": {
-        "hint": "Trascina un vertice qualsiasi per esplorare il cerchio"
+    "ko": {
+        "_name": "내심",
+        "hint": "꼭짓점을 드래그해서 내접원을 탐구하세요"
     },
-    "qqq": {
-        "_name": "Name of the Incentre module",
-        "hint": "Instruction text for the interactive triangle."
+    "mk": {
+        "_name": "Центар на впишана кружница",
+        "hint": "Повлечете некое теме за да ја истражите впишаната кружница"
     },
     "ga": {
         "_name": "Lárionad",
         "hint": "Tarraing aon bhuaicphointe chun an ciorcal istigh a iniúchadh"
     },
-    "es": {
-        "_name": "Incentro",
-        "hint": "Arrastra un vértice para explorar el incírculo"
-    },
-    "mk": {
-        "_name": "Центар на впишана кружница",
-        "hint": "Повлечете некое теме за да ја истражите впишаната кружница"
+    "qqq": {
+        "_name": "Name of the Incentre module",
+        "hint": "Instruction text for the interactive triangle."
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

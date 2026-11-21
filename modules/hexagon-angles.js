@@ -10,32 +10,14 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "nl": {
-        "2quads": "2 vierhoeken × 360°",
-        "4triangles": "4 driehoeken × 180°",
-        "_name": "Hoeken van een zeshoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "↺ Opnieuw instellen",
-        "total": "Totaal",
-        "hint": "Verdeel de zeshoek in driehoeken of vierhoeken om de som van de hoeken te zien"
-    },
-    "fr": {
-        "2quads": "2 quadrilatères × 360°",
-        "4triangles": "4 triangles × 180°",
-        "_name": "Angles de l’hexagone",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "↺ Réinitialiser",
+    "es": {
+        "2quads": "2 cuadriláteros × 360°",
+        "4triangles": "4 triángulos × 180°",
+        "_name": "Ángulos del hexágono",
+        "interiorAngles": "Ángulos interiores",
+        "reset": "↺ Reiniciar",
         "total": "Total",
-        "hint": "Décomposer l'hexagone en triangles ou quadrilatères"
-    },
-    "tr": {
-        "2quads": "2 dörtgen × 360°",
-        "4triangles": "4 üçgen × 180°",
-        "_name": "Altıgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "↺ Sıfırla",
-        "total": "Toplam",
-        "hint": "Altgeni, üçgenlere veya dörtgenlere ayırın"
+        "hint": "Descompone el hexágono en triángulos o cuadrangulares"
     },
     "eu": {
         "2quads": "2 lauki × 360°",
@@ -55,6 +37,36 @@ var messages = /* I18N_START */ {
         "total": "Spolu",
         "hint": "Rozložte šesťuholník na trojuholníky alebo štvoruholníky"
     },
+    "tr": {
+        "2quads": "2 dörtgen × 360°",
+        "4triangles": "4 üçgen × 180°",
+        "_name": "Altıgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "↺ Sıfırla",
+        "total": "Toplam",
+        "hint": "Altgeni, üçgenlere veya dörtgenlere ayırın"
+    },
+    "ca": {
+        "total": "Total"
+    },
+    "fr": {
+        "2quads": "2 quadrilatères × 360°",
+        "4triangles": "4 triangles × 180°",
+        "_name": "Angles de l’hexagone",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "↺ Réinitialiser",
+        "total": "Total",
+        "hint": "Décomposer l'hexagone en triangles ou quadrilatères"
+    },
+    "nl": {
+        "2quads": "2 vierhoeken × 360°",
+        "4triangles": "4 driehoeken × 180°",
+        "_name": "Hoeken van een zeshoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "↺ Opnieuw instellen",
+        "total": "Totaal",
+        "hint": "Verdeel de zeshoek in driehoeken of vierhoeken om de som van de hoeken te zien"
+    },
     "skr-arab": {
         "2quads": "2 چوکور × 360°",
         "4triangles": "4 مثلث × 180°",
@@ -63,18 +75,6 @@ var messages = /* I18N_START */ {
         "reset": "↺ دوبارہ",
         "total": "کل",
         "hint": "مسدس کوں مثلثاں یا چوکوراں وچ ونڈو"
-    },
-    "lb": {
-        "4triangles": "4 Dräiecken × 180°"
-    },
-    "ko": {
-        "2quads": "2개의 사각형 × 360°",
-        "4triangles": "4개의 삼각형 × 180°",
-        "_name": "육각형의 각들",
-        "interiorAngles": "내부 각들",
-        "reset": "↺ 초기화",
-        "total": "합계",
-        "hint": "육각형을 삼각형이나 사각형으로 분해하세요."
     },
     "en": {
         "2quads": "2 quadrilaterals × 360°",
@@ -85,17 +85,26 @@ var messages = /* I18N_START */ {
         "total": "Total",
         "hint": "Decompose the hexagon into triangles or quadrilaterals"
     },
-    "ca": {
-        "total": "Total"
+    "ko": {
+        "2quads": "2개의 사각형 × 360°",
+        "4triangles": "4개의 삼각형 × 180°",
+        "_name": "육각형의 각들",
+        "interiorAngles": "내부 각들",
+        "reset": "↺ 초기화",
+        "total": "합계",
+        "hint": "육각형을 삼각형이나 사각형으로 분해하세요."
     },
-    "qqq": {
-        "2quads": "Decomposition label showing 2 quadrilaterals × 360°",
-        "4triangles": "Decomposition label showing 4 triangles × 180°",
-        "_name": "Name of the Hexagon Angles module",
-        "interiorAngles": "Heading for the interior angles section",
-        "reset": "Button label to reset the visualisation",
-        "total": "Label for the total sum of interior angles",
-        "hint": "Instruction text for the hexagon angle decomposition applet"
+    "mk": {
+        "2quads": "2 четириаголника × 360°",
+        "4triangles": "4 триаголници × 180°",
+        "_name": "Агли на шестаголник",
+        "interiorAngles": "Внатрешни агли",
+        "reset": "↺ Одново",
+        "total": "Вкупно",
+        "hint": "Разложете го шестаголникот на триаголници или четириаголници"
+    },
+    "lb": {
+        "4triangles": "4 Dräiecken × 180°"
     },
     "ga": {
         "2quads": "2 cheathairshleasán × 360°",
@@ -106,23 +115,14 @@ var messages = /* I18N_START */ {
         "total": "Iomlán",
         "hint": "Déan an heicseagán a dhíscaoileadh ina thriantáin nó ina cheathairshleasáin"
     },
-    "es": {
-        "2quads": "2 cuadriláteros × 360°",
-        "4triangles": "4 triángulos × 180°",
-        "_name": "Ángulos del hexágono",
-        "interiorAngles": "Ángulos interiores",
-        "reset": "↺ Reiniciar",
-        "total": "Total",
-        "hint": "Descompone el hexágono en triángulos o cuadrangulares"
-    },
-    "mk": {
-        "2quads": "2 четириаголника × 360°",
-        "4triangles": "4 триаголници × 180°",
-        "_name": "Агли на шестаголник",
-        "interiorAngles": "Внатрешни агли",
-        "reset": "↺ Одново",
-        "total": "Вкупно",
-        "hint": "Разложете го шестаголникот на триаголници или четириаголници"
+    "qqq": {
+        "2quads": "Decomposition label showing 2 quadrilaterals × 360°",
+        "4triangles": "Decomposition label showing 4 triangles × 180°",
+        "_name": "Name of the Hexagon Angles module",
+        "interiorAngles": "Heading for the interior angles section",
+        "reset": "Button label to reset the visualisation",
+        "total": "Label for the total sum of interior angles",
+        "hint": "Instruction text for the hexagon angle decomposition applet"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';
