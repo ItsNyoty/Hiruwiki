@@ -420,28 +420,110 @@ skr-arab:
     update_rules_heading: اپ ڈیٹ دے اصول
     hint: تکراراں دا حساب کر کے دوڑی مطابقت ݙیکھو
   sound-wave:
+    _name: آواز دی لہر
+    hint: سلائیڈر ہلاؤ تے تبدیلی سݨݨ کیتے “سݨو” دباؤ
+    play: سݨو
     stop: روکو
+    noAudio: تہاݙا براؤزر آواز کائنی چلا سڳدا
+    frequency: تعدد
+    amplitude: وسعت
+    waveform: موج دی شکل
+    sine: سائن
+    triangle: تکون
     square: مربع
+    sawtooth: آرا دانت
     period: دورانیہ
+    wavelength: ہوا وچ موج لمبائی
+    note: قریب ترین نوٹ
+    window: 'وقت کھڑکی: 10 ms · حرکت سست کر ݙتی ڳئی'
+    timeAxis: وقت →
     pressurePlus: + دباؤ
     pressureMinus: − دباؤ
+    amplitudeMark: وسعت
+    noteNames: C C♯ D D♯ E F F♯ G G♯ A A♯ B
+    octaveOffset: "0"
   harmonics:
+    _name: ہارمونکس تے آواز دی کیفیت
+    hint: 'ہکے سر تے بلندی، وکھری کیفیت: ہارمونکس بدلو تے سݨو'
     play: سݨو
+    stop: رکو
+    noAudio: تہاݙا براؤزر آواز کائنی چلا سڳدا
+    showComponents: جز ݙکھاؤ
     presets: پہلے توں طے شدہ
+    presetSine: خالص سائن
+    presetFlute: بانسری
+    presetClarinet: کلیرینیٹ
     presetViolin: وایلن
+    presetOboe: اوبو
+    harmonics: ہارمونکس (طاقت)
+    removeFundamental: بنیادی ہٹاؤ
+    harmonicAria: ہارمونک $1 دی طاقت
+    fundamental: بنیادی تعدد
+    periods: 3 دور
+    timeAxis: وقت →
+    silence: 'خاموشی: ہر ہارمونک صفر تے ہے'
   sound-propagation:
+    _name: آواز دی اشاعت
+    hint: 'نمایاں ذرہ اڳوں نئیں ودھدا: او اپݨی جاء تے تھرتھریندا ہے۔ جیڑھی شے سفر
+      کریندی ہے او لہر ہے۔'
     pause: اجھکو
+    resume: ول شروع کرو
+    slowNote: حرکت 500× سست کر ݙتی ڳئی ہے (ہر ذریعے وچ برابر)
     medium: درمیانہ
     air: ہوا
     water: پاݨی
+    steel: سٹیل
+    frequency: تعدد
+    temperature: ہوا دا درجہ حرارت
+    speed: آواز دی رفتار
+    wavelength: طول موج (λ = v / f)
+    time100: 100 میٹر سفر کرݨ دا ویلا
+    distanceAxis: فاصلہ →
+    particles: ذرے
     pressure: دباؤ
     compression: کمپریشن
+    rarefaction: تخفیف
   doppler:
+    _name: ڈوپلر اثر
+    hint: نیڑے آوݨ تے لہراں اکٹھیاں تھی ویندیاں ہن (ودھ سر)؛ دور ونڄݨ تے او پھیل ویندیاں
+      ہن (گھٹ سر)
     play: سݨو
+    stop: روکو
     restart: ولدا چلاؤ
+    noAudio: تہاڈا براؤزر آواز نئیں چلا سڳدا
+    dragNote: سݨݨ آلے کوں گھسیٹو · حرکت سست کر ݙتی ڳئی ہے
+    speed: ماخذ دی رفتار
+    emitted: ماخذ توں خارج
+    received: سݨݨ آلے کوں موصول
     change: وٹاؤ
+    silence: خاموشی
+    notArrived: آواز ہالی نئیں پہنچی
+    shock: صدمے دی لہر!
+    pileUp: لہر دے اڳلے حصے اکٹھے تھی ڳئے
+    higher: ودھ
+    lower: گھٹ
+    listener: سݨݨ آلا
     source: ماخذ
+    cone: ماک مخروط (صدمے دی لہر)
+    canvasLabel: ہک حرکت کریندا آواز ماخذ تے ہک سݨݨ آلا۔ سݨݨ آلے کوں ہلاوݨ واسطے تیر
+      آلے بٹن ورتو۔
   echo:
+    _name: گونج تے بازگشت
+    hint: 'کن کوں ݙو آوازاں دے وچکار تقریباً 0.1 سیکنڈ چاہیدا ہے تاں جو انہاں کوں
+      وکھرا سݨ سڳے: گونج سݨݨ واسطے کندھ 17 میٹر توں ودھ دور ہووݨی چاہیدی ہے'
+    clap: تاڑی
+    noAudio: تہاڈا براؤزر آواز نئیں چلا سڳدا
+    note: حقیقی ویلے وچ آواز تے لہر
+    distance: کندھ توں فاصلہ
+    delay: گونج دی تاخیر
+    heard: تساں کیا سݨدے ہو
+    echo: 'گونج: ݙو آوازاں'
+    reverb: 'بازگشت: ہک لمبی آواز'
     person: تساں
     wall: کندھ
+    timeAxis: ویلا (ملی سیکنڈ)
+    fusion: کن ولوں جڑے ہوئے
+    direct: تاڑی
+    reflected: گونج
+    canvasLabel: ہک بندہ کندھ دے سامݨے، تے تاڑی تے اوندی گونج نال ہک ٹائم لائن۔
 ...
