@@ -17,19 +17,19 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "es": {
-        "_name": "Pendiente",
-        "undefined": "Línea vertical → pendiente indefinida",
-        "hint": "Arrastra los puntos para ver el cálculo de la pendiente",
-        "point1": "Punto P₁",
-        "point2": "Punto P₂",
-        "coords1": "Coordenadas de P₁",
-        "coords2": "Coordenadas de P₂",
-        "rise": "Elevación (Δy)",
-        "run": "Avance (Δx)",
-        "slope": "Pendiente (m)",
-        "slopeCard": "Pendiente",
-        "pointsCard": "Puntos"
+    "fr": {
+        "_name": "Pente",
+        "undefined": "Ligne verticale → pente indéfinie",
+        "hint": "Faites glisser les points pour voir le calcul de la pente",
+        "point1": "Point P₁",
+        "point2": "Point P₂",
+        "coords1": "Coordonnées de P₁",
+        "coords2": "Coordonnées de P₂",
+        "rise": "Montée (Δy)",
+        "run": "Course (Δx)",
+        "slope": "Pente (m)",
+        "slopeCard": "Pente",
+        "pointsCard": "Points"
     },
     "eu": {
         "_name": "Maldia",
@@ -45,57 +45,33 @@ var messages = /* I18N_START */ {
         "slopeCard": "Malda",
         "pointsCard": "Puntuak"
     },
-    "sk": {
-        "_name": "Smernica",
-        "undefined": "Zvislá priamka → smernica nie je definovaná",
-        "hint": "Potiahnutím bodov zobrazíte výpočet smernice",
-        "point1": "Bod P₁",
-        "point2": "Bod P₂",
-        "coords1": "Súradnice P₁",
-        "coords2": "Súradnice P₂",
-        "rise": "Zmena y (Δy)",
-        "run": "Zmena x (Δx)",
-        "slope": "Smernica (m)",
-        "slopeCard": "Smernica",
-        "pointsCard": "Body"
+    "es": {
+        "_name": "Pendiente",
+        "undefined": "Línea vertical → pendiente indefinida",
+        "hint": "Arrastra los puntos para ver el cálculo de la pendiente",
+        "point1": "Punto P₁",
+        "point2": "Punto P₂",
+        "coords1": "Coordenadas de P₁",
+        "coords2": "Coordenadas de P₂",
+        "rise": "Elevación (Δy)",
+        "run": "Avance (Δx)",
+        "slope": "Pendiente (m)",
+        "slopeCard": "Pendiente",
+        "pointsCard": "Puntos"
     },
-    "tr": {
-        "_name": "Eğim",
-        "undefined": "Dikey çizgi → eğim belirsiz",
-        "hint": "Eğim hesaplamasını görmek için noktaları sürükleyin.",
-        "point1": "P₁ Noktası",
-        "point2": "P₂ Noktası",
-        "coords1": "P₁ koordinatları",
-        "coords2": "P₂ koordinatları",
-        "rise": "Yükseklik artışı (Δy)"
-    },
-    "fr": {
-        "_name": "Pente",
-        "undefined": "Ligne verticale → pente indéfinie",
-        "hint": "Faites glisser les points pour voir le calcul de la pente",
-        "point1": "Point P₁",
-        "point2": "Point P₂",
-        "coords1": "Coordonnées de P₁",
-        "coords2": "Coordonnées de P₂",
-        "rise": "Montée (Δy)",
-        "run": "Course (Δx)",
-        "slope": "Pente (m)",
-        "slopeCard": "Pente",
-        "pointsCard": "Points"
-    },
-    "nl": {
-        "_name": "Helling",
-        "undefined": "Verticale lijn → helling ongedefinieerd",
-        "hint": "Sleep de punten om de hellingsberekening te zien",
-        "point1": "Punt P₁",
-        "point2": "Punt P₂",
-        "coords1": "Coördinaten van P₁",
-        "coords2": "Coördinaten van P₂",
-        "rise": "Stijging (Δy)",
-        "run": "Aanloop (Δx)",
-        "slope": "Helling (m)",
-        "slopeCard": "Helling",
-        "pointsCard": "Punten"
+    "qqq": {
+        "_name": "Name of the Slope module",
+        "undefined": "Message shown when the line is vertical and the slope is undefined",
+        "hint": "Instruction text for the slope calculation interaction",
+        "point1": "name of the first point",
+        "point2": "name of the second point",
+        "coords1": "coordinates of first point",
+        "coords2": "coordinates of second point",
+        "rise": "message for the vertical distance",
+        "run": "message for the horizontal distance",
+        "slope": "name of the division of both",
+        "slopeCard": "title of the slope section",
+        "pointsCard": "title used in the points section"
     },
     "skr-arab": {
         "_name": "ڈھلوان",
@@ -111,19 +87,19 @@ var messages = /* I18N_START */ {
         "slopeCard": "ڈھلوان",
         "pointsCard": "نقطے"
     },
-    "en": {
-        "_name": "Slope",
-        "undefined": "Vertical line → slope undefined",
-        "hint": "Drag the points to see the slope calculation",
-        "point1": "Point P₁",
-        "point2": "Point P₂",
-        "coords1": "P₁ coordinates",
-        "coords2": "P₂ coordinates",
-        "rise": "Rise (Δy)",
-        "run": "Run (Δx)",
-        "slope": "Slope (m)",
-        "slopeCard": "Slope",
-        "pointsCard": "Points"
+    "ga": {
+        "_name": "Fána",
+        "undefined": "Líne ingearach → fána neamhshainithe",
+        "hint": "Tarraing na pointí chun ríomh an fhána a fheiceáil",
+        "point1": "Pointe P₁",
+        "point2": "Pointe P₂",
+        "coords1": "Comhordanáidí P₁",
+        "coords2": "Comhordanáidí P₂",
+        "rise": "Ardú (Δy)",
+        "run": "Rith (Δx)",
+        "slope": "Fána (m)",
+        "slopeCard": "Fána",
+        "pointsCard": "Pointí"
     },
     "ko": {
         "_name": "기울기",
@@ -139,6 +115,65 @@ var messages = /* I18N_START */ {
         "slopeCard": "기울기",
         "pointsCard": "점"
     },
+    "nl": {
+        "_name": "Helling",
+        "undefined": "Verticale lijn → helling ongedefinieerd",
+        "hint": "Sleep de punten om de hellingsberekening te zien",
+        "point1": "Punt P₁",
+        "point2": "Punt P₂",
+        "coords1": "Coördinaten van P₁",
+        "coords2": "Coördinaten van P₂",
+        "rise": "Stijging (Δy)",
+        "run": "Aanloop (Δx)",
+        "slope": "Helling (m)",
+        "slopeCard": "Helling",
+        "pointsCard": "Punten"
+    },
+    "lb": {
+        "point1": "Punkt P₁",
+        "point2": "Punkt P₂",
+        "coords1": "Koordinate vu P₁",
+        "coords2": "Koordinate vu P₂",
+        "pointsCard": "Punkten"
+    },
+    "tr": {
+        "_name": "Eğim",
+        "undefined": "Dikey çizgi → eğim belirsiz",
+        "hint": "Eğim hesaplamasını görmek için noktaları sürükleyin.",
+        "point1": "P₁ Noktası",
+        "point2": "P₂ Noktası",
+        "coords1": "P₁ koordinatları",
+        "coords2": "P₂ koordinatları",
+        "rise": "Yükseklik artışı (Δy)"
+    },
+    "sk": {
+        "_name": "Smernica",
+        "undefined": "Zvislá priamka → smernica nie je definovaná",
+        "hint": "Potiahnutím bodov zobrazíte výpočet smernice",
+        "point1": "Bod P₁",
+        "point2": "Bod P₂",
+        "coords1": "Súradnice P₁",
+        "coords2": "Súradnice P₂",
+        "rise": "Zmena y (Δy)",
+        "run": "Zmena x (Δx)",
+        "slope": "Smernica (m)",
+        "slopeCard": "Smernica",
+        "pointsCard": "Body"
+    },
+    "en": {
+        "_name": "Slope",
+        "undefined": "Vertical line → slope undefined",
+        "hint": "Drag the points to see the slope calculation",
+        "point1": "Point P₁",
+        "point2": "Point P₂",
+        "coords1": "P₁ coordinates",
+        "coords2": "P₂ coordinates",
+        "rise": "Rise (Δy)",
+        "run": "Run (Δx)",
+        "slope": "Slope (m)",
+        "slopeCard": "Slope",
+        "pointsCard": "Points"
+    },
     "mk": {
         "_name": "Наклон",
         "undefined": "Вертикала → недефиниран наклон",
@@ -152,41 +187,6 @@ var messages = /* I18N_START */ {
         "slope": "Наклон (m)",
         "slopeCard": "Наклон",
         "pointsCard": "Точки"
-    },
-    "lb": {
-        "point1": "Punkt P₁",
-        "point2": "Punkt P₂",
-        "coords1": "Koordinate vu P₁",
-        "coords2": "Koordinate vu P₂",
-        "pointsCard": "Punkten"
-    },
-    "ga": {
-        "_name": "Fána",
-        "undefined": "Líne ingearach → fána neamhshainithe",
-        "hint": "Tarraing na pointí chun ríomh an fhána a fheiceáil",
-        "point1": "Pointe P₁",
-        "point2": "Pointe P₂",
-        "coords1": "Comhordanáidí P₁",
-        "coords2": "Comhordanáidí P₂",
-        "rise": "Ardú (Δy)",
-        "run": "Rith (Δx)",
-        "slope": "Fána (m)",
-        "slopeCard": "Fána",
-        "pointsCard": "Pointí"
-    },
-    "qqq": {
-        "_name": "Name of the Slope module",
-        "undefined": "Message shown when the line is vertical and the slope is undefined",
-        "hint": "Instruction text for the slope calculation interaction",
-        "point1": "name of the first point",
-        "point2": "name of the second point",
-        "coords1": "coordinates of first point",
-        "coords2": "coordinates of second point",
-        "rise": "message for the vertical distance",
-        "run": "message for the horizontal distance",
-        "slope": "name of the division of both",
-        "slopeCard": "title of the slope section",
-        "pointsCard": "title used in the points section"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

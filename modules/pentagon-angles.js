@@ -10,13 +10,13 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "es": {
-        "3triangles": "3 triángulos × 180°",
-        "_name": "Ángulos del pentágono",
-        "interiorAngles": "Ángulos interiores",
-        "reset": "↺ Reiniciar",
+    "fr": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Angles du pentagone",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "↺ Réinitialiser",
         "total": "Total",
-        "hint": "Descompone el pentágono en triángulos"
+        "hint": "Décomposer le pentagone en triangles"
     },
     "eu": {
         "3triangles": "3 triangelu × 180°",
@@ -26,43 +26,21 @@ var messages = /* I18N_START */ {
         "total": "Guztira",
         "hint": "Pentagonoa triangeluetan deskonposatu"
     },
-    "sk": {
-        "3triangles": "3 trojuholníky × 180°",
-        "_name": "Uhly päťuholníka",
-        "interiorAngles": "Vnútorné uhly",
-        "reset": "↺ Vynulovať",
-        "total": "Spolu",
-        "hint": "Rozložte päťuholník na trojuholníky"
-    },
-    "tr": {
-        "3triangles": "3 üçgen × 180°",
-        "_name": "Beşgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "↺ Sıfırla",
-        "total": "Toplam",
-        "hint": "Beşgeni üçgenlere ayırın"
-    },
-    "ca": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Angles del Pentàgon",
-        "interiorAngles": "Angles interiors",
-        "total": "Total"
-    },
-    "fr": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Angles du pentagone",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "↺ Réinitialiser",
+    "es": {
+        "3triangles": "3 triángulos × 180°",
+        "_name": "Ángulos del pentágono",
+        "interiorAngles": "Ángulos interiores",
+        "reset": "↺ Reiniciar",
         "total": "Total",
-        "hint": "Décomposer le pentagone en triangles"
+        "hint": "Descompone el pentágono en triángulos"
     },
-    "nl": {
-        "3triangles": "3 driehoeken × 180°",
-        "_name": "Hoeken van een vijfhoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "↺ Opnieuw instellen",
-        "total": "Totaal",
-        "hint": "Verplaats de hoeken om de figuur te vervormen"
+    "qqq": {
+        "3triangles": "Decomposition label showing 3 triangles × 180°",
+        "_name": "Name of the Pentagon Angles module",
+        "interiorAngles": "Heading for the interior angles section",
+        "reset": "Button label to reset the visualisation",
+        "total": "Label for the total sum of interior angles",
+        "hint": "Instruction text for the pentagon angle decomposition applet"
     },
     "skr-arab": {
         "3triangles": "3 مثلث × 180°",
@@ -72,13 +50,13 @@ var messages = /* I18N_START */ {
         "total": "کل",
         "hint": "پینٹاگون کوں مثلثاں وچ ونڈو"
     },
-    "en": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Pentagon Angles",
-        "interiorAngles": "Interior angles",
-        "reset": "↺ Reset",
-        "total": "Total",
-        "hint": "Decompose the pentagon into triangles"
+    "ga": {
+        "3triangles": "3 thriantán × 180°",
+        "_name": "Uillinneacha an Pheinteagáin",
+        "interiorAngles": "Uillinneacha inmheánacha",
+        "reset": "↺ Athshocraigh",
+        "total": "Iomlán",
+        "hint": "Déan an peinteagán a dhíscaoileadh ina thriantáin"
     },
     "ko": {
         "3triangles": "3개의 삼각형 × 180°",
@@ -88,6 +66,47 @@ var messages = /* I18N_START */ {
         "total": "합계",
         "hint": "오각형을 삼각형으로 분해하세요"
     },
+    "ca": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Angles del Pentàgon",
+        "interiorAngles": "Angles interiors",
+        "total": "Total"
+    },
+    "nl": {
+        "3triangles": "3 driehoeken × 180°",
+        "_name": "Hoeken van een vijfhoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "↺ Opnieuw instellen",
+        "total": "Totaal",
+        "hint": "Verplaats de hoeken om de figuur te vervormen"
+    },
+    "lb": {
+        "3triangles": "3 Dräiecken × 180°"
+    },
+    "tr": {
+        "3triangles": "3 üçgen × 180°",
+        "_name": "Beşgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "↺ Sıfırla",
+        "total": "Toplam",
+        "hint": "Beşgeni üçgenlere ayırın"
+    },
+    "sk": {
+        "3triangles": "3 trojuholníky × 180°",
+        "_name": "Uhly päťuholníka",
+        "interiorAngles": "Vnútorné uhly",
+        "reset": "↺ Vynulovať",
+        "total": "Spolu",
+        "hint": "Rozložte päťuholník na trojuholníky"
+    },
+    "en": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Pentagon Angles",
+        "interiorAngles": "Interior angles",
+        "reset": "↺ Reset",
+        "total": "Total",
+        "hint": "Decompose the pentagon into triangles"
+    },
     "mk": {
         "3triangles": "3 триаголници × 180°",
         "_name": "Агли на петаголник",
@@ -95,25 +114,6 @@ var messages = /* I18N_START */ {
         "reset": "↺ Одново",
         "total": "Вкупно",
         "hint": "Разложи го петаголникот на триаголници"
-    },
-    "lb": {
-        "3triangles": "3 Dräiecken × 180°"
-    },
-    "ga": {
-        "3triangles": "3 thriantán × 180°",
-        "_name": "Uillinneacha an Pheinteagáin",
-        "interiorAngles": "Uillinneacha inmheánacha",
-        "reset": "↺ Athshocraigh",
-        "total": "Iomlán",
-        "hint": "Déan an peinteagán a dhíscaoileadh ina thriantáin"
-    },
-    "qqq": {
-        "3triangles": "Decomposition label showing 3 triangles × 180°",
-        "_name": "Name of the Pentagon Angles module",
-        "interiorAngles": "Heading for the interior angles section",
-        "reset": "Button label to reset the visualisation",
-        "total": "Label for the total sum of interior angles",
-        "hint": "Instruction text for the pentagon angle decomposition applet"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

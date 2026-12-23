@@ -10,53 +10,53 @@
 (function () {
   /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
   var messages = /* I18N_START */ {
-    "es": {
-        "_name": "Ortocentro",
-        "hint": "Arrastra un vértice para ver cómo se mueve el ortocentro"
+    "fr": {
+        "_name": "Orthocentre",
+        "hint": "Tirez n'importe quel sommet pour voir comment l' orthocentre change"
     },
     "eu": {
         "_name": "Ortozentro",
         "hint": "Edozein erpin mugitu ortozentroa nola mugitzen den ikusteko"
     },
-    "sk": {
-        "_name": "Ortocentrum",
-        "hint": "Potiahnutím ľubovoľného vrcholu uvidíte, ako sa ortocentrum mení"
+    "es": {
+        "_name": "Ortocentro",
+        "hint": "Arrastra un vértice para ver cómo se mueve el ortocentro"
     },
-    "tr": {
-        "_name": "Yükseklik merkezi",
-        "hint": "Herhangi bir köşeyi sürükleyerek yükseklik merkezinin nasıl değiştiğini görün (Ölçek: 1 cm = 40 px)"
-    },
-    "fr": {
-        "_name": "Orthocentre",
-        "hint": "Tirez n'importe quel sommet pour voir comment l' orthocentre change"
-    },
-    "nl": {
-        "_name": "Hoogtepunt van een driehoek",
-        "hint": "Sleep een hoekpunt om te zien hoe het hoogtepunt verandert"
+    "qqq": {
+        "_name": "Name of the Orthocentre module",
+        "hint": "Instruction text shown in the footer."
     },
     "skr-arab": {
         "_name": "قائم مرکز",
         "hint": "قائم مرکز کین٘ویں بدلدے اے ݙیکھݨ کیتے کوئی وی سرا گھسیٹو"
     },
-    "en": {
-        "_name": "Orthocentre",
-        "hint": "Drag any vertex to see how the orthocentre changes"
+    "ga": {
+        "_name": "Ortalár",
+        "hint": "Tarraing aon bhuaicphointe chun a fheiceáil conas a athraíonn an t-ortha-lárionad"
     },
     "ko": {
         "_name": "수심",
         "hint": "꼭짓점을 드래그해서 수심이 어떻게 바뀌는지를 확인하세요"
     },
+    "nl": {
+        "_name": "Hoogtepunt van een driehoek",
+        "hint": "Sleep een hoekpunt om te zien hoe het hoogtepunt verandert"
+    },
+    "tr": {
+        "_name": "Yükseklik merkezi",
+        "hint": "Herhangi bir köşeyi sürükleyerek yükseklik merkezinin nasıl değiştiğini görün (Ölçek: 1 cm = 40 px)"
+    },
+    "sk": {
+        "_name": "Ortocentrum",
+        "hint": "Potiahnutím ľubovoľného vrcholu uvidíte, ako sa ortocentrum mení"
+    },
+    "en": {
+        "_name": "Orthocentre",
+        "hint": "Drag any vertex to see how the orthocentre changes"
+    },
     "mk": {
         "_name": "Ортоцентар",
         "hint": "Повлечете некое теме за да видите како се менува ортоцентарот"
-    },
-    "ga": {
-        "_name": "Ortalár",
-        "hint": "Tarraing aon bhuaicphointe chun a fheiceáil conas a athraíonn an t-ortha-lárionad"
-    },
-    "qqq": {
-        "_name": "Name of the Orthocentre module",
-        "hint": "Instruction text shown in the footer."
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

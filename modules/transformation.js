@@ -4,21 +4,21 @@
     
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "es": {
-        "_name": "Transformaciones",
-        "angle": "Ángulo",
-        "enlargement": "Homotecia",
-        "hintEnlargement": "Mueve el punto naranja para establecer el centro de la homotecia.",
-        "hintReflection": "Mueve ambos puntos naranjes para crear la línea de simetría.",
-        "hintRotation": "Mueve el punto naranja para establecer el centro de rotación.",
-        "hintTranslation": "Usa los controles deslizantes para trasladar el objeto.",
+    "fr": {
+        "_name": "Transformations",
+        "angle": "Angle",
+        "enlargement": "Homothétie",
+        "hintEnlargement": "Déplacez le point orange pour définir le centre de l'homothétie.",
+        "hintReflection": "Déplacez les deux points oranges pour créer la ligne de symétrie.",
+        "hintRotation": "Déplacez le point orange pour définir le centre de rotation.",
+        "hintTranslation": "Utilisez les curseurs pour translater l'objet.",
         "horizontal": "Horizontal",
-        "reflection": "Simetría",
-        "rotation": "Rotación",
-        "transformations": "Transformaciones",
-        "translation": "Traslación",
+        "reflection": "Symétrie",
+        "rotation": "Rotation",
+        "transformations": "Transformations",
+        "translation": "Translation",
         "vertical": "Vertical",
-        "hint": "Elige una transformación para verla en acción. Usa los puntos azules para cambiar la forma del triángulo."
+        "hint": "Choisissez une transformation pour la voir en action. Utilisez les points bleus pour changer la forme du triangle"
     },
     "eu": {
         "_name": "Transformazioak",
@@ -36,60 +36,37 @@ var messages = /* I18N_START */ {
         "vertical": "Bertikala",
         "hint": "Aukeratu transformazio bat martxan ikusteko. Erabili puntu urdinak triangeluaren forma aldatzeko."
     },
-    "sk": {
-        "_name": "Transformácie",
-        "angle": "Uhol",
-        "enlargement": "Rovnoľahlosť",
-        "hintEnlargement": "Posuňte oranžový bod na nastavenie stredu rovnoľahlosti.",
-        "hintReflection": "Posuňte oba oranžové body na vytvorenie osi súmernosti.",
-        "hintRotation": "Posuňte oranžový bod na nastavenie stredu otočenia.",
-        "hintTranslation": "Pomocou posuvníkov posuňte objekt.",
-        "horizontal": "Vodorovne",
-        "reflection": "Osová súmernosť",
-        "rotation": "Otočenie",
-        "transformations": "Transformácie",
-        "translation": "Posunutie",
-        "vertical": "Zvisle",
-        "hint": "Vyberte transformáciu a uvidíte ju v akcii. Pomocou modrých bodov zmeníte tvar trojuholníka"
-    },
-    "ca": {
-        "angle": "Angle",
-        "enlargement": "Ampliació",
-        "horizontal": "Horitzontal",
-        "rotation": "Rotació",
-        "vertical": "Vertical"
-    },
-    "fr": {
-        "_name": "Transformations",
-        "angle": "Angle",
-        "enlargement": "Homothétie",
-        "hintEnlargement": "Déplacez le point orange pour définir le centre de l'homothétie.",
-        "hintReflection": "Déplacez les deux points oranges pour créer la ligne de symétrie.",
-        "hintRotation": "Déplacez le point orange pour définir le centre de rotation.",
-        "hintTranslation": "Utilisez les curseurs pour translater l'objet.",
+    "es": {
+        "_name": "Transformaciones",
+        "angle": "Ángulo",
+        "enlargement": "Homotecia",
+        "hintEnlargement": "Mueve el punto naranja para establecer el centro de la homotecia.",
+        "hintReflection": "Mueve ambos puntos naranjes para crear la línea de simetría.",
+        "hintRotation": "Mueve el punto naranja para establecer el centro de rotación.",
+        "hintTranslation": "Usa los controles deslizantes para trasladar el objeto.",
         "horizontal": "Horizontal",
-        "reflection": "Symétrie",
-        "rotation": "Rotation",
-        "transformations": "Transformations",
-        "translation": "Translation",
+        "reflection": "Simetría",
+        "rotation": "Rotación",
+        "transformations": "Transformaciones",
+        "translation": "Traslación",
         "vertical": "Vertical",
-        "hint": "Choisissez une transformation pour la voir en action. Utilisez les points bleus pour changer la forme du triangle"
+        "hint": "Elige una transformación para verla en acción. Usa los puntos azules para cambiar la forma del triángulo."
     },
-    "nl": {
-        "_name": "Transformaties",
-        "angle": "Hoek",
-        "enlargement": "Vergroting",
-        "hintEnlargement": "Verplaats het oranje punt om het centrum van de vergroting in te stellen.",
-        "hintReflection": "Verplaats beide oranje punten om de spiegellijn te maken.",
-        "hintRotation": "Verplaats het oranje punt om het draaipunt in te stellen.",
-        "hintTranslation": "Gebruik de schuifregelaars om het object te verplaatsen.",
-        "horizontal": "Horizontaal",
-        "reflection": "Spiegeling",
-        "rotation": "Rotatie",
-        "transformations": "Transformaties",
-        "translation": "Translatie",
-        "vertical": "Verticaal",
-        "hint": "Kies een transformatie om deze in actie te zien. Gebruik de blauwe stippen om de vorm van de driehoek te wijzigen"
+    "qqq": {
+        "_name": "Name of the Transformations module",
+        "angle": "Label for the rotation angle slider",
+        "enlargement": "Button label and heading for the enlargement transformation",
+        "hintEnlargement": "Instruction text for the enlargement mode",
+        "hintReflection": "Instruction text for the reflection mode",
+        "hintRotation": "Instruction text for the rotation mode",
+        "hintTranslation": "Instruction text for the translation mode",
+        "horizontal": "Label for the horizontal translation slider",
+        "reflection": "Button label and heading for the reflection transformation",
+        "rotation": "Button label and heading for the rotation transformation",
+        "transformations": "Main heading for the transformations panel",
+        "translation": "Button label and heading for the translation transformation",
+        "vertical": "Label for the vertical translation slider",
+        "hint": "Instruction text for the transformation module"
     },
     "skr-arab": {
         "_name": "تبدیلی",
@@ -107,21 +84,21 @@ var messages = /* I18N_START */ {
         "vertical": "عمودی",
         "hint": "عمل وچ ویکھݨ کیتے کوئی تبدیلی چݨو۔ مثلث دی شکل بدلݨ کیتے نیلے نقطے استعمال کرو۔"
     },
-    "en": {
-        "_name": "Transformations",
-        "angle": "Angle",
-        "enlargement": "Enlargement",
-        "hintEnlargement": "Move the orange point to set the center of enlargement.",
-        "hintReflection": "Move both orange points to create the mirror line.",
-        "hintRotation": "Move the orange point to set the center of rotation.",
-        "hintTranslation": "Use the sliders to translate the object.",
-        "horizontal": "Horizontal",
-        "reflection": "Reflection",
-        "rotation": "Rotation",
-        "transformations": "Transformations",
-        "translation": "Translation",
-        "vertical": "Vertical",
-        "hint": "Choose a transformation to see it in action. Use the blue dots to change the form of the triangle"
+    "ga": {
+        "_name": "Claochluithe",
+        "angle": "Uillinn",
+        "enlargement": "Méadú",
+        "hintEnlargement": "Bog an pointe oráiste chun lár an mhéadaithe a shocrú.",
+        "hintReflection": "Bog an dá phointe oráiste chun an líne scátháin a chruthú.",
+        "hintRotation": "Bog an pointe oráiste chun lár an rothlaithe a shocrú.",
+        "hintTranslation": "Bain úsáid as na sleamhnáin chun an réad a aistriú.",
+        "horizontal": "Cothrománach",
+        "reflection": "Machnamh",
+        "rotation": "Rothlú",
+        "transformations": "Claochluithe",
+        "translation": "Aistriúchán",
+        "vertical": "Ingearach",
+        "hint": "Roghnaigh claochlú chun é a fheiceáil i mbun gnímh. Úsáid na poncanna gorma chun cruth an triantáin a athrú."
     },
     "ko": {
         "_name": "변환",
@@ -139,6 +116,67 @@ var messages = /* I18N_START */ {
         "vertical": "수직",
         "hint": "원하는 변환을 선택하여 실제로 어떻게 적용되는지 확인해 보세요. 파란색 점을 사용하여 삼각형의 형태를 바꿔 보세요."
     },
+    "ca": {
+        "angle": "Angle",
+        "enlargement": "Ampliació",
+        "horizontal": "Horitzontal",
+        "rotation": "Rotació",
+        "vertical": "Vertical"
+    },
+    "nl": {
+        "_name": "Transformaties",
+        "angle": "Hoek",
+        "enlargement": "Vergroting",
+        "hintEnlargement": "Verplaats het oranje punt om het centrum van de vergroting in te stellen.",
+        "hintReflection": "Verplaats beide oranje punten om de spiegellijn te maken.",
+        "hintRotation": "Verplaats het oranje punt om het draaipunt in te stellen.",
+        "hintTranslation": "Gebruik de schuifregelaars om het object te verplaatsen.",
+        "horizontal": "Horizontaal",
+        "reflection": "Spiegeling",
+        "rotation": "Rotatie",
+        "transformations": "Transformaties",
+        "translation": "Translatie",
+        "vertical": "Verticaal",
+        "hint": "Kies een transformatie om deze in actie te zien. Gebruik de blauwe stippen om de vorm van de driehoek te wijzigen"
+    },
+    "lb": {
+        "angle": "Wénkel",
+        "horizontal": "Horizontal",
+        "transformations": "Transformatiounen",
+        "translation": "Translatioun"
+    },
+    "sk": {
+        "_name": "Transformácie",
+        "angle": "Uhol",
+        "enlargement": "Rovnoľahlosť",
+        "hintEnlargement": "Posuňte oranžový bod na nastavenie stredu rovnoľahlosti.",
+        "hintReflection": "Posuňte oba oranžové body na vytvorenie osi súmernosti.",
+        "hintRotation": "Posuňte oranžový bod na nastavenie stredu otočenia.",
+        "hintTranslation": "Pomocou posuvníkov posuňte objekt.",
+        "horizontal": "Vodorovne",
+        "reflection": "Osová súmernosť",
+        "rotation": "Otočenie",
+        "transformations": "Transformácie",
+        "translation": "Posunutie",
+        "vertical": "Zvisle",
+        "hint": "Vyberte transformáciu a uvidíte ju v akcii. Pomocou modrých bodov zmeníte tvar trojuholníka"
+    },
+    "en": {
+        "_name": "Transformations",
+        "angle": "Angle",
+        "enlargement": "Enlargement",
+        "hintEnlargement": "Move the orange point to set the center of enlargement.",
+        "hintReflection": "Move both orange points to create the mirror line.",
+        "hintRotation": "Move the orange point to set the center of rotation.",
+        "hintTranslation": "Use the sliders to translate the object.",
+        "horizontal": "Horizontal",
+        "reflection": "Reflection",
+        "rotation": "Rotation",
+        "transformations": "Transformations",
+        "translation": "Translation",
+        "vertical": "Vertical",
+        "hint": "Choose a transformation to see it in action. Use the blue dots to change the form of the triangle"
+    },
     "mk": {
         "_name": "Трансформации",
         "angle": "Агол",
@@ -154,44 +192,6 @@ var messages = /* I18N_START */ {
         "translation": "Транслација",
         "vertical": "Вертикална",
         "hint": "Изберете трансформација за да ја видите на дело. Послужете се со сините точки за да го измените обликот на триаголникот"
-    },
-    "lb": {
-        "angle": "Wénkel",
-        "horizontal": "Horizontal",
-        "transformations": "Transformatiounen",
-        "translation": "Translatioun"
-    },
-    "ga": {
-        "_name": "Claochluithe",
-        "angle": "Uillinn",
-        "enlargement": "Méadú",
-        "hintEnlargement": "Bog an pointe oráiste chun lár an mhéadaithe a shocrú.",
-        "hintReflection": "Bog an dá phointe oráiste chun an líne scátháin a chruthú.",
-        "hintRotation": "Bog an pointe oráiste chun lár an rothlaithe a shocrú.",
-        "hintTranslation": "Bain úsáid as na sleamhnáin chun an réad a aistriú.",
-        "horizontal": "Cothrománach",
-        "reflection": "Machnamh",
-        "rotation": "Rothlú",
-        "transformations": "Claochluithe",
-        "translation": "Aistriúchán",
-        "vertical": "Ingearach",
-        "hint": "Roghnaigh claochlú chun é a fheiceáil i mbun gnímh. Úsáid na poncanna gorma chun cruth an triantáin a athrú."
-    },
-    "qqq": {
-        "_name": "Name of the Transformations module",
-        "angle": "Label for the rotation angle slider",
-        "enlargement": "Button label and heading for the enlargement transformation",
-        "hintEnlargement": "Instruction text for the enlargement mode",
-        "hintReflection": "Instruction text for the reflection mode",
-        "hintRotation": "Instruction text for the rotation mode",
-        "hintTranslation": "Instruction text for the translation mode",
-        "horizontal": "Label for the horizontal translation slider",
-        "reflection": "Button label and heading for the reflection transformation",
-        "rotation": "Button label and heading for the rotation transformation",
-        "transformations": "Main heading for the transformations panel",
-        "translation": "Button label and heading for the translation transformation",
-        "vertical": "Label for the vertical translation slider",
-        "hint": "Instruction text for the transformation module"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';
