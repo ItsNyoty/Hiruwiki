@@ -7,20 +7,74 @@
     
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
-        "_name": "Aire du triangle",
-        "btnProve": "Prouver",
-        "btnReset": "Réinitialiser",
-        "labelArea": "Aire",
-        "labelBase": "Base (b)",
-        "labelHeight": "Hauteur (h)",
+    "lb": {
+        "labelArea": "Fläch",
+        "labelHeight": "Héicht (h)",
         "labelBaseShort": "b",
         "labelHeightShort": "h",
-        "proofResultPara": "Aire du parallélogramme = b × h = <strong>$1 × $2 = $3 cm²</strong>",
+        "proofResultTri": "→ Dräieck = ½ × $1 = <strong>$2 cm²</strong>",
+        "unitCm": "cm",
+        "unitCm2": "cm²"
+    },
+    "mk": {
+        "_name": "Плоштина на триаголник",
+        "btnProve": "Докажи",
+        "btnReset": "Одново",
+        "labelArea": "Плоштина",
+        "labelBase": "Основа (b)",
+        "labelHeight": "Висина (h)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Плоштина на паралелограм = b × h = <strong>$1 × $2 = $3 см²</strong>",
+        "proofResultTri": "→ Триаголник = ½ × $1 = <strong>$2 см²</strong>",
+        "unitCm": "см",
+        "unitCm2": "см²",
+        "hint": "Повлечете ги темињата за да го смените обликот на триаголникот"
+    },
+    "en": {
+        "_name": "Triangle Area",
+        "btnProve": "Prove it",
+        "btnReset": "Reset",
+        "labelArea": "Area",
+        "labelBase": "Base (b)",
+        "labelHeight": "Height (h)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Parallelogram area = b × h = <strong>$1 × $2 = $3 cm²</strong>",
         "proofResultTri": "→ Triangle = ½ × $1 = <strong>$2 cm²</strong>",
         "unitCm": "cm",
         "unitCm2": "cm²",
-        "hint": "Tirez les sommets pour changer la forme du triangle"
+        "hint": "Drag the vertices to change the triangle's shape"
+    },
+    "sk": {
+        "_name": "Obsah trojuholníka",
+        "btnProve": "Dokázať",
+        "btnReset": "Vynulovať",
+        "labelArea": "Obsah",
+        "labelBase": "Základňa (b)",
+        "labelHeight": "Výška (h)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Obsah rovnobežníka = b × h = <strong>$1 × $2 = $3 cm²</strong>",
+        "proofResultTri": "→ Trojuholník = ½ × $1 = <strong>$2 cm²</strong>",
+        "unitCm": "cm",
+        "unitCm2": "cm²",
+        "hint": "Potiahnutím vrcholov zmeníte tvar trojuholníka"
+    },
+    "nl": {
+        "_name": "Oppervlakte van een driehoek",
+        "btnProve": "Bewijs het",
+        "btnReset": "Opnieuw instellen",
+        "labelArea": "Oppervlakte",
+        "labelBase": "Basis (b)",
+        "labelHeight": "Hoogte (h)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Oppervlakte parallellogram = b × h = <strong>$1 × $2 = $3 cm²</strong>",
+        "proofResultTri": "→ Driehoek = ½ × $1 = <strong>$2 cm²</strong>",
+        "unitCm": "cm",
+        "unitCm2": "cm²",
+        "hint": "Sleep de hoekpunten om de vorm van de driehoek te wijzigen"
     },
     "eu": {
         "_name": "Hirukiaren azalera",
@@ -36,6 +90,25 @@ var messages = /* I18N_START */ {
         "unitCm": "cm",
         "unitCm2": "cm²",
         "hint": "Arrastatu erpinak triangeluaren forma aldatzeko"
+    },
+    "fr": {
+        "_name": "Aire du triangle",
+        "btnProve": "Prouver",
+        "btnReset": "Réinitialiser",
+        "labelArea": "Aire",
+        "labelBase": "Base (b)",
+        "labelHeight": "Hauteur (h)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Aire du parallélogramme = b × h = <strong>$1 × $2 = $3 cm²</strong>",
+        "proofResultTri": "→ Triangle = ½ × $1 = <strong>$2 cm²</strong>",
+        "unitCm": "cm",
+        "unitCm2": "cm²",
+        "hint": "Tirez les sommets pour changer la forme du triangle"
+    },
+    "it": {
+        "unitCm": "cm",
+        "unitCm2": "cm²"
     },
     "es": {
         "_name": "Área del triángulo",
@@ -82,25 +155,6 @@ var messages = /* I18N_START */ {
         "unitCm2": "سم²",
         "hint": "مثلث دی شکل بدلݨ کیتے سر گھسیٹو"
     },
-    "ga": {
-        "_name": "Limistéar an Triantáin",
-        "btnProve": "Cruthaigh é",
-        "btnReset": "Athshocraigh",
-        "labelArea": "Limistéar",
-        "labelBase": "Bonn (b)",
-        "labelHeight": "Airde (u)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultPara": "Achar comhthreomharáin = b × h = <strong>$1 × $2 = $3 cm²</strong>",
-        "proofResultTri": "→ Triantán = ½ × $1 = <strong>$2 cm²</strong>",
-        "unitCm": "cm",
-        "unitCm2": "cm²",
-        "hint": "Tarraing na buaicphointí chun cruth an triantáin a athrú"
-    },
-    "it": {
-        "unitCm": "cm",
-        "unitCm2": "cm²"
-    },
     "ko": {
         "_name": "삼각형 면적",
         "btnProve": "증명하기",
@@ -116,6 +170,21 @@ var messages = /* I18N_START */ {
         "unitCm2": "cm²",
         "hint": "꼭짓점을 드래그하여 삼각형의 모양을 변경하기"
     },
+    "ga": {
+        "_name": "Limistéar an Triantáin",
+        "btnProve": "Cruthaigh é",
+        "btnReset": "Athshocraigh",
+        "labelArea": "Limistéar",
+        "labelBase": "Bonn (b)",
+        "labelHeight": "Airde (u)",
+        "labelBaseShort": "b",
+        "labelHeightShort": "h",
+        "proofResultPara": "Achar comhthreomharáin = b × h = <strong>$1 × $2 = $3 cm²</strong>",
+        "proofResultTri": "→ Triantán = ½ × $1 = <strong>$2 cm²</strong>",
+        "unitCm": "cm",
+        "unitCm2": "cm²",
+        "hint": "Tarraing na buaicphointí chun cruth an triantáin a athrú"
+    },
     "ca": {
         "btnReset": "Reinicia",
         "labelArea": "Àrea",
@@ -123,75 +192,6 @@ var messages = /* I18N_START */ {
         "labelHeightShort": "h",
         "unitCm": "cm",
         "unitCm2": "cm²"
-    },
-    "nl": {
-        "_name": "Oppervlakte van een driehoek",
-        "btnProve": "Bewijs het",
-        "btnReset": "Opnieuw instellen",
-        "labelArea": "Oppervlakte",
-        "labelBase": "Basis (b)",
-        "labelHeight": "Hoogte (h)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultPara": "Oppervlakte parallellogram = b × h = <strong>$1 × $2 = $3 cm²</strong>",
-        "proofResultTri": "→ Driehoek = ½ × $1 = <strong>$2 cm²</strong>",
-        "unitCm": "cm",
-        "unitCm2": "cm²",
-        "hint": "Sleep de hoekpunten om de vorm van de driehoek te wijzigen"
-    },
-    "lb": {
-        "labelArea": "Fläch",
-        "labelHeight": "Héicht (h)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultTri": "→ Dräieck = ½ × $1 = <strong>$2 cm²</strong>",
-        "unitCm": "cm",
-        "unitCm2": "cm²"
-    },
-    "sk": {
-        "_name": "Obsah trojuholníka",
-        "btnProve": "Dokázať",
-        "btnReset": "Vynulovať",
-        "labelArea": "Obsah",
-        "labelBase": "Základňa (b)",
-        "labelHeight": "Výška (h)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultPara": "Obsah rovnobežníka = b × h = <strong>$1 × $2 = $3 cm²</strong>",
-        "proofResultTri": "→ Trojuholník = ½ × $1 = <strong>$2 cm²</strong>",
-        "unitCm": "cm",
-        "unitCm2": "cm²",
-        "hint": "Potiahnutím vrcholov zmeníte tvar trojuholníka"
-    },
-    "en": {
-        "_name": "Triangle Area",
-        "btnProve": "Prove it",
-        "btnReset": "Reset",
-        "labelArea": "Area",
-        "labelBase": "Base (b)",
-        "labelHeight": "Height (h)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultPara": "Parallelogram area = b × h = <strong>$1 × $2 = $3 cm²</strong>",
-        "proofResultTri": "→ Triangle = ½ × $1 = <strong>$2 cm²</strong>",
-        "unitCm": "cm",
-        "unitCm2": "cm²",
-        "hint": "Drag the vertices to change the triangle's shape"
-    },
-    "mk": {
-        "_name": "Плоштина на триаголник",
-        "btnProve": "Докажи",
-        "btnReset": "Одново",
-        "labelArea": "Плоштина",
-        "labelBase": "Основа (b)",
-        "labelHeight": "Висина (h)",
-        "labelBaseShort": "b",
-        "labelHeightShort": "h",
-        "proofResultPara": "Плоштина на паралелограм = b × h = <strong>$1 × $2 = $3 см²</strong>",
-        "proofResultTri": "→ Триаголник = ½ × $1 = <strong>$2 см²</strong>",
-        "unitCm": "см",
-        "unitCm2": "см²",
-        "hint": "Повлечете ги темињата за да го смените обликот на триаголникот"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

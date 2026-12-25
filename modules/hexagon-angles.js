@@ -10,14 +10,53 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
-        "2quads": "2 quadrilatères × 360°",
+    "lb": {
+        "4triangles": "4 Dräiecken × 180°"
+    },
+    "mk": {
+        "2quads": "2 четириаголника × 360°",
+        "4triangles": "4 триаголници × 180°",
+        "_name": "Агли на шестаголник",
+        "interiorAngles": "Внатрешни агли",
+        "reset": "↺ Одново",
+        "total": "Вкупно",
+        "hint": "Разложете го шестаголникот на триаголници или четириаголници"
+    },
+    "tr": {
+        "2quads": "2 dörtgen × 360°",
+        "4triangles": "4 üçgen × 180°",
+        "_name": "Altıgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "↺ Sıfırla",
+        "total": "Toplam",
+        "hint": "Altgeni, üçgenlere veya dörtgenlere ayırın"
+    },
+    "en": {
+        "2quads": "2 quadrilaterals × 360°",
         "4triangles": "4 triangles × 180°",
-        "_name": "Angles de l’hexagone",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "↺ Réinitialiser",
+        "_name": "Hexagon Angles",
+        "interiorAngles": "Interior angles",
+        "reset": "↺ Reset",
         "total": "Total",
-        "hint": "Décomposer l'hexagone en triangles ou quadrilatères"
+        "hint": "Decompose the hexagon into triangles or quadrilaterals"
+    },
+    "sk": {
+        "2quads": "2 štvoruholníky × 360°",
+        "4triangles": "4 trojuholníky × 180°",
+        "_name": "Uhly šesťuholníka",
+        "interiorAngles": "Vnútorné uhly",
+        "reset": "↺ Vynulovať",
+        "total": "Spolu",
+        "hint": "Rozložte šesťuholník na trojuholníky alebo štvoruholníky"
+    },
+    "nl": {
+        "2quads": "2 vierhoeken × 360°",
+        "4triangles": "4 driehoeken × 180°",
+        "_name": "Hoeken van een zeshoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "↺ Opnieuw instellen",
+        "total": "Totaal",
+        "hint": "Verdeel de zeshoek in driehoeken of vierhoeken om de som van de hoeken te zien"
     },
     "eu": {
         "2quads": "2 lauki × 360°",
@@ -27,6 +66,15 @@ var messages = /* I18N_START */ {
         "reset": "↺ Berrezarri",
         "total": "Guztira",
         "hint": "Hexagonoa triangelu edo laukizuzenetan deskonposatu"
+    },
+    "fr": {
+        "2quads": "2 quadrilatères × 360°",
+        "4triangles": "4 triangles × 180°",
+        "_name": "Angles de l’hexagone",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "↺ Réinitialiser",
+        "total": "Total",
+        "hint": "Décomposer l'hexagone en triangles ou quadrilatères"
     },
     "es": {
         "2quads": "2 cuadriláteros × 360°",
@@ -55,15 +103,6 @@ var messages = /* I18N_START */ {
         "total": "کل",
         "hint": "مسدس کوں مثلثاں یا چوکوراں وچ ونڈو"
     },
-    "ga": {
-        "2quads": "2 cheathairshleasán × 360°",
-        "4triangles": "4 thriantán × 180°",
-        "_name": "Uillinneacha Heicseagáin",
-        "interiorAngles": "Uillinneacha inmheánacha",
-        "reset": "↺ Athshocraigh",
-        "total": "Iomlán",
-        "hint": "Déan an heicseagán a dhíscaoileadh ina thriantáin nó ina cheathairshleasáin"
-    },
     "ko": {
         "2quads": "2개의 사각형 × 360°",
         "4triangles": "4개의 삼각형 × 180°",
@@ -73,56 +112,17 @@ var messages = /* I18N_START */ {
         "total": "합계",
         "hint": "육각형을 삼각형이나 사각형으로 분해하세요."
     },
+    "ga": {
+        "2quads": "2 cheathairshleasán × 360°",
+        "4triangles": "4 thriantán × 180°",
+        "_name": "Uillinneacha Heicseagáin",
+        "interiorAngles": "Uillinneacha inmheánacha",
+        "reset": "↺ Athshocraigh",
+        "total": "Iomlán",
+        "hint": "Déan an heicseagán a dhíscaoileadh ina thriantáin nó ina cheathairshleasáin"
+    },
     "ca": {
         "total": "Total"
-    },
-    "nl": {
-        "2quads": "2 vierhoeken × 360°",
-        "4triangles": "4 driehoeken × 180°",
-        "_name": "Hoeken van een zeshoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "↺ Opnieuw instellen",
-        "total": "Totaal",
-        "hint": "Verdeel de zeshoek in driehoeken of vierhoeken om de som van de hoeken te zien"
-    },
-    "lb": {
-        "4triangles": "4 Dräiecken × 180°"
-    },
-    "tr": {
-        "2quads": "2 dörtgen × 360°",
-        "4triangles": "4 üçgen × 180°",
-        "_name": "Altıgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "↺ Sıfırla",
-        "total": "Toplam",
-        "hint": "Altgeni, üçgenlere veya dörtgenlere ayırın"
-    },
-    "sk": {
-        "2quads": "2 štvoruholníky × 360°",
-        "4triangles": "4 trojuholníky × 180°",
-        "_name": "Uhly šesťuholníka",
-        "interiorAngles": "Vnútorné uhly",
-        "reset": "↺ Vynulovať",
-        "total": "Spolu",
-        "hint": "Rozložte šesťuholník na trojuholníky alebo štvoruholníky"
-    },
-    "en": {
-        "2quads": "2 quadrilaterals × 360°",
-        "4triangles": "4 triangles × 180°",
-        "_name": "Hexagon Angles",
-        "interiorAngles": "Interior angles",
-        "reset": "↺ Reset",
-        "total": "Total",
-        "hint": "Decompose the hexagon into triangles or quadrilaterals"
-    },
-    "mk": {
-        "2quads": "2 четириаголника × 360°",
-        "4triangles": "4 триаголници × 180°",
-        "_name": "Агли на шестаголник",
-        "interiorAngles": "Внатрешни агли",
-        "reset": "↺ Одново",
-        "total": "Вкупно",
-        "hint": "Разложете го шестаголникот на триаголници или четириаголници"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

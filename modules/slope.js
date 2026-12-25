@@ -17,19 +17,78 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
-        "_name": "Pente",
-        "undefined": "Ligne verticale → pente indéfinie",
-        "hint": "Faites glisser les points pour voir le calcul de la pente",
+    "lb": {
+        "point1": "Punkt P₁",
+        "point2": "Punkt P₂",
+        "coords1": "Koordinate vu P₁",
+        "coords2": "Koordinate vu P₂",
+        "pointsCard": "Punkten"
+    },
+    "mk": {
+        "_name": "Наклон",
+        "undefined": "Вертикала → недефиниран наклон",
+        "hint": "Повлечете ги точките за да ја видите пресметката на наклонот",
+        "point1": "Точка P₁",
+        "point2": "Точка P₂",
+        "coords1": "Координати на P₁",
+        "coords2": "Координати на P₂",
+        "rise": "Пораст (Δy)",
+        "run": "Поместување (Δx)",
+        "slope": "Наклон (m)",
+        "slopeCard": "Наклон",
+        "pointsCard": "Точки"
+    },
+    "tr": {
+        "_name": "Eğim",
+        "undefined": "Dikey çizgi → eğim belirsiz",
+        "hint": "Eğim hesaplamasını görmek için noktaları sürükleyin.",
+        "point1": "P₁ Noktası",
+        "point2": "P₂ Noktası",
+        "coords1": "P₁ koordinatları",
+        "coords2": "P₂ koordinatları",
+        "rise": "Yükseklik artışı (Δy)"
+    },
+    "en": {
+        "_name": "Slope",
+        "undefined": "Vertical line → slope undefined",
+        "hint": "Drag the points to see the slope calculation",
         "point1": "Point P₁",
         "point2": "Point P₂",
-        "coords1": "Coordonnées de P₁",
-        "coords2": "Coordonnées de P₂",
-        "rise": "Montée (Δy)",
-        "run": "Course (Δx)",
-        "slope": "Pente (m)",
-        "slopeCard": "Pente",
+        "coords1": "P₁ coordinates",
+        "coords2": "P₂ coordinates",
+        "rise": "Rise (Δy)",
+        "run": "Run (Δx)",
+        "slope": "Slope (m)",
+        "slopeCard": "Slope",
         "pointsCard": "Points"
+    },
+    "sk": {
+        "_name": "Smernica",
+        "undefined": "Zvislá priamka → smernica nie je definovaná",
+        "hint": "Potiahnutím bodov zobrazíte výpočet smernice",
+        "point1": "Bod P₁",
+        "point2": "Bod P₂",
+        "coords1": "Súradnice P₁",
+        "coords2": "Súradnice P₂",
+        "rise": "Zmena y (Δy)",
+        "run": "Zmena x (Δx)",
+        "slope": "Smernica (m)",
+        "slopeCard": "Smernica",
+        "pointsCard": "Body"
+    },
+    "nl": {
+        "_name": "Helling",
+        "undefined": "Verticale lijn → helling ongedefinieerd",
+        "hint": "Sleep de punten om de hellingsberekening te zien",
+        "point1": "Punt P₁",
+        "point2": "Punt P₂",
+        "coords1": "Coördinaten van P₁",
+        "coords2": "Coördinaten van P₂",
+        "rise": "Stijging (Δy)",
+        "run": "Aanloop (Δx)",
+        "slope": "Helling (m)",
+        "slopeCard": "Helling",
+        "pointsCard": "Punten"
     },
     "eu": {
         "_name": "Maldia",
@@ -44,6 +103,20 @@ var messages = /* I18N_START */ {
         "slope": "Malda (m)",
         "slopeCard": "Malda",
         "pointsCard": "Puntuak"
+    },
+    "fr": {
+        "_name": "Pente",
+        "undefined": "Ligne verticale → pente indéfinie",
+        "hint": "Faites glisser les points pour voir le calcul de la pente",
+        "point1": "Point P₁",
+        "point2": "Point P₂",
+        "coords1": "Coordonnées de P₁",
+        "coords2": "Coordonnées de P₂",
+        "rise": "Montée (Δy)",
+        "run": "Course (Δx)",
+        "slope": "Pente (m)",
+        "slopeCard": "Pente",
+        "pointsCard": "Points"
     },
     "es": {
         "_name": "Pendiente",
@@ -87,20 +160,6 @@ var messages = /* I18N_START */ {
         "slopeCard": "ڈھلوان",
         "pointsCard": "نقطے"
     },
-    "ga": {
-        "_name": "Fána",
-        "undefined": "Líne ingearach → fána neamhshainithe",
-        "hint": "Tarraing na pointí chun ríomh an fhána a fheiceáil",
-        "point1": "Pointe P₁",
-        "point2": "Pointe P₂",
-        "coords1": "Comhordanáidí P₁",
-        "coords2": "Comhordanáidí P₂",
-        "rise": "Ardú (Δy)",
-        "run": "Rith (Δx)",
-        "slope": "Fána (m)",
-        "slopeCard": "Fána",
-        "pointsCard": "Pointí"
-    },
     "ko": {
         "_name": "기울기",
         "undefined": "수직선 → 기울기 정의 안 됨",
@@ -115,78 +174,19 @@ var messages = /* I18N_START */ {
         "slopeCard": "기울기",
         "pointsCard": "점"
     },
-    "nl": {
-        "_name": "Helling",
-        "undefined": "Verticale lijn → helling ongedefinieerd",
-        "hint": "Sleep de punten om de hellingsberekening te zien",
-        "point1": "Punt P₁",
-        "point2": "Punt P₂",
-        "coords1": "Coördinaten van P₁",
-        "coords2": "Coördinaten van P₂",
-        "rise": "Stijging (Δy)",
-        "run": "Aanloop (Δx)",
-        "slope": "Helling (m)",
-        "slopeCard": "Helling",
-        "pointsCard": "Punten"
-    },
-    "lb": {
-        "point1": "Punkt P₁",
-        "point2": "Punkt P₂",
-        "coords1": "Koordinate vu P₁",
-        "coords2": "Koordinate vu P₂",
-        "pointsCard": "Punkten"
-    },
-    "tr": {
-        "_name": "Eğim",
-        "undefined": "Dikey çizgi → eğim belirsiz",
-        "hint": "Eğim hesaplamasını görmek için noktaları sürükleyin.",
-        "point1": "P₁ Noktası",
-        "point2": "P₂ Noktası",
-        "coords1": "P₁ koordinatları",
-        "coords2": "P₂ koordinatları",
-        "rise": "Yükseklik artışı (Δy)"
-    },
-    "sk": {
-        "_name": "Smernica",
-        "undefined": "Zvislá priamka → smernica nie je definovaná",
-        "hint": "Potiahnutím bodov zobrazíte výpočet smernice",
-        "point1": "Bod P₁",
-        "point2": "Bod P₂",
-        "coords1": "Súradnice P₁",
-        "coords2": "Súradnice P₂",
-        "rise": "Zmena y (Δy)",
-        "run": "Zmena x (Δx)",
-        "slope": "Smernica (m)",
-        "slopeCard": "Smernica",
-        "pointsCard": "Body"
-    },
-    "en": {
-        "_name": "Slope",
-        "undefined": "Vertical line → slope undefined",
-        "hint": "Drag the points to see the slope calculation",
-        "point1": "Point P₁",
-        "point2": "Point P₂",
-        "coords1": "P₁ coordinates",
-        "coords2": "P₂ coordinates",
-        "rise": "Rise (Δy)",
-        "run": "Run (Δx)",
-        "slope": "Slope (m)",
-        "slopeCard": "Slope",
-        "pointsCard": "Points"
-    },
-    "mk": {
-        "_name": "Наклон",
-        "undefined": "Вертикала → недефиниран наклон",
-        "hint": "Повлечете ги точките за да ја видите пресметката на наклонот",
-        "point1": "Точка P₁",
-        "point2": "Точка P₂",
-        "coords1": "Координати на P₁",
-        "coords2": "Координати на P₂",
-        "rise": "Пораст (Δy)",
-        "run": "Поместување (Δx)",
-        "slope": "Наклон (m)",
-        "slopeCard": "Наклон",
-        "pointsCard": "Точки"
+    "ga": {
+        "_name": "Fána",
+        "undefined": "Líne ingearach → fána neamhshainithe",
+        "hint": "Tarraing na pointí chun ríomh an fhána a fheiceáil",
+        "point1": "Pointe P₁",
+        "point2": "Pointe P₂",
+        "coords1": "Comhordanáidí P₁",
+        "coords2": "Comhordanáidí P₂",
+        "rise": "Ardú (Δy)",
+        "run": "Rith (Δx)",
+        "slope": "Fána (m)",
+        "slopeCard": "Fána",
+        "pointsCard": "Pointí"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

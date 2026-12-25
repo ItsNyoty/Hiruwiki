@@ -10,13 +10,48 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
+    "lb": {
+        "3triangles": "3 Dräiecken × 180°"
+    },
+    "mk": {
+        "3triangles": "3 триаголници × 180°",
+        "_name": "Агли на петаголник",
+        "interiorAngles": "Внатрешни агли",
+        "reset": "↺ Одново",
+        "total": "Вкупно",
+        "hint": "Разложи го петаголникот на триаголници"
+    },
+    "tr": {
+        "3triangles": "3 üçgen × 180°",
+        "_name": "Beşgen Açıları",
+        "interiorAngles": "İç açılar",
+        "reset": "↺ Sıfırla",
+        "total": "Toplam",
+        "hint": "Beşgeni üçgenlere ayırın"
+    },
+    "en": {
         "3triangles": "3 triangles × 180°",
-        "_name": "Angles du pentagone",
-        "interiorAngles": "Angles intérieurs",
-        "reset": "↺ Réinitialiser",
+        "_name": "Pentagon Angles",
+        "interiorAngles": "Interior angles",
+        "reset": "↺ Reset",
         "total": "Total",
-        "hint": "Décomposer le pentagone en triangles"
+        "hint": "Decompose the pentagon into triangles"
+    },
+    "sk": {
+        "3triangles": "3 trojuholníky × 180°",
+        "_name": "Uhly päťuholníka",
+        "interiorAngles": "Vnútorné uhly",
+        "reset": "↺ Vynulovať",
+        "total": "Spolu",
+        "hint": "Rozložte päťuholník na trojuholníky"
+    },
+    "nl": {
+        "3triangles": "3 driehoeken × 180°",
+        "_name": "Hoeken van een vijfhoek",
+        "interiorAngles": "Binnenhoeken",
+        "reset": "↺ Opnieuw instellen",
+        "total": "Totaal",
+        "hint": "Verplaats de hoeken om de figuur te vervormen"
     },
     "eu": {
         "3triangles": "3 triangelu × 180°",
@@ -25,6 +60,14 @@ var messages = /* I18N_START */ {
         "reset": "↺ Berrezarri",
         "total": "Guztira",
         "hint": "Pentagonoa triangeluetan deskonposatu"
+    },
+    "fr": {
+        "3triangles": "3 triangles × 180°",
+        "_name": "Angles du pentagone",
+        "interiorAngles": "Angles intérieurs",
+        "reset": "↺ Réinitialiser",
+        "total": "Total",
+        "hint": "Décomposer le pentagone en triangles"
     },
     "es": {
         "3triangles": "3 triángulos × 180°",
@@ -50,14 +93,6 @@ var messages = /* I18N_START */ {
         "total": "کل",
         "hint": "پینٹاگون کوں مثلثاں وچ ونڈو"
     },
-    "ga": {
-        "3triangles": "3 thriantán × 180°",
-        "_name": "Uillinneacha an Pheinteagáin",
-        "interiorAngles": "Uillinneacha inmheánacha",
-        "reset": "↺ Athshocraigh",
-        "total": "Iomlán",
-        "hint": "Déan an peinteagán a dhíscaoileadh ina thriantáin"
-    },
     "ko": {
         "3triangles": "3개의 삼각형 × 180°",
         "_name": "오각형의 각들",
@@ -66,54 +101,19 @@ var messages = /* I18N_START */ {
         "total": "합계",
         "hint": "오각형을 삼각형으로 분해하세요"
     },
+    "ga": {
+        "3triangles": "3 thriantán × 180°",
+        "_name": "Uillinneacha an Pheinteagáin",
+        "interiorAngles": "Uillinneacha inmheánacha",
+        "reset": "↺ Athshocraigh",
+        "total": "Iomlán",
+        "hint": "Déan an peinteagán a dhíscaoileadh ina thriantáin"
+    },
     "ca": {
         "3triangles": "3 triangles × 180°",
         "_name": "Angles del Pentàgon",
         "interiorAngles": "Angles interiors",
         "total": "Total"
-    },
-    "nl": {
-        "3triangles": "3 driehoeken × 180°",
-        "_name": "Hoeken van een vijfhoek",
-        "interiorAngles": "Binnenhoeken",
-        "reset": "↺ Opnieuw instellen",
-        "total": "Totaal",
-        "hint": "Verplaats de hoeken om de figuur te vervormen"
-    },
-    "lb": {
-        "3triangles": "3 Dräiecken × 180°"
-    },
-    "tr": {
-        "3triangles": "3 üçgen × 180°",
-        "_name": "Beşgen Açıları",
-        "interiorAngles": "İç açılar",
-        "reset": "↺ Sıfırla",
-        "total": "Toplam",
-        "hint": "Beşgeni üçgenlere ayırın"
-    },
-    "sk": {
-        "3triangles": "3 trojuholníky × 180°",
-        "_name": "Uhly päťuholníka",
-        "interiorAngles": "Vnútorné uhly",
-        "reset": "↺ Vynulovať",
-        "total": "Spolu",
-        "hint": "Rozložte päťuholník na trojuholníky"
-    },
-    "en": {
-        "3triangles": "3 triangles × 180°",
-        "_name": "Pentagon Angles",
-        "interiorAngles": "Interior angles",
-        "reset": "↺ Reset",
-        "total": "Total",
-        "hint": "Decompose the pentagon into triangles"
-    },
-    "mk": {
-        "3triangles": "3 триаголници × 180°",
-        "_name": "Агли на петаголник",
-        "interiorAngles": "Внатрешни агли",
-        "reset": "↺ Одново",
-        "total": "Вкупно",
-        "hint": "Разложи го петаголникот на триаголници"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

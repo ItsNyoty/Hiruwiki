@@ -10,13 +10,33 @@
 (function () {
   /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
   var messages = /* I18N_START */ {
-    "fr": {
+    "mk": {
+        "_name": "Ортоцентар",
+        "hint": "Повлечете некое теме за да видите како се менува ортоцентарот"
+    },
+    "tr": {
+        "_name": "Yükseklik merkezi",
+        "hint": "Herhangi bir köşeyi sürükleyerek yükseklik merkezinin nasıl değiştiğini görün (Ölçek: 1 cm = 40 px)"
+    },
+    "en": {
         "_name": "Orthocentre",
-        "hint": "Tirez n'importe quel sommet pour voir comment l' orthocentre change"
+        "hint": "Drag any vertex to see how the orthocentre changes"
+    },
+    "sk": {
+        "_name": "Ortocentrum",
+        "hint": "Potiahnutím ľubovoľného vrcholu uvidíte, ako sa ortocentrum mení"
+    },
+    "nl": {
+        "_name": "Hoogtepunt van een driehoek",
+        "hint": "Sleep een hoekpunt om te zien hoe het hoogtepunt verandert"
     },
     "eu": {
         "_name": "Ortozentro",
         "hint": "Edozein erpin mugitu ortozentroa nola mugitzen den ikusteko"
+    },
+    "fr": {
+        "_name": "Orthocentre",
+        "hint": "Tirez n'importe quel sommet pour voir comment l' orthocentre change"
     },
     "es": {
         "_name": "Ortocentro",
@@ -30,33 +50,13 @@
         "_name": "قائم مرکز",
         "hint": "قائم مرکز کین٘ویں بدلدے اے ݙیکھݨ کیتے کوئی وی سرا گھسیٹو"
     },
-    "ga": {
-        "_name": "Ortalár",
-        "hint": "Tarraing aon bhuaicphointe chun a fheiceáil conas a athraíonn an t-ortha-lárionad"
-    },
     "ko": {
         "_name": "수심",
         "hint": "꼭짓점을 드래그해서 수심이 어떻게 바뀌는지를 확인하세요"
     },
-    "nl": {
-        "_name": "Hoogtepunt van een driehoek",
-        "hint": "Sleep een hoekpunt om te zien hoe het hoogtepunt verandert"
-    },
-    "tr": {
-        "_name": "Yükseklik merkezi",
-        "hint": "Herhangi bir köşeyi sürükleyerek yükseklik merkezinin nasıl değiştiğini görün (Ölçek: 1 cm = 40 px)"
-    },
-    "sk": {
-        "_name": "Ortocentrum",
-        "hint": "Potiahnutím ľubovoľného vrcholu uvidíte, ako sa ortocentrum mení"
-    },
-    "en": {
-        "_name": "Orthocentre",
-        "hint": "Drag any vertex to see how the orthocentre changes"
-    },
-    "mk": {
-        "_name": "Ортоцентар",
-        "hint": "Повлечете некое теме за да видите како се менува ортоцентарот"
+    "ga": {
+        "_name": "Ortalár",
+        "hint": "Tarraing aon bhuaicphointe chun a fheiceáil conas a athraíonn an t-ortha-lárionad"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

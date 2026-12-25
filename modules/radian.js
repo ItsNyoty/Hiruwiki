@@ -3,15 +3,40 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
+    "mk": {
+        "_name": "Радијани",
+        "rad": "rad",
+        "hint": "Повлечете ја рачката за да го видите односот помеѓу степените и радијаните"
+    },
+    "tr": {
+        "_name": "Radyanlar",
+        "rad": "rad",
+        "hint": "Derece ve radyan arasındaki ilişkiyi görmek için imleci sürükleyin"
+    },
+    "en": {
         "_name": "Radians",
         "rad": "rad",
-        "hint": "Faites glisser la poignée pour visualiser la relation entre les degrés et les radians"
+        "hint": "Drag the handle to see the relationship between degrees and radians"
+    },
+    "sk": {
+        "_name": "Radiány",
+        "rad": "rad",
+        "hint": "Potiahnutím rukoväte uvidíte vzťah medzi stupňami a radiánmi"
+    },
+    "nl": {
+        "_name": "Radialen",
+        "rad": "rad",
+        "hint": "Sleep de hendel om de relatie tussen graden en radialen te zien"
     },
     "eu": {
         "_name": "Radianak",
         "rad": "rad",
         "hint": "Arrastatu heldulekua graduen eta radianen arteko erlazioa ikusteko"
+    },
+    "fr": {
+        "_name": "Radians",
+        "rad": "rad",
+        "hint": "Faites glisser la poignée pour visualiser la relation entre les degrés et les radians"
     },
     "es": {
         "_name": "Radianes",
@@ -28,44 +53,19 @@ var messages = /* I18N_START */ {
         "rad": "rad",
         "hint": "ڈگریاں تے ریڈین دے وچکار تعلق ویکھݨ کیتے ہینڈل گھسیٹو"
     },
-    "ga": {
-        "_name": "Raidiáin",
-        "rad": "rad",
-        "hint": "Tarraing an láimhseáil chun an gaol idir céimeanna agus raidiáin a fheiceáil"
-    },
     "ko": {
         "_name": "라디안",
         "rad": "rad",
         "hint": "핸들을 드래그하여 도(°)와 라디안(radian) 사이의 관계를 확인하세요."
     },
+    "ga": {
+        "_name": "Raidiáin",
+        "rad": "rad",
+        "hint": "Tarraing an láimhseáil chun an gaol idir céimeanna agus raidiáin a fheiceáil"
+    },
     "ca": {
         "_name": "Radians",
         "rad": "rad"
-    },
-    "nl": {
-        "_name": "Radialen",
-        "rad": "rad",
-        "hint": "Sleep de hendel om de relatie tussen graden en radialen te zien"
-    },
-    "tr": {
-        "_name": "Radyanlar",
-        "rad": "rad",
-        "hint": "Derece ve radyan arasındaki ilişkiyi görmek için imleci sürükleyin"
-    },
-    "sk": {
-        "_name": "Radiány",
-        "rad": "rad",
-        "hint": "Potiahnutím rukoväte uvidíte vzťah medzi stupňami a radiánmi"
-    },
-    "en": {
-        "_name": "Radians",
-        "rad": "rad",
-        "hint": "Drag the handle to see the relationship between degrees and radians"
-    },
-    "mk": {
-        "_name": "Радијани",
-        "rad": "rad",
-        "hint": "Повлечете ја рачката за да го видите односот помеѓу степените и радијаните"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

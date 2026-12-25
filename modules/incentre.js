@@ -18,13 +18,36 @@
 	
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
+    "mk": {
+        "_name": "Центар на впишана кружница",
+        "hint": "Повлечете некое теме за да ја истражите впишаната кружница"
+    },
+    "tr": {
+        "_name": "İç teğet çemberi merkezi",
+        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 px"
+    },
+    "en": {
         "_name": "Incentre",
-        "hint": "Tirez n'importe quel sommet pour explorer l'circoncircle"
+        "hint": "Drag any vertex to explore the incircle"
+    },
+    "sk": {
+        "_name": "Stred vpísanej kružnice",
+        "hint": "Potiahnutím ľubovoľného vrcholu preskúmate vpísanú kružnicu"
+    },
+    "nl": {
+        "_name": "Aangeschreven middelpunt",
+        "hint": "Sleep een hoekpunt om de ingeschreven cirkel te verkennen"
     },
     "eu": {
         "_name": "Inzentroa",
         "hint": "Erpinak mugitu ditzakezu zirkulu inskribuatua ikusteko"
+    },
+    "fr": {
+        "_name": "Incentre",
+        "hint": "Tirez n'importe quel sommet pour explorer l'circoncircle"
+    },
+    "it": {
+        "hint": "Trascina un vertice qualsiasi per esplorare il cerchio"
     },
     "es": {
         "_name": "Incentro",
@@ -38,36 +61,13 @@ var messages = /* I18N_START */ {
         "_name": "اندرونی گرد مرکز",
         "hint": "اندرونی دائرہ ݙیکھݨ کیتے کوئی وی سرا گھسیٹو"
     },
-    "ga": {
-        "_name": "Lárionad",
-        "hint": "Tarraing aon bhuaicphointe chun an ciorcal istigh a iniúchadh"
-    },
-    "it": {
-        "hint": "Trascina un vertice qualsiasi per esplorare il cerchio"
-    },
     "ko": {
         "_name": "내심",
         "hint": "꼭짓점을 드래그해서 내접원을 탐구하세요"
     },
-    "nl": {
-        "_name": "Aangeschreven middelpunt",
-        "hint": "Sleep een hoekpunt om de ingeschreven cirkel te verkennen"
-    },
-    "tr": {
-        "_name": "İç teğet çemberi merkezi",
-        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 px"
-    },
-    "sk": {
-        "_name": "Stred vpísanej kružnice",
-        "hint": "Potiahnutím ľubovoľného vrcholu preskúmate vpísanú kružnicu"
-    },
-    "en": {
-        "_name": "Incentre",
-        "hint": "Drag any vertex to explore the incircle"
-    },
-    "mk": {
-        "_name": "Центар на впишана кружница",
-        "hint": "Повлечете некое теме за да ја истражите впишаната кружница"
+    "ga": {
+        "_name": "Lárionad",
+        "hint": "Tarraing aon bhuaicphointe chun an ciorcal istigh a iniúchadh"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

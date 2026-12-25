@@ -11,18 +11,70 @@
     
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
+    "mk": {
+        "_name": "Монте Карло Пи",
+        "addPoints": "+ Додај точки",
+        "approxPi": "Приближување на π",
+        "insideCircle": "Во кружница",
+        "insideRed": "Внатре (црвено)",
+        "outsideBlue": "Надвор (сино)",
+        "outsideCircle": "Вон кружницата",
+        "pointsPerStep": "Точки по чекор",
+        "reset": "↺ Одново",
+        "totalPoints": "Вкупно бодови",
+        "hint": "Додајте точки за да се приближите на π користејќи веројатност"
+    },
+    "tr": {
         "_name": "Monte Carlo Pi",
-        "addPoints": "+ Ajouter des points",
-        "approxPi": "Approximation de π",
-        "insideCircle": "Dans le cercle",
-        "insideRed": "Intérieur (rouge)",
-        "outsideBlue": "Extérieur (bleu)",
-        "outsideCircle": "Hors du cercle",
-        "pointsPerStep": "Points par étape",
-        "reset": "↺ Réinitialiser",
-        "totalPoints": "Total des points",
-        "hint": "Ajoutez des points pour approximer π en utilisant les probabilités"
+        "addPoints": "+ Nokta Ekle",
+        "approxPi": "π'nin yaklaşık değeri",
+        "insideCircle": "İç Çember",
+        "insideRed": "İç (kırmızı)",
+        "outsideBlue": "Dış (mavi)",
+        "outsideCircle": "Dış Çember",
+        "pointsPerStep": "Adım başına nokta",
+        "reset": "↺ Sıfırla",
+        "totalPoints": "Toplam nokta",
+        "hint": "Olasılık kullanarak π'ye yakın bir sayı bulmak için nokta ekleyin"
+    },
+    "en": {
+        "_name": "Monte Carlo Pi",
+        "addPoints": "+ Add Points",
+        "approxPi": "Approximation of π",
+        "insideCircle": "Inside Circle",
+        "insideRed": "Inside (red)",
+        "outsideBlue": "Outside (blue)",
+        "outsideCircle": "Outside Circle",
+        "pointsPerStep": "Points per step",
+        "reset": "↺ Reset",
+        "totalPoints": "Total points",
+        "hint": "Add points to approximate π using probability"
+    },
+    "sk": {
+        "_name": "Monte Carlo π",
+        "addPoints": "+ Pridať body",
+        "approxPi": "Aproximácia π",
+        "insideCircle": "V kruhu",
+        "insideRed": "Vnútri (červené)",
+        "outsideBlue": "Vonku (modré)",
+        "outsideCircle": "Mimo kruhu",
+        "pointsPerStep": "Body na krok",
+        "reset": "↺ Vynulovať",
+        "totalPoints": "Body spolu",
+        "hint": "Pridávajte body a aproximujte π pomocou pravdepodobnosti"
+    },
+    "nl": {
+        "_name": "Monte Carlo Pi",
+        "addPoints": "+ Punten toevoegen",
+        "approxPi": "Benadering van π",
+        "insideCircle": "Binnen de cirkel",
+        "insideRed": "Binnen (rood)",
+        "outsideBlue": "Buiten (blauw)",
+        "outsideCircle": "Buiten de cirkel",
+        "pointsPerStep": "Punten per stap",
+        "reset": "↺ Opnieuw instellen",
+        "totalPoints": "Totaal aantal punten",
+        "hint": "Voeg punten toe om π te benaderen met kansberekening"
     },
     "eu": {
         "_name": "Monte Carlo Pi",
@@ -36,6 +88,22 @@ var messages = /* I18N_START */ {
         "reset": "↺ Berrezarri",
         "totalPoints": "Puntu kopurua",
         "hint": "Gehitu puntuak probabilitatea erabiliz π hurbiltzeko"
+    },
+    "fr": {
+        "_name": "Monte Carlo Pi",
+        "addPoints": "+ Ajouter des points",
+        "approxPi": "Approximation de π",
+        "insideCircle": "Dans le cercle",
+        "insideRed": "Intérieur (rouge)",
+        "outsideBlue": "Extérieur (bleu)",
+        "outsideCircle": "Hors du cercle",
+        "pointsPerStep": "Points par étape",
+        "reset": "↺ Réinitialiser",
+        "totalPoints": "Total des points",
+        "hint": "Ajoutez des points pour approximer π en utilisant les probabilités"
+    },
+    "it": {
+        "approxPi": "Approssimazione di π"
     },
     "es": {
         "_name": "Pi de Monte Carlo",
@@ -76,22 +144,6 @@ var messages = /* I18N_START */ {
         "totalPoints": "کل نقطے",
         "hint": "احتمال دی مدد نال π دا تقریبا لاوݨ کیتے نقطے ودھاؤ"
     },
-    "ga": {
-        "_name": "Pi Monte Carlo",
-        "addPoints": "+ Cuir Pointí leis",
-        "approxPi": "Measúnú ar π",
-        "insideCircle": "Ciorcal Taobh Istigh",
-        "insideRed": "Taobh istigh (dearg)",
-        "outsideBlue": "Lasmuigh (gorm)",
-        "outsideCircle": "Ciorcal Lasmuigh",
-        "pointsPerStep": "Pointí in aghaidh an chéime",
-        "reset": "↺ Athshocraigh",
-        "totalPoints": "Iomlán na bpointí",
-        "hint": "Cuir pointí leis chun π a mheasúnú ag baint úsáide as dóchúlacht"
-    },
-    "it": {
-        "approxPi": "Approssimazione di π"
-    },
     "ko": {
         "_name": "몬테카를로 파이",
         "addPoints": "+ 포인트 추가",
@@ -105,73 +157,21 @@ var messages = /* I18N_START */ {
         "totalPoints": "총점",
         "hint": "확률을 이용하여 π를 근사하기 위해 점을 추가합니다"
     },
+    "ga": {
+        "_name": "Pi Monte Carlo",
+        "addPoints": "+ Cuir Pointí leis",
+        "approxPi": "Measúnú ar π",
+        "insideCircle": "Ciorcal Taobh Istigh",
+        "insideRed": "Taobh istigh (dearg)",
+        "outsideBlue": "Lasmuigh (gorm)",
+        "outsideCircle": "Ciorcal Lasmuigh",
+        "pointsPerStep": "Pointí in aghaidh an chéime",
+        "reset": "↺ Athshocraigh",
+        "totalPoints": "Iomlán na bpointí",
+        "hint": "Cuir pointí leis chun π a mheasúnú ag baint úsáide as dóchúlacht"
+    },
     "ca": {
         "totalPoints": "Punts totals"
-    },
-    "nl": {
-        "_name": "Monte Carlo Pi",
-        "addPoints": "+ Punten toevoegen",
-        "approxPi": "Benadering van π",
-        "insideCircle": "Binnen de cirkel",
-        "insideRed": "Binnen (rood)",
-        "outsideBlue": "Buiten (blauw)",
-        "outsideCircle": "Buiten de cirkel",
-        "pointsPerStep": "Punten per stap",
-        "reset": "↺ Opnieuw instellen",
-        "totalPoints": "Totaal aantal punten",
-        "hint": "Voeg punten toe om π te benaderen met kansberekening"
-    },
-    "tr": {
-        "_name": "Monte Carlo Pi",
-        "addPoints": "+ Nokta Ekle",
-        "approxPi": "π'nin yaklaşık değeri",
-        "insideCircle": "İç Çember",
-        "insideRed": "İç (kırmızı)",
-        "outsideBlue": "Dış (mavi)",
-        "outsideCircle": "Dış Çember",
-        "pointsPerStep": "Adım başına nokta",
-        "reset": "↺ Sıfırla",
-        "totalPoints": "Toplam nokta",
-        "hint": "Olasılık kullanarak π'ye yakın bir sayı bulmak için nokta ekleyin"
-    },
-    "sk": {
-        "_name": "Monte Carlo π",
-        "addPoints": "+ Pridať body",
-        "approxPi": "Aproximácia π",
-        "insideCircle": "V kruhu",
-        "insideRed": "Vnútri (červené)",
-        "outsideBlue": "Vonku (modré)",
-        "outsideCircle": "Mimo kruhu",
-        "pointsPerStep": "Body na krok",
-        "reset": "↺ Vynulovať",
-        "totalPoints": "Body spolu",
-        "hint": "Pridávajte body a aproximujte π pomocou pravdepodobnosti"
-    },
-    "en": {
-        "_name": "Monte Carlo Pi",
-        "addPoints": "+ Add Points",
-        "approxPi": "Approximation of π",
-        "insideCircle": "Inside Circle",
-        "insideRed": "Inside (red)",
-        "outsideBlue": "Outside (blue)",
-        "outsideCircle": "Outside Circle",
-        "pointsPerStep": "Points per step",
-        "reset": "↺ Reset",
-        "totalPoints": "Total points",
-        "hint": "Add points to approximate π using probability"
-    },
-    "mk": {
-        "_name": "Монте Карло Пи",
-        "addPoints": "+ Додај точки",
-        "approxPi": "Приближување на π",
-        "insideCircle": "Во кружница",
-        "insideRed": "Внатре (црвено)",
-        "outsideBlue": "Надвор (сино)",
-        "outsideCircle": "Вон кружницата",
-        "pointsPerStep": "Точки по чекор",
-        "reset": "↺ Одново",
-        "totalPoints": "Вкупно бодови",
-        "hint": "Додајте точки за да се приближите на π користејќи веројатност"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

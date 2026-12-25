@@ -12,18 +12,81 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
-        "_name": "Droite d'Euler",
+    "lb": {
+        "triangle": "Dräieck",
+        "sideA": "Säit a (BC)",
+        "sideB": "Säit b (CA)",
+        "sideC": "Säit c (AB)",
+        "scaleUnit": "cm"
+    },
+    "mk": {
+        "_name": "Ојлерова права",
+        "triangle": "Триаголник",
+        "eulerLine": "Ојлерова права",
+        "hint": "Повлечете некое теме · Размер: 1 см = 40 п",
+        "sideA": "Страна a (BC)",
+        "sideB": "Страна b (CA)",
+        "sideC": "Страна c (AB)",
+        "perimeter": "Обем",
+        "circumcenter": "Центар на опишана кружница O",
+        "centroid": "Тежиште G",
+        "orthocentre": "Ортоцентар H",
+        "scaleUnit": "см"
+    },
+    "tr": {
+        "_name": "Euler Doğrusu",
+        "triangle": "Üçgen",
+        "eulerLine": "Euler Doğrusu",
+        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 piksel",
+        "sideA": "a kenarı (BC)",
+        "sideB": "b kenarı (CA)",
+        "sideC": "c kenarı (AB)",
+        "perimeter": "Çevre",
+        "circumcenter": "Çevre merkez O",
+        "centroid": "Merkez G",
+        "orthocentre": "Yükseklik merkezi H",
+        "scaleUnit": "cm"
+    },
+    "en": {
+        "_name": "Euler Line",
         "triangle": "Triangle",
-        "eulerLine": "Droite d'Euler",
-        "hint": "Faites glisser un sommet · Échelle : 1 cm = 40 px",
-        "sideA": "Côté a (BC)",
-        "sideB": "Côté b (CA)",
-        "sideC": "Côté c (AB)",
-        "perimeter": "Périmètre",
-        "circumcenter": "Circoncentre O",
-        "centroid": "Centre de gravité G",
+        "eulerLine": "Euler Line",
+        "hint": "Drag any vertex · Scale: 1 cm = 40 px",
+        "sideA": "Side a (BC)",
+        "sideB": "Side b (CA)",
+        "sideC": "Side c (AB)",
+        "perimeter": "Perimeter",
+        "circumcenter": "Circumcenter O",
+        "centroid": "Centroid G",
         "orthocentre": "Orthocentre H",
+        "scaleUnit": "cm"
+    },
+    "sk": {
+        "_name": "Eulerova priamka",
+        "triangle": "Trojuholník",
+        "eulerLine": "Eulerova priamka",
+        "hint": "Potiahnite ľubovoľný vrchol · Mierka: 1 cm = 40 px",
+        "sideA": "Strana a (BC)",
+        "sideB": "Strana b (CA)",
+        "sideC": "Strana c (AB)",
+        "perimeter": "Obvod",
+        "circumcenter": "Stred opísanej kružnice O",
+        "centroid": "Ťažisko G",
+        "orthocentre": "Ortocentrum H",
+        "scaleUnit": "cm"
+    },
+    "nl": {
+        "_name": "Rechte van Euler",
+        "triangle": "Driehoek",
+        "eulerLine": "Rechte van Euler",
+        "hint": "Sleep een hoekpunt · Schaal: 1 cm = 40 px",
+        "sideA": "Zijde a (BC)",
+        "sideB": "Zijde b (CA)",
+        "sideC": "Zijde c (AB)",
+        "perimeter": "Omtrek",
+        "circumcenter": "Middelpunt omgeschreven cirkel O",
+        "centroid": "Zwaartepunt G",
+        "orthocentre": "Hoogtepunt H",
         "scaleUnit": "cm"
     },
     "eu": {
@@ -38,6 +101,20 @@ var messages = /* I18N_START */ {
         "circumcenter": "Zirkunzentroa O",
         "centroid": "Zentroidea G",
         "orthocentre": "Ortozentro H",
+        "scaleUnit": "cm"
+    },
+    "fr": {
+        "_name": "Droite d'Euler",
+        "triangle": "Triangle",
+        "eulerLine": "Droite d'Euler",
+        "hint": "Faites glisser un sommet · Échelle : 1 cm = 40 px",
+        "sideA": "Côté a (BC)",
+        "sideB": "Côté b (CA)",
+        "sideC": "Côté c (AB)",
+        "perimeter": "Périmètre",
+        "circumcenter": "Circoncentre O",
+        "centroid": "Centre de gravité G",
+        "orthocentre": "Orthocentre H",
         "scaleUnit": "cm"
     },
     "es": {
@@ -82,20 +159,6 @@ var messages = /* I18N_START */ {
         "orthocentre": "قائم مرکز H",
         "scaleUnit": "cm"
     },
-    "ga": {
-        "_name": "Líne Euler",
-        "triangle": "Triantán",
-        "eulerLine": "Líne Euler",
-        "hint": "Tarraing aon bhuaicphointe · Scála: 1 cm = 40 px",
-        "sideA": "Taobh a (BC)",
-        "sideB": "Taobh b (CA)",
-        "sideC": "Taobh c (AB)",
-        "perimeter": "Imlíne",
-        "circumcenter": "Lárphointe imlíne O",
-        "centroid": "Lárphointe G",
-        "orthocentre": "Lárphointe ortaipéideach H",
-        "scaleUnit": "cm"
-    },
     "ko": {
         "_name": "오일러 선",
         "triangle": "삼각형",
@@ -110,82 +173,19 @@ var messages = /* I18N_START */ {
         "orthocentre": "수심 H",
         "scaleUnit": "cm"
     },
-    "nl": {
-        "_name": "Rechte van Euler",
-        "triangle": "Driehoek",
-        "eulerLine": "Rechte van Euler",
-        "hint": "Sleep een hoekpunt · Schaal: 1 cm = 40 px",
-        "sideA": "Zijde a (BC)",
-        "sideB": "Zijde b (CA)",
-        "sideC": "Zijde c (AB)",
-        "perimeter": "Omtrek",
-        "circumcenter": "Middelpunt omgeschreven cirkel O",
-        "centroid": "Zwaartepunt G",
-        "orthocentre": "Hoogtepunt H",
+    "ga": {
+        "_name": "Líne Euler",
+        "triangle": "Triantán",
+        "eulerLine": "Líne Euler",
+        "hint": "Tarraing aon bhuaicphointe · Scála: 1 cm = 40 px",
+        "sideA": "Taobh a (BC)",
+        "sideB": "Taobh b (CA)",
+        "sideC": "Taobh c (AB)",
+        "perimeter": "Imlíne",
+        "circumcenter": "Lárphointe imlíne O",
+        "centroid": "Lárphointe G",
+        "orthocentre": "Lárphointe ortaipéideach H",
         "scaleUnit": "cm"
-    },
-    "lb": {
-        "triangle": "Dräieck",
-        "sideA": "Säit a (BC)",
-        "sideB": "Säit b (CA)",
-        "sideC": "Säit c (AB)",
-        "scaleUnit": "cm"
-    },
-    "tr": {
-        "_name": "Euler Doğrusu",
-        "triangle": "Üçgen",
-        "eulerLine": "Euler Doğrusu",
-        "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 piksel",
-        "sideA": "a kenarı (BC)",
-        "sideB": "b kenarı (CA)",
-        "sideC": "c kenarı (AB)",
-        "perimeter": "Çevre",
-        "circumcenter": "Çevre merkez O",
-        "centroid": "Merkez G",
-        "orthocentre": "Yükseklik merkezi H",
-        "scaleUnit": "cm"
-    },
-    "sk": {
-        "_name": "Eulerova priamka",
-        "triangle": "Trojuholník",
-        "eulerLine": "Eulerova priamka",
-        "hint": "Potiahnite ľubovoľný vrchol · Mierka: 1 cm = 40 px",
-        "sideA": "Strana a (BC)",
-        "sideB": "Strana b (CA)",
-        "sideC": "Strana c (AB)",
-        "perimeter": "Obvod",
-        "circumcenter": "Stred opísanej kružnice O",
-        "centroid": "Ťažisko G",
-        "orthocentre": "Ortocentrum H",
-        "scaleUnit": "cm"
-    },
-    "en": {
-        "_name": "Euler Line",
-        "triangle": "Triangle",
-        "eulerLine": "Euler Line",
-        "hint": "Drag any vertex · Scale: 1 cm = 40 px",
-        "sideA": "Side a (BC)",
-        "sideB": "Side b (CA)",
-        "sideC": "Side c (AB)",
-        "perimeter": "Perimeter",
-        "circumcenter": "Circumcenter O",
-        "centroid": "Centroid G",
-        "orthocentre": "Orthocentre H",
-        "scaleUnit": "cm"
-    },
-    "mk": {
-        "_name": "Ојлерова права",
-        "triangle": "Триаголник",
-        "eulerLine": "Ојлерова права",
-        "hint": "Повлечете некое теме · Размер: 1 см = 40 п",
-        "sideA": "Страна a (BC)",
-        "sideB": "Страна b (CA)",
-        "sideC": "Страна c (AB)",
-        "perimeter": "Обем",
-        "circumcenter": "Центар на опишана кружница O",
-        "centroid": "Тежиште G",
-        "orthocentre": "Ортоцентар H",
-        "scaleUnit": "см"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

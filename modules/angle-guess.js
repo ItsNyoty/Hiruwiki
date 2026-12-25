@@ -6,19 +6,81 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "fr": {
-        "_name": "Deviner l’angle",
-        "difference": "Différence :",
-        "finalScore": "Score final",
-        "hint": "Déplacez le point bleu pour régler l'angle",
-        "nextAngle": "Angle suivant &rsaquo;",
-        "points": "Points :",
+    "lb": {
+        "points": "Punkten:",
+        "round": "Ronn:",
+        "target": "Zil:",
+        "tryAgain": "Nach eng Kéier probéieren"
+    },
+    "mk": {
+        "_name": "Погодување на агол",
+        "difference": "Разлика:",
+        "finalScore": "Конечен исход",
+        "hint": "Поместете ја сината точка за да го зададете аголот",
+        "nextAngle": "Следен агол &rsaquo;",
+        "points": "Бодови:",
+        "pts": "бодови",
+        "round": "Круг:",
+        "roundOver": "Играта заврши",
+        "target": "Цел:",
+        "tryAgain": "Обиди се пак",
+        "yourGuess": "Вашиот одговор:"
+    },
+    "tr": {
+        "_name": "Açı Tahmini",
+        "difference": "Fark:",
+        "finalScore": "Sonuç",
+        "hint": "Açıyı ayarlamak için mavi noktayı hareket ettirin",
+        "nextAngle": "Sonraki açı &rsaquo;",
+        "points": "Puan:",
+        "pts": "puan",
+        "round": "Tur:",
+        "roundOver": "Oyun bitti",
+        "target": "Hedef:",
+        "tryAgain": "Tekrar dene",
+        "yourGuess": "Tahminin:"
+    },
+    "en": {
+        "_name": "Angle Guess",
+        "difference": "Difference:",
+        "finalScore": "Final score",
+        "hint": "Move the blue dot to set the angle",
+        "nextAngle": "Next angle &rsaquo;",
+        "points": "Points:",
         "pts": "pts",
-        "round": "Manche :",
-        "roundOver": "Jeu terminé",
-        "target": "Cible :",
-        "tryAgain": "Réessayer",
-        "yourGuess": "Votre estimation :"
+        "round": "Round:",
+        "roundOver": "Game over",
+        "target": "Target:",
+        "tryAgain": "Try again",
+        "yourGuess": "Your guess:"
+    },
+    "sk": {
+        "_name": "Hádanie uhla",
+        "difference": "Rozdiel:",
+        "finalScore": "Konečné skóre",
+        "hint": "Posuňte modrý bod na nastavenie uhla",
+        "nextAngle": "Ďalší uhol &rsaquo;",
+        "points": "Body:",
+        "pts": "b",
+        "round": "Kolo:",
+        "roundOver": "Koniec hry",
+        "target": "Cieľ:",
+        "tryAgain": "Skúsiť znova",
+        "yourGuess": "Váš odhad:"
+    },
+    "nl": {
+        "_name": "Hoek schatten",
+        "difference": "Verschil:",
+        "finalScore": "Eindscore",
+        "hint": "Verplaats de blauwe stip om de hoek in te stellen",
+        "nextAngle": "Volgende hoek &rsaquo;",
+        "points": "Punten:",
+        "pts": "ptn",
+        "round": "Ronde:",
+        "roundOver": "Spel voorbij",
+        "target": "Doel:",
+        "tryAgain": "Opnieuw proberen",
+        "yourGuess": "Uw schatting:"
     },
     "eu": {
         "_name": "Angelua asmatu",
@@ -33,6 +95,33 @@ var messages = /* I18N_START */ {
         "target": "Helburua:",
         "tryAgain": "Berriz saiatu",
         "yourGuess": "Zure aukera:"
+    },
+    "fr": {
+        "_name": "Deviner l’angle",
+        "difference": "Différence :",
+        "finalScore": "Score final",
+        "hint": "Déplacez le point bleu pour régler l'angle",
+        "nextAngle": "Angle suivant &rsaquo;",
+        "points": "Points :",
+        "pts": "pts",
+        "round": "Manche :",
+        "roundOver": "Jeu terminé",
+        "target": "Cible :",
+        "tryAgain": "Réessayer",
+        "yourGuess": "Votre estimation :"
+    },
+    "it": {
+        "_name": "Indovina l'angolo",
+        "difference": "Differenza:",
+        "finalScore": "Punteggio finale",
+        "hint": "Sposta il punto blu per impostare l'angolo",
+        "nextAngle": "Prossimo angolo &rsaquo;",
+        "points": "Punti:",
+        "round": "Turno:",
+        "roundOver": "Gioco terminato",
+        "target": "Obiettivo:",
+        "tryAgain": "Riprova",
+        "yourGuess": "La tua ipotesi:"
     },
     "es": {
         "_name": "Adivinar ángulo",
@@ -76,33 +165,6 @@ var messages = /* I18N_START */ {
         "tryAgain": "ولا کوشش کرو",
         "yourGuess": "تہاݙا اندازہ:"
     },
-    "ga": {
-        "_name": "Buille faoi thuairim uillinn",
-        "difference": "Difríocht:",
-        "finalScore": "Scór deiridh",
-        "hint": "Bog an ponc gorm chun an uillinn a shocrú",
-        "nextAngle": "An chéad uillinn eile &rsquo;",
-        "points": "Pointí:",
-        "pts": "pointí",
-        "round": "Babhta:",
-        "roundOver": "Cluiche thart",
-        "target": "Sprioc:",
-        "tryAgain": "Déan iarracht arís",
-        "yourGuess": "Do bhuille faoi thuairim:"
-    },
-    "it": {
-        "_name": "Indovina l'angolo",
-        "difference": "Differenza:",
-        "finalScore": "Punteggio finale",
-        "hint": "Sposta il punto blu per impostare l'angolo",
-        "nextAngle": "Prossimo angolo &rsaquo;",
-        "points": "Punti:",
-        "round": "Turno:",
-        "roundOver": "Gioco terminato",
-        "target": "Obiettivo:",
-        "tryAgain": "Riprova",
-        "yourGuess": "La tua ipotesi:"
-    },
     "ko": {
         "_name": "각도 추측",
         "difference": "차이:",
@@ -117,6 +179,20 @@ var messages = /* I18N_START */ {
         "tryAgain": "다시 시도",
         "yourGuess": "당신의 예상:"
     },
+    "ga": {
+        "_name": "Buille faoi thuairim uillinn",
+        "difference": "Difríocht:",
+        "finalScore": "Scór deiridh",
+        "hint": "Bog an ponc gorm chun an uillinn a shocrú",
+        "nextAngle": "An chéad uillinn eile &rsquo;",
+        "points": "Pointí:",
+        "pts": "pointí",
+        "round": "Babhta:",
+        "roundOver": "Cluiche thart",
+        "target": "Sprioc:",
+        "tryAgain": "Déan iarracht arís",
+        "yourGuess": "Do bhuille faoi thuairim:"
+    },
     "ca": {
         "_name": "Endevina l'angle",
         "difference": "Diferència",
@@ -130,82 +206,6 @@ var messages = /* I18N_START */ {
         "target": "Objectiu:",
         "tryAgain": "Torneu-ho a provar",
         "yourGuess": "La vostra estimació"
-    },
-    "nl": {
-        "_name": "Hoek schatten",
-        "difference": "Verschil:",
-        "finalScore": "Eindscore",
-        "hint": "Verplaats de blauwe stip om de hoek in te stellen",
-        "nextAngle": "Volgende hoek &rsaquo;",
-        "points": "Punten:",
-        "pts": "ptn",
-        "round": "Ronde:",
-        "roundOver": "Spel voorbij",
-        "target": "Doel:",
-        "tryAgain": "Opnieuw proberen",
-        "yourGuess": "Uw schatting:"
-    },
-    "lb": {
-        "points": "Punkten:",
-        "round": "Ronn:",
-        "target": "Zil:",
-        "tryAgain": "Nach eng Kéier probéieren"
-    },
-    "tr": {
-        "_name": "Açı Tahmini",
-        "difference": "Fark:",
-        "finalScore": "Sonuç",
-        "hint": "Açıyı ayarlamak için mavi noktayı hareket ettirin",
-        "nextAngle": "Sonraki açı &rsaquo;",
-        "points": "Puan:",
-        "pts": "puan",
-        "round": "Tur:",
-        "roundOver": "Oyun bitti",
-        "target": "Hedef:",
-        "tryAgain": "Tekrar dene",
-        "yourGuess": "Tahminin:"
-    },
-    "sk": {
-        "_name": "Hádanie uhla",
-        "difference": "Rozdiel:",
-        "finalScore": "Konečné skóre",
-        "hint": "Posuňte modrý bod na nastavenie uhla",
-        "nextAngle": "Ďalší uhol &rsaquo;",
-        "points": "Body:",
-        "pts": "b",
-        "round": "Kolo:",
-        "roundOver": "Koniec hry",
-        "target": "Cieľ:",
-        "tryAgain": "Skúsiť znova",
-        "yourGuess": "Váš odhad:"
-    },
-    "en": {
-        "_name": "Angle Guess",
-        "difference": "Difference:",
-        "finalScore": "Final score",
-        "hint": "Move the blue dot to set the angle",
-        "nextAngle": "Next angle &rsaquo;",
-        "points": "Points:",
-        "pts": "pts",
-        "round": "Round:",
-        "roundOver": "Game over",
-        "target": "Target:",
-        "tryAgain": "Try again",
-        "yourGuess": "Your guess:"
-    },
-    "mk": {
-        "_name": "Погодување на агол",
-        "difference": "Разлика:",
-        "finalScore": "Конечен исход",
-        "hint": "Поместете ја сината точка за да го зададете аголот",
-        "nextAngle": "Следен агол &rsaquo;",
-        "points": "Бодови:",
-        "pts": "бодови",
-        "round": "Круг:",
-        "roundOver": "Играта заврши",
-        "target": "Цел:",
-        "tryAgain": "Обиди се пак",
-        "yourGuess": "Вашиот одговор:"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';
