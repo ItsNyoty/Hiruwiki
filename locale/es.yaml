@@ -541,4 +541,40 @@ es:
     reflected: eco
     canvasLabel: Una persona frente a una pared y una línea de tiempo con la palmada
       y su eco.
+  newton-cannon:
+    _name: La bala de cañón de Newton
+    hint: 'Cuanto más rápido se dispara, más lejos cae la bala; si va lo bastante rápido,
+      sigue cayendo sin llegar nunca al suelo: está en órbita'
+    fire: ¡Disparar!
+    clear: Borrar
+    note: Sin aire · animación acelerada
+    speed: Velocidad de la bala
+    presetFall: Cae
+    presetCircle: Órbita circular
+    presetEllipse: Órbita elíptica
+    presetEscape: Escapa
+    circular: circular
+    escape: escape
+    result: Resultado
+    ready: Pulsa «¡Disparar!»
+    flying: En vuelo…
+    fell: Ha caído al suelo
+    orbitCircle: Órbita circular
+    orbitEllipse: Órbita elíptica
+    far: Llega muy lejos, pero volverá
+    escaped: 'Ha escapado: no volverá'
+    distance: Distancia recorrida sobre el suelo
+    flightTime: Duración del vuelo
+    period: Duración de una órbita
+    maxAltitude: Altitud máxima
+    farSpeed: Velocidad que conserva muy lejos
+    altitude: Altitud
+    live: 'Velocidad: $1 km/s · Altitud: $2 km'
+    mountain: 'Altura de la montaña: $1 km'
+    earth: Tierra
+    minutes: $1 min
+    hours: $1 h
+    days: $1 días
+    canvasLabel: La Tierra con un cañón sobre una montaña muy alta. Al disparar se dibuja
+      la trayectoria de la bala.
 ...
