@@ -555,4 +555,40 @@ eu:
     reflected: oihartzuna
     canvasLabel: Pertsona bat horma baten aurrean, eta denbora-lerro bat txaloarekin
       eta haren oihartzunarekin.
+  newton-cannon:
+    _name: Newtonen kanoi-bala
+    hint: 'Zenbat eta azkarrago jaurti, orduan eta urrunago erortzen da bala; nahikoa
+      azkar bada, erortzen jarraitzen du, baina inoiz lurra jo gabe: orbitan dago'
+    fire: Tiro egin!
+    clear: Garbitu
+    note: Airerik gabe · animazioa azkartua
+    speed: Balaren abiadura
+    presetFall: Erori
+    presetCircle: Orbita zirkularra
+    presetEllipse: Orbita eliptikoa
+    presetEscape: Ihes egin
+    circular: zirkularra
+    escape: ihesa
+    result: Emaitza
+    ready: Sakatu «Tiro egin!»
+    flying: Hegan…
+    fell: Lurrera erori da
+    orbitCircle: Orbita zirkularra
+    orbitEllipse: Orbita eliptikoa
+    far: Oso urrun doa, baina itzuliko da
+    escaped: 'Ihes egin du: ez da itzuliko'
+    distance: Lurraren gainean egindako distantzia
+    flightTime: Hegaldiaren iraupena
+    period: Orbita baten iraupena
+    maxAltitude: Altuera handiena
+    farSpeed: Oso urrun geratzen zaion abiadura
+    altitude: Altuera
+    live: 'Abiadura: $1 km/s · Altuera: $2 km'
+    mountain: 'Mendiaren altuera: $1 km'
+    earth: Lurra
+    minutes: $1 min
+    hours: $1 h
+    days: $1 egun
+    canvasLabel: Lurra eta mendi oso garai baten gainean dagoen kanoi bat. Tiro egitean,
+      balaren ibilbidea marrazten da.
 ...

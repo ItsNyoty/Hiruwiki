@@ -556,4 +556,40 @@ fr:
     reflected: écho
     canvasLabel: Une personne devant un mur, et une ligne de temps avec le claquement
       et son écho.
+  newton-cannon:
+    _name: Le canon de Newton
+    hint: 'Plus le tir est rapide, plus le boulet retombe loin ; s''il est assez rapide,
+      il continue de tomber sans jamais toucher le sol : il est en orbite'
+    fire: Tirer !
+    clear: Effacer
+    note: Sans air · animation accélérée
+    speed: Vitesse du boulet
+    presetFall: Retombe
+    presetCircle: Orbite circulaire
+    presetEllipse: Orbite elliptique
+    presetEscape: S'échappe
+    circular: circulaire
+    escape: libération
+    result: Résultat
+    ready: Appuyez sur « Tirer ! »
+    flying: En vol…
+    fell: Il est retombé au sol
+    orbitCircle: Orbite circulaire
+    orbitEllipse: Orbite elliptique
+    far: Il part très loin, mais il reviendra
+    escaped: 'Il s''est échappé : il ne reviendra pas'
+    distance: Distance parcourue au sol
+    flightTime: Durée du vol
+    period: Durée d'une orbite
+    maxAltitude: Altitude maximale
+    farSpeed: Vitesse restante très loin
+    altitude: Altitude
+    live: 'Vitesse : $1 km/s · Altitude : $2 km'
+    mountain: 'Hauteur de la montagne : $1 km'
+    earth: Terre
+    minutes: $1 min
+    hours: $1 h
+    days: $1 jours
+    canvasLabel: La Terre avec un canon sur une très haute montagne. La trajectoire
+      du boulet est tracée lors du tir.
 ...

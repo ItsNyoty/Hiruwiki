@@ -1,0 +1,580 @@
+# Messages for Spanish (español)
+# Exported from translatewiki.net
+# Export driver: phpyaml
+# Author: Agusbou2015
+# Author: Theklan
+---
+es:
+  angle-guess:
+    _name: Adivinar ángulo
+    difference: 'Diferencia:'
+    finalScore: Puntuación final
+    hint: Mueve el punto azul para establecer el ángulo
+    nextAngle: Siguiente ángulo &rsaquo;
+    points: 'Puntos:'
+    pts: pts
+    round: 'Ronda:'
+    roundOver: Juego terminado
+    target: 'Objetivo:'
+    tryAgain: Intentar de nuevo
+    yourGuess: 'Tu elección:'
+  angles:
+    _name: Ángulos
+    bisector: Bisectriz
+    bisectorResult: 'Bisectriz: $1°'
+    complement: Complementario
+    explement: Explementario
+    notDefined: No definido para este ángulo
+    resultAngle: 'Ángulo $1: $2°'
+    supplement: Suplementario
+    hint: Arrastra para cambiar el ángulo.
+  circle-proof:
+    _name: Prueba del círculo
+    animStopped: Animación detenida.
+    area: Área
+    areaAnimStatus: 'Los sectores se vuelven a ensamblar en un rectángulo: ancho =
+      πr, alto = r.'
+    areaReviewStatus: ✓ Ancho = πr, alto = r → A = πr².
+    circAnimStatus: Cada semicírculo (πr) se desenrolla en una línea, haciendo 2πr
+      en total.
+    circReviewStatus: ✓ Superior πr + Inferior πr = C = 2πr.
+    circumference: Circunferencia
+    initStatus: Elige una prueba y haz clic en 'Pruébalo'.
+    proveIt: Pruébalo ▶
+    radius: Radio
+    readyStatus: Haz clic en 'Pruébalo' para ver la animación.
+    review: Revisar ▶
+    stop: Detener ■
+    tabArea: Área
+    tabCirc: Circunferencia
+    title: Calculadora de Círculos
+    visualProof: Prueba visual
+    hint: Arrastra el control del radio para ver el cálculo.
+  circumcentre:
+    _name: Circuncentro
+    hint: Arrastra un vértice para explorar el circuncentro
+  dividend:
+    _name: Dividendo y divisor
+    eq_lbl_dividend: dividendo
+    eq_lbl_divisor: divisor
+    eq_lbl_quotient: cociente
+    eq_lbl_remainder: resto
+    insight_exact: <strong>$1 ÷ $2 = $3</strong> exacto — sin resto. La barra se llena
+      perfectamente en <strong>$3</strong> fragmentos iguales. Esto significa que
+      <strong>$2</strong> es un divisor de <strong>$1</strong>.<!--$6-->
+    insight_less: <strong>$1</strong> es menor que el divisor <strong>$2</strong>,
+      por lo que cabe en <strong>0</strong> fragmentos enteros. Todo el valor es el
+      resto. El resto es siempre menor que el divisor.
+    insight_normal: '<strong>$1 ÷ $2 = $3</strong> resto <strong>$4</strong>. Nota
+      que la pieza roja (<strong>$4</strong>) siempre es más corta que un fragmento
+      azul (<strong>$2</strong>). El resto siempre es estrictamente menor que el divisor.
+      Comprobación: <strong>$3 × $2 + $4 = $5 + $4 = $1</strong> ✓'
+    label_bar_description: 'Vista de barras: cada segmento azul = {{PLURAL:$1|$1 unidad|$1
+      unidades}}'
+    label_choose: Elige el dividendo y el divisor
+    label_dividend: Dividendo (el número a dividir)
+    label_divisor: Divisor (el tamaño del fragmento)
+    label_equation: Ecuación de división
+    label_repadd: Suma repetida
+    repadd_exact: — se divide exactamente!
+    repadd_leftover: sobra
+    repadd_less: $1 es menor que $2, por lo que el cociente es 0 y el valor completo
+      es el resto.
+    hint: Ajusta el dividendo y el divisor para ver el desglose de la división
+  factors:
+    _name: Factores primos
+    gcd_formula_eq: ' ='
+    gcd_none: (ninguno — coprimos)
+    gcd_title: MCD — conservar solo los factores compartidos
+    insight_coprime: '<strong>$1</strong> y <strong>$2</strong> son coprimos — no
+      comparten factores primos, por lo que el MCD = 1. El MCM es simplemente su producto.
+      Siempre es cierto: <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>1 × $4
+      = $4</strong>.'
+    insight_shared_many: '<strong>$1</strong> y <strong>$2</strong> comparten los
+      primos <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos.
+      El MCM toma todos los bloques — verdes compartidos, azules adicionales de A,
+      rojos adicionales de B — sin contar ningún primo dos veces. Siempre es cierto:
+      <strong>$1 × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.'
+    insight_shared_one: '<strong>$1</strong> y <strong>$2</strong> comparten el primo
+      <strong>$7</strong>. El MCD toma solo los bloques verdes compartidos. El MCM
+      toma todos los bloques — verdes compartidos, azules adicionales de A, rojos
+      adicionales de B — sin contar ningún primo dos veces. Siempre es cierto: <strong>$1
+      × $2 = $5</strong> = MCD × MCM = <strong>$3 × $4 = $6</strong>.'
+    label_choose: Elige dos números
+    label_factors: Factores primos
+    label_how: Cómo se construyen el MCD y el MCM
+    lcm_formula_eq: ' ='
+    lcm_title: MCM — unión de todos los factores
+    legend_onlyA: solo de A
+    legend_onlyB: solo de B
+    legend_shared: compartidos (usados para MCD)
+    hint: Elige números para ver sus factores primos
+  fibonacci:
+    _name: Sucesión de Fibonacci
+    card_phi_lbl: Proporción áurea φ
+    card_phi_sub: (1 + √5) / 2 = 1.6180339887…
+    card_ratio_error: 'error respecto a φ:'
+    card_ratio_lbl: Proporción actual F(n+1) ÷ F(n)
+    chart_step: paso
+    diff: 'dif:'
+    insight_close: <strong>$1 + $2 = $3</strong>. La proporción = <strong>$4</strong>
+      — a menos de <strong>$5</strong> de φ. Casi completamente convergido.
+    insight_converged: <strong>$1 + $2 = $3</strong>. La proporción = <strong>$4</strong>
+      — a menos de <strong>$5</strong> de φ. La secuencia ha convergido a 6 decimales.
+    insight_normal: <strong>$1 + $2 = $3</strong>. La proporción = <strong>$4</strong>,
+      todavía a <strong>$5</strong> de φ = 1.61803…
+    insight_step1: Empezamos con <strong>1 + 1 = 2</strong>. La proporción 2 ÷ 1 =
+      <strong>2.000000</strong> — todavía lejos de φ ≈ 1.61803.
+    insight_step2: <strong>1 + 2 = 3</strong>. La proporción 3 ÷ 2 = <strong>1.500000</strong>
+      — ya más cerca. Cada paso reduce la brecha.
+    sec_addition: Suma
+    sec_chart: Convergencia hacia φ
+    sec_sequence: Secuencia hasta ahora
+    sec_steps: Pasos de la secuencia de Fibonacci
+    step_label: Paso $1 de $2
+    hint: Recorre la secuencia paso a paso para observar la convergencia
+  hexagon-angles:
+    2quads: 2 cuadriláteros × 360°
+    4triangles: 4 triángulos × 180°
+    _name: Ángulos del hexágono
+    interiorAngles: Ángulos interiores
+    reset: ↺ Reiniciar
+    total: Total
+    hint: Descompone el hexágono en triángulos o cuadrangulares
+  incentre:
+    _name: Incentro
+    hint: Arrastra un vértice para explorar el incírculo
+  euler-line:
+    _name: Recta de Euler
+    triangle: Triángulo
+    eulerLine: Recta de Euler
+    hint: 'Arrastra un vértice · Escala: 1 cm = 40 px'
+    sideA: Lado a (BC)
+    sideB: Lado b (CA)
+    sideC: Lado c (AB)
+    perimeter: Perímetro
+    circumcenter: Circuncentro O
+    centroid: Baricentro G
+    orthocentre: Ortocentro H
+    scaleUnit: cm
+  marble-jar:
+    _name: Frasco de probabilidades
+    colorBlue: Azul
+    colorGreen: Verde
+    colorRed: Rojo
+    colorYellow: Amarillo
+    impossible: Imposible
+    probTitle: Probabilidad de sacar una canica y adivinar su color…
+    shake: ¡Agitar!
+    total: Total
+    hint: Agita el frasco para ver la probabilidad en acción.
+  monte-carlo:
+    _name: Pi de Monte Carlo
+    addPoints: + Añadir puntos
+    approxPi: Aproximación de π
+    insideCircle: Dentro del círculo
+    insideRed: Dentro (rojo)
+    outsideBlue: Fuera (azul)
+    outsideCircle: Fuera del círculo
+    pointsPerStep: Puntos por paso
+    reset: ↺ Reiniciar
+    totalPoints: Puntos totales
+    hint: Añade puntos para aproximar π usando probabilidad
+  nine-point-circle:
+    _name: Círculo de los nueve puntos
+    hint: Arrastra un vértice para explorar el círculo de los nueve puntos
+    legendM: M_a/b/c — puntos medios de los lados
+    legendH: H_a/b/c — pies de las alturas
+    legendE: E_a/b/c — puntos medios de AH, BH, CH
+  orthocentre:
+    _name: Ortocentro
+    hint: Arrastra un vértice para ver cómo se mueve el ortocentro
+  pentagon-angles:
+    3triangles: 3 triángulos × 180°
+    _name: Ángulos del pentágono
+    interiorAngles: Ángulos interiores
+    reset: ↺ Reiniciar
+    total: Total
+    hint: Descompone el pentágono en triángulos
+  percent:
+    _name: Porcentajes
+    axis_neg: −100%
+    axis_pos: +100%
+    axis_zero: 0%
+    hint: Arrastra el control deslizante a la izquierda para una pérdida, a la derecha
+      para una ganancia.
+    insight_full_loss: Una pérdida del <strong>100%</strong> lleva el valor a <strong>0</strong>.
+      La recuperación desde cero es <strong>imposible</strong> — cualquier porcentaje
+      de 0 sigue siendo 0.
+    insight_gain: Una ganancia del <strong>+$1%</strong> aumenta 100 a <strong>$2</strong>.
+      La barra verde de arriba y la barra roja de abajo tienen el mismo ancho — pero
+      los porcentajes difieren. Volver a 100 sólo requiere <strong>$3%</strong>, no
+      −$1%.
+    insight_loss: Una pérdida del <strong>$1%</strong> reduce 100 a <strong>$2</strong>.
+      La barra roja de arriba y la barra verde de abajo cubren la misma distancia
+      física, pero los porcentajes difieren porque se aplican a bases diferentes.
+      Para recuperarse se necesita <strong>+$3%</strong>, no +$1%.
+    insight_zero: No se ha aplicado ningún cambio. Arrastra el control para explorar.
+    label_after: después del cambio
+    label_apply: APLICAR UN CAMBIO PORCENTUAL
+    label_recovered: recuperado
+    label_scale: 'ESCALA: ANCHO TOTAL = 200'
+    label_start: inicio
+  pythagoras:
+    _name: Teorema de Pitágoras
+    angleDeg: ángulo =
+    lockRight: ángulo recto
+    reset: Reiniciar
+    hint: Arrastra los vértices para verificar a² + b² = c²
+    controls: Controles
+    triangle: Triángulo
+    sideA: a
+    sideB: b
+    hypot: c (hip.)
+    angOrigin: ∠ origen
+    angA: ∠ A
+    angB: ∠ B
+    badgeRight: a²+b²=c²
+    badgeCos: c²=a²+b²−2ab·cosθ
+    sqA: a²
+    sqB: b²
+    sqC: c²
+    cosTheta: cosθ
+    cosThetaEx: coseno del ángulo en el origen
+    scaleUnit: cm
+  quadrangle-angles:
+    _name: Ángulos del cuadrilátero
+    interiorAngles: Ángulos interiores
+    reset: Reiniciar
+    sum: Suma
+    total: Total
+    hint: Arrastra los vértices para ver la suma de los ángulos interiores
+  quadrangles:
+    _name: Cuadriláteros
+    areaDiagHalf: 'Fórmula: A = (d₁ × d₂) / 2 d₁ (AC) = $1 cm d₂ (BD) = $2 cm = ($1
+      × $2) / 2'
+    areaGaussHeader: 'Fórmula de Gauss: A = ½ |Σ(xᵢ·yᵢ₊₁ − xᵢ₊₁·yᵢ)|'
+    areaGaussSum: Σ = $1 A = ½ × |$1|
+    areaGaussTerm: '  (x$1·y$2 − x$2·y$1) = $3'
+    areaParallelogram: |-
+      Fórmula: A = base × altura
+      base (AB) = $1 cm
+      altura = $2 cm
+      = $1 × $2
+    areaRectangle: 'Fórmula: A = base × altura = $1 × $2'
+    areaSquare: 'Fórmula: A = lado² = $1²'
+    areaTrapezoid: |-
+      Fórmula: A = (b₁ + b₂) / 2 × h
+      b₁ (AB) = $1 cm
+      b₂ (CD) = $2 cm
+      altura = $3 cm
+      = ($1 + $2) / 2 × $3
+    headingArea: Área
+    headingClassification: Clasificación
+    headingSides: Lados y diagonales
+    labelDiag1: d₁ (AC)
+    labelDiag2: d₂ (BD)
+    labelPerimeter: Perímetro
+    presetKite: Cometa
+    presetParallelogram: Paralelogramo
+    presetRectangle: Rectángulo
+    presetSquare: Cuadrado
+    presetTrapezoid: Trapecio
+    shapeCrossed: complejo
+    shapeGeneral: trapezoide
+    shapeKite: cometa
+    shapeParallelogram: paralelogramo
+    shapeRectangle: rectángulo
+    shapeRhombus: rombo
+    shapeSquare: cuadrado
+    shapeTrapezoid: trapecio
+    unitCm: cm
+    unitCm2: cm²
+    hint: Arrastra los vértices para clasificar el cuadrilátero
+  radian:
+    _name: Radianes
+    rad: rad
+    hint: Arrastra el controlador para ver la relación entre grados y radianes
+  slope:
+    _name: Pendiente
+    undefined: Línea vertical → pendiente indefinida
+    hint: Arrastra los puntos para ver el cálculo de la pendiente
+    point1: Punto P₁
+    point2: Punto P₂
+    coords1: Coordenadas de P₁
+    coords2: Coordenadas de P₂
+    rise: Elevación (Δy)
+    run: Avance (Δx)
+    slope: Pendiente (m)
+    slopeCard: Pendiente
+    pointsCard: Puntos
+  transformation:
+    _name: Transformaciones
+    angle: Ángulo
+    enlargement: Homotecia
+    hintEnlargement: Mueve el punto naranja para establecer el centro de la homotecia.
+    hintReflection: Mueve ambos puntos naranjes para crear la línea de simetría.
+    hintRotation: Mueve el punto naranja para establecer el centro de rotación.
+    hintTranslation: Usa los controles deslizantes para trasladar el objeto.
+    horizontal: Horizontal
+    reflection: Simetría
+    rotation: Rotación
+    transformations: Transformaciones
+    translation: Traslación
+    vertical: Vertical
+    hint: Elige una transformación para verla en acción. Usa los puntos azules para
+      cambiar la forma del triángulo.
+  triangle-angles:
+    _name: Ángulos del triángulo
+    reset: Reiniciar
+    hint: Arrastra los vértices para cambiar el triángulo · La suma de los ángulos
+      es siempre 180°
+    labelAngleA: Ángulo A
+    labelAngleB: Ángulo B
+    labelAngleC: Ángulo C
+    labelSum: Suma
+    formula: A + B + C = 180°
+  triangle-area:
+    _name: Área del triángulo
+    btnProve: Pruébalo
+    btnReset: Reiniciar
+    labelArea: Área
+    labelBase: Base (b)
+    labelHeight: Altura (h)
+    labelBaseShort: b
+    labelHeightShort: h
+    proofResultPara: Área del paralelogramo = b × h = <strong>$1 × $2 = $3 cm²</strong>
+    proofResultTri: ' → Triángulo = ½ × $1 = <strong>$2 cm²</strong>'
+    unitCm: cm
+    unitCm2: cm²
+    hint: Arrastra los vértices para cambiar la forma del triángulo
+  triangle-centroid:
+    _name: Baricentro del triángulo
+    hint: Arrastra un vértice para explorar el baricentro
+  triangles:
+    _name: Triángulos
+    acute: acutángulo
+    angles: Ángulos
+    area: Área
+    byAngles: 'Por ángulos:'
+    bySides: 'Por lados:'
+    classification: Clasificación
+    equilateral: equilátero
+    isosceles: isósceles
+    measurements: Medidas
+    obtuse: obtusángulo
+    perimeter: Perímetro
+    reset: ↺ Reiniciar
+    right: rectángulo
+    scalene: escaleno
+    sides: Lados
+    sideA: lado a (BC)
+    sideB: lado b (CA)
+    sideC: lado c (AB)
+    unitCm: cm
+    unitCm2: cm²
+    hint: Arrastra los vértices para cambiar la forma y la clasificación
+  trigonometry:
+    _name: Trigonometría
+    angle: Ángulo &theta;
+    cosDesc: La línea azul es el lado <strong>adyacente</strong> &mdash; la distancia
+      horizontal desde el origen hasta la base de la perpendicular. cos&nbsp;&theta;&nbsp;=&nbsp;adyacente&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).
+    cosFormula: adyacente / hipotenusa
+    hideProof: Ocultar demostración
+    prove: Demostrar
+    sinDesc: La línea verde es el lado <strong>opuesto</strong> &mdash; la distancia
+      vertical desde el punto en el círculo hasta el eje x. sen&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).
+    sinFormula: opuesto / hipotenusa
+    tanDesc: La línea naranja se dibuja en x&nbsp;=&nbsp;1, tangente al círculo. Su
+      altura es tan&nbsp;&theta;, ya que tan&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;adyacente&nbsp;=&nbsp;sen&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.
+    tanFormula: opuesto / adyacente
+    hint: Utilice el control deslizante para cambiar el ángulo
+  integer-coordinates:
+    _name: Coordenadas positivas
+    btnChallenge: "\U0001F3AF Reto"
+    btnCheck: Comprobar ✓
+    btnExplore: "\U0001F52D Explorar"
+    btnNext: Siguiente →
+    feedbackCorrect: ✓ ¡Correcto!
+    feedbackWrong: ✗ Incorrecto. La estrella tenue era la respuesta correcta.
+    hintChallenge: Mueve ★ a las coordenadas propuestas y pulsa Comprobar
+    hintExplore: Mueve ★ haciendo clic en él — se ajusta a enteros
+    movePrompt: Mueve ★ a:<br>($1, $2)
+    pointLabel: 'Punto:'
+    titleExplore: Explorar el sistema de coordenadas
+    hint: Mueve la estrella para explorar las coordenadas
+  positive-coordinates:
+    _name: Coordenadas positivas
+    btnChallenge: "\U0001F3AF Reto"
+    btnCheck: Comprobar ✓
+    btnExplore: "\U0001F52D Explorar"
+    btnNext: Siguiente →
+    feedbackCorrect: ✓ ¡Correcto!
+    feedbackWrong: ✗ Incorrecto. La estrella tenue era la respuesta correcta.
+    hintChallenge: Mueve ★ a las coordenadas propuestas y pulsa Comprobar
+    hintExplore: Mueve ★ haciendo clic en él — se ajusta a enteros
+    movePrompt: Mueve ★ a:<br>($1, $2)
+    pointLabel: 'Punto:'
+    titleExplore: Explorar el sistema de coordenadas
+    hint: Mueve la estrella para explorar las coordenadas
+  gauss-legendre:
+    _name: Algoritmo de Gauss-Legendre
+    iteration: Iteración
+    variable_a: Media aritmética (a)
+    variable_b: Media geométrica (b)
+    variable_t: Término de error (t)
+    variable_p: Término de potencia (p)
+    step: Próximo paso
+    reset: Restablecer
+    pi_approx: Aproximación de π
+    correct_digits: '{{PLURAL:$1|$1 dígito correcto|$1 dígitos correctos}}'
+    precision_note: 'Converge cuadráticamente: los dígitos se duplican en cada paso.'
+    calculation_heading: Cómo se calcula
+    formula_label: Fórmula
+    update_rules_heading: Reglas de actualización
+    hint: Calcula las iteraciones para observar la convergencia cuadrática
+  sound-wave:
+    _name: Onda sonora
+    hint: Mueve los controles y pulsa «Escuchar» para oír el cambio
+    play: Escuchar
+    stop: Detener
+    noAudio: Tu navegador no puede reproducir sonido
+    frequency: Frecuencia
+    amplitude: Amplitud
+    waveform: Forma de onda
+    sine: Sinusoidal
+    triangle: Triangular
+    square: Cuadrada
+    sawtooth: Diente de sierra
+    period: Periodo
+    wavelength: Longitud de onda en el aire
+    note: Nota más cercana
+    window: 'Ventana de tiempo: 10 ms · animación ralentizada'
+    timeAxis: tiempo →
+    pressurePlus: + presión
+    pressureMinus: − presión
+    amplitudeMark: amplitud
+    noteNames: Do Do♯ Re Re♯ Mi Fa Fa♯ Sol Sol♯ La La♯ Si
+    octaveOffset: "-1"
+  harmonics:
+    _name: Armónicos y timbre
+    hint: 'Misma altura e intensidad, distinto timbre: cambia los armónicos y escucha'
+    play: Escuchar
+    stop: Detener
+    noAudio: Tu navegador no puede reproducir sonido
+    showComponents: Mostrar componentes
+    presets: Ajustes
+    presetSine: Seno puro
+    presetFlute: Flauta
+    presetClarinet: Clarinete
+    presetViolin: Violín
+    presetOboe: Oboe
+    harmonics: Armónicos (intensidad)
+    removeFundamental: Quitar la fundamental
+    harmonicAria: Intensidad del armónico $1
+    fundamental: Frecuencia fundamental
+    periods: 3 periodos
+    timeAxis: tiempo →
+    silence: 'Silencio: todos los armónicos están a cero'
+  sound-propagation:
+    _name: Propagación del sonido
+    hint: 'La partícula resaltada no avanza: vibra en su sitio. Lo que viaja es la
+      onda.'
+    pause: Pausar
+    resume: Continuar
+    slowNote: Animación ralentizada 500 veces (igual en todos los medios)
+    medium: Medio
+    air: Aire
+    water: Agua
+    steel: Acero
+    frequency: Frecuencia
+    temperature: Temperatura del aire
+    speed: Velocidad del sonido
+    wavelength: Longitud de onda (λ = v / f)
+    time100: Tiempo para recorrer 100 m
+    distanceAxis: distancia →
+    particles: partículas
+    pressure: presión
+    compression: compresión
+    rarefaction: rarefacción
+  doppler:
+    _name: Efecto Doppler
+    hint: Al acercarse, las ondas se apiñan (sonido más agudo); al alejarse, se separan
+      (más grave)
+    play: Escuchar
+    stop: Detener
+    restart: Reiniciar
+    noAudio: Tu navegador no puede reproducir sonido
+    dragNote: Arrastra al oyente · animación ralentizada
+    speed: Velocidad de la fuente
+    emitted: Emitida por la fuente
+    received: Recibida por el oyente
+    change: Cambio
+    silence: Silencio
+    notArrived: El sonido aún no ha llegado
+    shock: ¡Onda de choque!
+    pileUp: Frentes de onda apilados
+    higher: más agudo
+    lower: más grave
+    listener: oyente
+    source: fuente
+    cone: Cono de Mach (onda de choque)
+    canvasLabel: Una fuente de sonido en movimiento y un oyente. Usa las flechas para
+      mover al oyente.
+  echo:
+    _name: Eco y reverberación
+    hint: 'El oído necesita unos 0,1 s entre dos sonidos para distinguirlos: la pared
+      debe estar a más de 17 m para oír eco'
+    clap: Dar una palmada
+    noAudio: Tu navegador no puede reproducir sonido
+    note: Sonido y onda en tiempo real
+    distance: Distancia a la pared
+    delay: Retraso del eco
+    heard: Lo que oyes
+    echo: 'Eco: dos sonidos'
+    reverb: 'Reverberación: un sonido más largo'
+    person: tú
+    wall: pared
+    timeAxis: tiempo (ms)
+    fusion: el oído los une
+    direct: palmada
+    reflected: eco
+    canvasLabel: Una persona frente a una pared y una línea de tiempo con la palmada
+      y su eco.
+  newton-cannon:
+    _name: La bala de cañón de Newton
+    hint: 'Cuanto más rápido se dispara, más lejos cae la bala; si va lo bastante rápido,
+      sigue cayendo sin llegar nunca al suelo: está en órbita'
+    fire: ¡Disparar!
+    clear: Borrar
+    note: Sin aire · animación acelerada
+    speed: Velocidad de la bala
+    presetFall: Cae
+    presetCircle: Órbita circular
+    presetEllipse: Órbita elíptica
+    presetEscape: Escapa
+    circular: circular
+    escape: escape
+    result: Resultado
+    ready: Pulsa «¡Disparar!»
+    flying: En vuelo…
+    fell: Ha caído al suelo
+    orbitCircle: Órbita circular
+    orbitEllipse: Órbita elíptica
+    far: Llega muy lejos, pero volverá
+    escaped: 'Ha escapado: no volverá'
+    distance: Distancia recorrida sobre el suelo
+    flightTime: Duración del vuelo
+    period: Duración de una órbita
+    maxAltitude: Altitud máxima
+    farSpeed: Velocidad que conserva muy lejos
+    altitude: Altitud
+    live: 'Velocidad: $1 km/s · Altitud: $2 km'
+    mountain: 'Altura de la montaña: $1 km'
+    earth: Tierra
+    minutes: $1 min
+    hours: $1 h
+    days: $1 días
+    canvasLabel: La Tierra con un cañón sobre una montaña muy alta. Al disparar se dibuja
+      la trayectoria de la bala.
+...

@@ -532,3 +532,39 @@ en:
     direct: clap
     reflected: echo
     canvasLabel: A person in front of a wall, and a timeline with the clap and its echo.
+  newton-cannon:
+    _name: Newton's cannonball
+    hint: 'Fire faster and the ball lands farther away; fast enough, it keeps falling
+      without ever reaching the ground: it is in orbit'
+    fire: Fire!
+    clear: Clear
+    note: No air resistance · animation sped up
+    speed: Cannon speed
+    presetFall: Falls
+    presetCircle: Circular orbit
+    presetEllipse: Elliptical orbit
+    presetEscape: Escapes
+    circular: circular
+    escape: escape
+    result: Result
+    ready: Press “Fire!”
+    flying: In flight…
+    fell: It fell to the ground
+    orbitCircle: Circular orbit
+    orbitEllipse: Elliptical orbit
+    far: It goes very far, but it will return
+    escaped: 'It escaped: it won''t return'
+    distance: Distance travelled over the ground
+    flightTime: Flight time
+    period: Time per orbit
+    maxAltitude: Greatest altitude
+    farSpeed: Speed left when very far away
+    altitude: Altitude
+    live: 'Speed: $1 km/s · Altitude: $2 km'
+    mountain: 'Mountain height: $1 km'
+    earth: Earth
+    minutes: $1 min
+    hours: $1 h
+    days: $1 days
+    canvasLabel: The Earth with a cannon on a very high mountain. The cannonball's path
+      is drawn when it is fired.
