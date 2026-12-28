@@ -158,4 +158,8 @@ lb:
     shock: Schockwell!
   echo:
     timeAxis: Zäit (ms)
+  newton-cannon:
+    mountain: 'Héicht vum Bierg: $1 km'
+    earth: Äerd
+    days: $1 Deeg
 ...

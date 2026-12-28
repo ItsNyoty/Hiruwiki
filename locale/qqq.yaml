@@ -555,8 +555,8 @@ qqq:
     presetCircle: Button that sets the circular-orbit speed, and fires.
     presetEllipse: Button that sets a speed giving an elliptical orbit, and fires.
     presetEscape: Button that sets a speed above escape velocity, and fires.
-    circular: Short label of the circular-orbit speed mark under the slider. Keep it
-      short.
+    circular: Short label of the circular-orbit speed mark under the slider. Keep
+      it short.
     escape: Short label of the escape-velocity mark under the slider. Keep it short.
     result: 'Stat card: what happened to the ball.'
     ready: Result before the first shot. The text in quotes is {{msg|fire}}.
@@ -566,8 +566,8 @@ qqq:
     orbitEllipse: 'Result: elliptical orbit.'
     far: 'Result: elliptical orbit so long that the ball leaves the picture.'
     escaped: 'Result: the speed was above escape velocity.'
-    distance: 'Stat card: distance along the Earth''s surface between the mountain and
-      the impact.'
+    distance: 'Stat card: distance along the Earth''s surface between the mountain
+      and the impact.'
     flightTime: 'Stat card: time from the shot to the impact.'
     period: 'Stat card: orbital period.'
     maxAltitude: 'Stat card: altitude of the farthest point of the orbit.'

@@ -543,8 +543,8 @@ es:
       y su eco.
   newton-cannon:
     _name: La bala de cañón de Newton
-    hint: 'Cuanto más rápido se dispara, más lejos cae la bala; si va lo bastante rápido,
-      sigue cayendo sin llegar nunca al suelo: está en órbita'
+    hint: 'Cuanto más rápido se dispara, más lejos cae la bala; si va lo bastante
+      rápido, sigue cayendo sin llegar nunca al suelo: está en órbita'
     fire: ¡Disparar!
     clear: Borrar
     note: Sin aire · animación acelerada
@@ -575,6 +575,6 @@ es:
     minutes: $1 min
     hours: $1 h
     days: $1 días
-    canvasLabel: La Tierra con un cañón sobre una montaña muy alta. Al disparar se dibuja
-      la trayectoria de la bala.
+    canvasLabel: La Tierra con un cañón sobre una montaña muy alta. Al disparar se
+      dibuja la trayectoria de la bala.
 ...
