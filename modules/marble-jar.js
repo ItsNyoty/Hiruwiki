@@ -4,138 +4,8 @@
     
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "lb": {
-        "colorBlue": "Blo",
-        "colorGreen": "Gréng",
-        "colorRed": "Rout",
-        "colorYellow": "Giel",
-        "impossible": "Onméiglech"
-    },
-    "mk": {
-        "_name": "Тегла на веројатност",
-        "colorBlue": "Сина",
-        "colorGreen": "Зелена",
-        "colorRed": "Црвена",
-        "colorYellow": "Жолта",
-        "impossible": "Невозможно",
-        "probTitle": "Веројатноста за избор на џамлија и погодување на нејзината боја…",
-        "shake": "Протреси!",
-        "total": "Вкупно",
-        "hint": "Протресете ја теглата за да ја видите веројатноста на дело"
-    },
-    "tr": {
-        "_name": "Olasılık Kavanozu",
-        "colorBlue": "Mavi",
-        "colorGreen": "Yeşil",
-        "colorRed": "Kırmızı",
-        "colorYellow": "Sarı",
-        "impossible": "İmkansız",
-        "probTitle": "Bir bilye seçip rengini tahmin etme olasılığı…",
-        "shake": "Salla!",
-        "total": "Toplam",
-        "hint": "Kavanozu sallayın ve olasılığın nasıl işlediğini görün"
-    },
-    "en": {
-        "_name": "Probability Jar",
-        "colorBlue": "Blue",
-        "colorGreen": "Green",
-        "colorRed": "Red",
-        "colorYellow": "Yellow",
-        "impossible": "Impossible",
-        "probTitle": "Probability of picking a marble and guessing its color…",
-        "shake": "Shake!",
-        "total": "Total",
-        "hint": "Shake the jar to see the probability in action"
-    },
-    "sk": {
-        "_name": "Nádoba pravdepodobnosti",
-        "colorBlue": "Modrá",
-        "colorGreen": "Zelená",
-        "colorRed": "Červená",
-        "colorYellow": "Žltá",
-        "impossible": "Nemožné",
-        "probTitle": "Pravdepodobnosť vytiahnutia guľôčky a uhádnutia jej farby…",
-        "shake": "Zatraste!",
-        "total": "Spolu",
-        "hint": "Zatraste nádobou a uvidíte pravdepodobnosť v praxi"
-    },
-    "nl": {
-        "_name": "Kanspot",
-        "colorBlue": "Blauw",
-        "colorGreen": "Groen",
-        "colorRed": "Rood",
-        "colorYellow": "Geel",
-        "impossible": "Onmogelijk",
-        "probTitle": "Kans om een knikker te pakken en de kleur te raden…",
-        "shake": "Schudden!",
-        "total": "Totaal",
-        "hint": "Schud de pot om de waarschijnlijkheid in actie te zien"
-    },
-    "eu": {
-        "_name": "Probabilitate ontzia",
-        "colorBlue": "Urdina",
-        "colorGreen": "Berdea",
-        "colorRed": "Gorria",
-        "colorYellow": "Horia",
-        "impossible": "Ezinezkoa",
-        "probTitle": "Kanika bat atera eta kolorea asmatzeko probabilitatea…",
-        "shake": "Astindu!",
-        "total": "Guztira",
-        "hint": "Astindu ontzia probabilitatea martxan ikusteko"
-    },
-    "fr": {
-        "_name": "Pot de probabilités",
-        "colorBlue": "Bleu",
-        "colorGreen": "Vert",
-        "colorRed": "Rouge",
-        "colorYellow": "Jaune",
-        "impossible": "Impossible",
-        "probTitle": "Probabilité de tirer une bille et de deviner sa couleur…",
-        "shake": "Secouer !",
-        "total": "Total",
-        "hint": "Secouez le récipient pour voir la probabilité en action"
-    },
-    "it": {
-        "colorBlue": "Blu",
-        "colorGreen": "Verde",
-        "colorRed": "Rosso",
-        "colorYellow": "Giallo"
-    },
-    "es": {
-        "_name": "Frasco de probabilidades",
-        "colorBlue": "Azul",
-        "colorGreen": "Verde",
-        "colorRed": "Rojo",
-        "colorYellow": "Amarillo",
-        "impossible": "Imposible",
-        "probTitle": "Probabilidad de sacar una canica y adivinar su color…",
-        "shake": "¡Agitar!",
-        "total": "Total",
-        "hint": "Agita el frasco para ver la probabilidad en acción."
-    },
-    "qqq": {
-        "_name": "Name of the Probability Jar module",
-        "colorBlue": "Name of the blue marble colour",
-        "colorGreen": "Name of the green marble colour",
-        "colorRed": "Name of the red marble colour",
-        "colorYellow": "Name of the yellow marble colour",
-        "impossible": "Label shown when the probability is zero (impossible event)",
-        "probTitle": "Heading describing the probability scenario",
-        "shake": "Button label to shake the jar and randomise marbles",
-        "total": "Label for the total number of marbles",
-        "hint": "Instruction text for the probability jar interaction"
-    },
-    "skr-arab": {
-        "_name": "احتمال دا مرتبان",
-        "colorBlue": "نیلا",
-        "colorGreen": "ساوا",
-        "colorRed": "رتا",
-        "colorYellow": "پیلا",
-        "impossible": "نا ممکن",
-        "probTitle": "گولی چݨݨ تے اوندے رنگ دا اندازہ لاوݨ دا احتمال…",
-        "shake": "ہلاؤ!",
-        "total": "کل",
-        "hint": "احتمال کوں عمل وچ ݙیکھݨ کیتے مرتبان کوں ہلاؤ"
+    "ca": {
+        "total": "Total"
     },
     "ko": {
         "_name": "확률 항아리",
@@ -149,6 +19,127 @@ var messages = /* I18N_START */ {
         "total": "합계",
         "hint": "병을 흔들어 확률이 어떻게 작용하는지 확인해 보세요"
     },
+    "it": {
+        "colorBlue": "Blu",
+        "colorGreen": "Verde",
+        "colorRed": "Rosso",
+        "colorYellow": "Giallo"
+    },
+    "qqq": {
+        "_name": "Name of the Probability Jar module",
+        "colorBlue": "Name of the blue marble colour",
+        "colorGreen": "Name of the green marble colour",
+        "colorRed": "Name of the red marble colour",
+        "colorYellow": "Name of the yellow marble colour",
+        "impossible": "Label shown when the probability is zero (impossible event)",
+        "probTitle": "Heading describing the probability scenario",
+        "shake": "Button label to shake the jar and randomise marbles",
+        "total": "Label for the total number of marbles",
+        "hint": "Instruction text for the probability jar interaction"
+    },
+    "nl": {
+        "_name": "Kanspot",
+        "colorBlue": "Blauw",
+        "colorGreen": "Groen",
+        "colorRed": "Rood",
+        "colorYellow": "Geel",
+        "impossible": "Onmogelijk",
+        "probTitle": "Kans om een knikker te pakken en de kleur te raden…",
+        "shake": "Schudden!",
+        "total": "Totaal",
+        "hint": "Schud de pot om de waarschijnlijkheid in actie te zien"
+    },
+    "es": {
+        "_name": "Frasco de probabilidades",
+        "colorBlue": "Azul",
+        "colorGreen": "Verde",
+        "colorRed": "Rojo",
+        "colorYellow": "Amarillo",
+        "impossible": "Imposible",
+        "probTitle": "Probabilidad de sacar una canica y adivinar su color…",
+        "shake": "¡Agitar!",
+        "total": "Total",
+        "hint": "Agita el frasco para ver la probabilidad en acción."
+    },
+    "sk": {
+        "_name": "Nádoba pravdepodobnosti",
+        "colorBlue": "Modrá",
+        "colorGreen": "Zelená",
+        "colorRed": "Červená",
+        "colorYellow": "Žltá",
+        "impossible": "Nemožné",
+        "probTitle": "Pravdepodobnosť vytiahnutia guľôčky a uhádnutia jej farby…",
+        "shake": "Zatraste!",
+        "total": "Spolu",
+        "hint": "Zatraste nádobou a uvidíte pravdepodobnosť v praxi"
+    },
+    "en": {
+        "_name": "Probability Jar",
+        "colorBlue": "Blue",
+        "colorGreen": "Green",
+        "colorRed": "Red",
+        "colorYellow": "Yellow",
+        "impossible": "Impossible",
+        "probTitle": "Probability of picking a marble and guessing its color…",
+        "shake": "Shake!",
+        "total": "Total",
+        "hint": "Shake the jar to see the probability in action"
+    },
+    "lb": {
+        "colorBlue": "Blo",
+        "colorGreen": "Gréng",
+        "colorRed": "Rout",
+        "colorYellow": "Giel",
+        "impossible": "Onméiglech"
+    },
+    "tr": {
+        "_name": "Olasılık Kavanozu",
+        "colorBlue": "Mavi",
+        "colorGreen": "Yeşil",
+        "colorRed": "Kırmızı",
+        "colorYellow": "Sarı",
+        "impossible": "İmkansız",
+        "probTitle": "Bir bilye seçip rengini tahmin etme olasılığı…",
+        "shake": "Salla!",
+        "total": "Toplam",
+        "hint": "Kavanozu sallayın ve olasılığın nasıl işlediğini görün"
+    },
+    "skr-arab": {
+        "_name": "احتمال دا مرتبان",
+        "colorBlue": "نیلا",
+        "colorGreen": "ساوا",
+        "colorRed": "رتا",
+        "colorYellow": "پیلا",
+        "impossible": "نا ممکن",
+        "probTitle": "گولی چݨݨ تے اوندے رنگ دا اندازہ لاوݨ دا احتمال…",
+        "shake": "ہلاؤ!",
+        "total": "کل",
+        "hint": "احتمال کوں عمل وچ ݙیکھݨ کیتے مرتبان کوں ہلاؤ"
+    },
+    "mk": {
+        "_name": "Тегла на веројатност",
+        "colorBlue": "Сина",
+        "colorGreen": "Зелена",
+        "colorRed": "Црвена",
+        "colorYellow": "Жолта",
+        "impossible": "Невозможно",
+        "probTitle": "Веројатноста за избор на џамлија и погодување на нејзината боја…",
+        "shake": "Протреси!",
+        "total": "Вкупно",
+        "hint": "Протресете ја теглата за да ја видите веројатноста на дело"
+    },
+    "eu": {
+        "_name": "Probabilitate ontzia",
+        "colorBlue": "Urdina",
+        "colorGreen": "Berdea",
+        "colorRed": "Gorria",
+        "colorYellow": "Horia",
+        "impossible": "Ezinezkoa",
+        "probTitle": "Kanika bat atera eta kolorea asmatzeko probabilitatea…",
+        "shake": "Astindu!",
+        "total": "Guztira",
+        "hint": "Astindu ontzia probabilitatea martxan ikusteko"
+    },
     "ga": {
         "_name": "Jar Dóchúlachta",
         "colorBlue": "Gorm",
@@ -161,8 +152,17 @@ var messages = /* I18N_START */ {
         "total": "Iomlán",
         "hint": "Croith an próca chun an dóchúlacht i mbun gnímh a fheiceáil"
     },
-    "ca": {
-        "total": "Total"
+    "fr": {
+        "_name": "Pot de probabilités",
+        "colorBlue": "Bleu",
+        "colorGreen": "Vert",
+        "colorRed": "Rouge",
+        "colorYellow": "Jaune",
+        "impossible": "Impossible",
+        "probTitle": "Probabilité de tirer une bille et de deviner sa couleur…",
+        "shake": "Secouer !",
+        "total": "Total",
+        "hint": "Secouez le récipient pour voir la probabilité en action"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

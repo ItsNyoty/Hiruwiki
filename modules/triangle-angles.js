@@ -11,80 +11,17 @@
 
     /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
     var messages = /* I18N_START */ {
-    "lb": {
-        "labelAngleA": "Wénkel A",
-        "labelAngleB": "Wénkel B",
-        "labelAngleC": "Wénkel C",
-        "formula": "A + B + C = 180°"
+    "ca": {
+        "reset": "Reinicia"
     },
-    "mk": {
-        "_name": "Агли на триаголник",
-        "reset": "Одново",
-        "hint": "Повлечете темиња за да го измените триаголникот · Збирот од аглите секогаш изнесува 180°",
-        "labelAngleA": "Агол A",
-        "labelAngleB": "Агол B",
-        "labelAngleC": "Агол C",
-        "labelSum": "Збир",
-        "formula": "A + B + C = 180°"
-    },
-    "en": {
-        "_name": "Triangle Angles",
-        "reset": "Reset",
-        "hint": "Drag vertices to change the triangle · Sum of angles is always 180°",
-        "labelAngleA": "Angle A",
-        "labelAngleB": "Angle B",
-        "labelAngleC": "Angle C",
-        "labelSum": "Sum",
-        "formula": "A + B + C = 180°"
-    },
-    "sk": {
-        "_name": "Uhly trojuholníka",
-        "reset": "Vynulovať",
-        "hint": "Potiahnutím vrcholov zmeníte trojuholník · Súčet uhlov je vždy 180°",
-        "labelAngleA": "Uhol A",
-        "labelAngleB": "Uhol B",
-        "labelAngleC": "Uhol C",
-        "labelSum": "Súčet",
-        "formula": "A + B + C = 180°"
-    },
-    "nl": {
-        "_name": "Hoeken van een driehoek",
-        "reset": "Opnieuw instellen",
-        "hint": "Sleep hoekpunten om de driehoek te wijzigen · Som van de hoeken is altijd 180°",
-        "labelAngleA": "Hoek A",
-        "labelAngleB": "Hoek B",
-        "labelAngleC": "Hoek C",
-        "labelSum": "Som",
-        "formula": "A + B + C = 180°"
-    },
-    "eu": {
-        "_name": "Hirukiaren angeluak",
-        "reset": "Berrezarri",
-        "hint": "Arrastatu erpinak hirukia aldatzeko · Angeluen batura beti 180° da",
-        "labelAngleA": "A angelua",
-        "labelAngleB": "B angelua",
-        "labelAngleC": "C angelua",
-        "labelSum": "Batura",
-        "formula": "A + B + C = 180°"
-    },
-    "fr": {
-        "_name": "Angles du triangle",
-        "reset": "Réinitialiser",
-        "hint": "Faites glisser les sommets pour changer le triangle · La somme des angles est toujours 180°",
-        "labelAngleA": "Angle A",
-        "labelAngleB": "Angle B",
-        "labelAngleC": "Angle C",
-        "labelSum": "Somme",
-        "formula": "A + B + C = 180°"
-    },
-    "es": {
-        "_name": "Ángulos del triángulo",
-        "reset": "Reiniciar",
-        "hint": "Arrastra los vértices para cambiar el triángulo · La suma de los ángulos es siempre 180°",
-        "labelAngleA": "Ángulo A",
-        "labelAngleB": "Ángulo B",
-        "labelAngleC": "Ángulo C",
-        "labelSum": "Suma",
+    "ko": {
+        "_name": "삼각형의 각도",
+        "reset": "초기화",
+        "hint": "꼭짓점을 드래그하여 삼각형의 모양을 변경하세요. 각의 합은 항상 180°입니다.",
+        "labelAngleA": "각 A",
+        "labelAngleB": "각 B",
+        "labelAngleC": "각 C",
+        "labelSum": "총합",
         "formula": "A + B + C = 180°"
     },
     "qqq": {
@@ -97,6 +34,52 @@
         "labelSum": "Label for the sum of angles",
         "formula": "Text showing the formula A + B + C = 180°"
     },
+    "nl": {
+        "_name": "Hoeken van een driehoek",
+        "reset": "Opnieuw instellen",
+        "hint": "Sleep hoekpunten om de driehoek te wijzigen · Som van de hoeken is altijd 180°",
+        "labelAngleA": "Hoek A",
+        "labelAngleB": "Hoek B",
+        "labelAngleC": "Hoek C",
+        "labelSum": "Som",
+        "formula": "A + B + C = 180°"
+    },
+    "es": {
+        "_name": "Ángulos del triángulo",
+        "reset": "Reiniciar",
+        "hint": "Arrastra los vértices para cambiar el triángulo · La suma de los ángulos es siempre 180°",
+        "labelAngleA": "Ángulo A",
+        "labelAngleB": "Ángulo B",
+        "labelAngleC": "Ángulo C",
+        "labelSum": "Suma",
+        "formula": "A + B + C = 180°"
+    },
+    "sk": {
+        "_name": "Uhly trojuholníka",
+        "reset": "Vynulovať",
+        "hint": "Potiahnutím vrcholov zmeníte trojuholník · Súčet uhlov je vždy 180°",
+        "labelAngleA": "Uhol A",
+        "labelAngleB": "Uhol B",
+        "labelAngleC": "Uhol C",
+        "labelSum": "Súčet",
+        "formula": "A + B + C = 180°"
+    },
+    "en": {
+        "_name": "Triangle Angles",
+        "reset": "Reset",
+        "hint": "Drag vertices to change the triangle · Sum of angles is always 180°",
+        "labelAngleA": "Angle A",
+        "labelAngleB": "Angle B",
+        "labelAngleC": "Angle C",
+        "labelSum": "Sum",
+        "formula": "A + B + C = 180°"
+    },
+    "lb": {
+        "labelAngleA": "Wénkel A",
+        "labelAngleB": "Wénkel B",
+        "labelAngleC": "Wénkel C",
+        "formula": "A + B + C = 180°"
+    },
     "skr-arab": {
         "_name": "مثلث دے زاویے",
         "reset": "دوبارہ",
@@ -107,14 +90,24 @@
         "labelSum": "جوڑ",
         "formula": "A + B + C = 180°"
     },
-    "ko": {
-        "_name": "삼각형의 각도",
-        "reset": "초기화",
-        "hint": "꼭짓점을 드래그하여 삼각형의 모양을 변경하세요. 각의 합은 항상 180°입니다.",
-        "labelAngleA": "각 A",
-        "labelAngleB": "각 B",
-        "labelAngleC": "각 C",
-        "labelSum": "총합",
+    "mk": {
+        "_name": "Агли на триаголник",
+        "reset": "Одново",
+        "hint": "Повлечете темиња за да го измените триаголникот · Збирот од аглите секогаш изнесува 180°",
+        "labelAngleA": "Агол A",
+        "labelAngleB": "Агол B",
+        "labelAngleC": "Агол C",
+        "labelSum": "Збир",
+        "formula": "A + B + C = 180°"
+    },
+    "eu": {
+        "_name": "Hirukiaren angeluak",
+        "reset": "Berrezarri",
+        "hint": "Arrastatu erpinak hirukia aldatzeko · Angeluen batura beti 180° da",
+        "labelAngleA": "A angelua",
+        "labelAngleB": "B angelua",
+        "labelAngleC": "C angelua",
+        "labelSum": "Batura",
         "formula": "A + B + C = 180°"
     },
     "ga": {
@@ -127,8 +120,15 @@
         "labelSum": "Suim",
         "formula": "A + B + C = 180°"
     },
-    "ca": {
-        "reset": "Reinicia"
+    "fr": {
+        "_name": "Angles du triangle",
+        "reset": "Réinitialiser",
+        "hint": "Faites glisser les sommets pour changer le triangle · La somme des angles est toujours 180°",
+        "labelAngleA": "Angle A",
+        "labelAngleB": "Angle B",
+        "labelAngleC": "Angle C",
+        "labelSum": "Somme",
+        "formula": "A + B + C = 180°"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

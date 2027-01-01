@@ -8,133 +8,9 @@
     
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "lb": {
-        "_name": "Trigonometrie",
-        "angle": "Wénkel &theta;",
-        "hideProof": "Beweis verstoppen",
-        "prove": "Beweisen",
-        "hint": "Benotzt de Slider, fir de Wénkel z'änneren"
-    },
-    "mk": {
-        "_name": "Тригонометрија",
-        "angle": "Агол &theta;",
-        "cosDesc": "Сината линија е <strong>соседната</strong> страна &mdash; хоризонталното растојание од почетокот до основата на нормалата. cos&nbsp;&theta;&nbsp;=&nbsp;adjacent&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
-        "cosFormula": "соседна / хипотенуза",
-        "hideProof": "Скриј доказ",
-        "prove": "Докажи",
-        "sinDesc": "Зелената линија е <strong>спротивната</strong> страна &mdash; вертикалното растојание од точката на кружницата до x-оската. sin&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
-        "sinFormula": "спротивна / хипотенуза",
-        "tanDesc": "Портокаловата линија е повлечена во x&nbsp;=&nbsp;1, допирна на кружницата. Нејзината висина е tan&nbsp;&theta;, бидејќи tan&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "спротивна / соседна",
-        "hint": "Повлечете го лизгачот за да го смените аголот"
-    },
-    "en": {
-        "_name": "Trigonometry",
-        "angle": "Angle &theta;",
-        "cosDesc": "The blue line is the <strong>adjacent</strong> side &mdash; the horizontal distance from the origin to the base of the perpendicular. cos&nbsp;&theta;&nbsp;=&nbsp;adjacent&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
-        "cosFormula": "adjacent / hypotenuse",
-        "hideProof": "Hide proof",
-        "prove": "Prove",
-        "sinDesc": "The green line is the <strong>opposite</strong> side &mdash; the vertical distance from the point on the circle to the x-axis. sin&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
-        "sinFormula": "opposite / hypotenuse",
-        "tanDesc": "The orange line is drawn at x&nbsp;=&nbsp;1, tangent to the circle. Its height is tan&nbsp;&theta;, since tan&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "opposite / adjacent",
-        "hint": "Use the slider to change the angle"
-    },
-    "sk": {
+    "ca": {
         "_name": "Trigonometria",
-        "angle": "Uhol &theta;",
-        "cosDesc": "Modrá čiara je <strong>priľahlá</strong> strana &mdash; vodorovná vzdialenosť od počiatku k päte kolmice. cos&nbsp;&theta;&nbsp;=&nbsp;priľahlá&nbsp;&divide;&nbsp;prepona&nbsp;(=&nbsp;1).",
-        "cosFormula": "priľahlá / prepona",
-        "hideProof": "Skryť dôkaz",
-        "prove": "Dokázať",
-        "sinDesc": "Zelená čiara je <strong>protiľahlá</strong> strana &mdash; zvislá vzdialenosť od bodu na kružnici k osi x. sin&nbsp;&theta;&nbsp;=&nbsp;protiľahlá&nbsp;&divide;&nbsp;prepona&nbsp;(=&nbsp;1).",
-        "sinFormula": "protiľahlá / prepona",
-        "tanDesc": "Oranžová čiara je nakreslená pri x&nbsp;=&nbsp;1, dotyčnica ku kružnici. Jej výška je tan&nbsp;&theta;, keďže tan&nbsp;&theta;&nbsp;=&nbsp;protiľahlá&nbsp;&divide;&nbsp;priľahlá&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "protiľahlá / priľahlá",
-        "hint": "Pomocou posuvníka zmeníte uhol"
-    },
-    "nl": {
-        "_name": "Goniometrie",
-        "angle": "Hoek &theta;",
-        "cosDesc": "De blauwe lijn is de <strong>aanliggende</strong> zijde &mdash; de horizontale afstand van de oorsprong tot de basis van de loodlijn. cos&nbsp;&theta;&nbsp;=&nbsp;aanliggende&nbsp;&divide;&nbsp;schuine&nbsp;zijde&nbsp;(=&nbsp;1).",
-        "cosFormula": "aanliggende / schuine",
-        "hideProof": "Bewijs verbergen",
-        "prove": "Bewijs",
-        "sinDesc": "De groene lijn is de <strong>overstaande</strong> zijde &mdash; de verticale afstand van het punt op de cirkel tot de x-as. sin&nbsp;&theta;&nbsp;=&nbsp;overstaande&nbsp;&divide;&nbsp;schuine&nbsp;zijde&nbsp;(=&nbsp;1).",
-        "sinFormula": "overstaande / schuine",
-        "tanDesc": "De oranje lijn is getekend op x&nbsp;=&nbsp;1, rakend aan de cirkel. De hoogte is tan&nbsp;&theta;, aangezien tan&nbsp;&theta;&nbsp;=&nbsp;overstaande&nbsp;&divide;&nbsp;aanliggende&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "overstaande / aanliggende",
-        "hint": "Gebruik de schuifregelaar om de hoek te wijzigen"
-    },
-    "eu": {
-        "_name": "Trigonometria",
-        "angle": "Angelua &theta;",
-        "cosDesc": "Lerro urdina alde <strong>auzokidea</strong> da &mdash; jatorritik elkartzutaren oinarrira dagoen distantzia horizontala. cos&nbsp;&theta;&nbsp;=&nbsp;auzokidea&nbsp;&divide;&nbsp;hipotenisa&nbsp;(=&nbsp;1).",
-        "cosFormula": "auzokidea / hipotenusa",
-        "hideProof": "Froga ezkutatu",
-        "prove": "Frogatu",
-        "sinDesc": "Lerro berdea <strong>aurkako</strong> aldea da &mdash; zirkulu puntutik x-ardatzera dagoen distantzia bertikala sin&nbsp;&theta;&nbsp;=&nbsp;aurkakoa&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
-        "sinFormula": "aurkakoa / hipotenusa",
-        "tanDesc": "Lerro laranja x&nbsp;=&nbsp;1 denean marrazten da, zirkuluarekiko tangentea. Bere altuera tan&nbsp;&theta; da, tan&nbsp;=&nbsp;aurkakoa&nbsp;&divide;&nbsp;auzokidea&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta; baita.",
-        "tanFormula": "aurkakoa / auzokidea",
-        "hint": "Erabili graduatzailea angelua aldatzeko"
-    },
-    "fr": {
-        "_name": "Trigonométrie",
-        "angle": "Angle &theta;",
-        "cosDesc": "La ligne bleue est le côté <strong>adjacent</strong> &mdash; la distance horizontale de l'origine à la base de la perpendiculaire. cos&nbsp;&theta;&nbsp;=&nbsp;adyacente&nbsp;&divide;&nbsp;hypoténuse&nbsp;(=&nbsp;1).",
-        "cosFormula": "adjacent / hypoténuse",
-        "hideProof": "Masquer la preuve",
-        "prove": "Prouver",
-        "sinDesc": "La ligne verte est le côté <strong>opposé</strong> &mdash; la distance verticale du point sur le cercle à l'axe x. sin&nbsp;&theta;&nbsp;=&nbsp;opposé&nbsp;&divide;&nbsp;hypoténuse&nbsp;(=&nbsp;1).",
-        "sinFormula": "opposé / hypoténuse",
-        "tanDesc": "La ligne orange est tracée à x&nbsp;=&nbsp;1, tangente au cercle. Sa hauteur est tan&nbsp;&theta;, car tan&nbsp;&theta;&nbsp;=&nbsp;opposé&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "opposé / adjacent",
-        "hint": "Utilisez le curseur pour changer l'angle"
-    },
-    "it": {
-        "_name": "Trigonometria",
-        "prove": "Dimostra"
-    },
-    "es": {
-        "_name": "Trigonometría",
-        "angle": "Ángulo &theta;",
-        "cosDesc": "La línea azul es el lado <strong>adyacente</strong> &mdash; la distancia horizontal desde el origen hasta la base de la perpendicular. cos&nbsp;&theta;&nbsp;=&nbsp;adyacente&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
-        "cosFormula": "adyacente / hipotenusa",
-        "hideProof": "Ocultar demostración",
-        "prove": "Demostrar",
-        "sinDesc": "La línea verde es el lado <strong>opuesto</strong> &mdash; la distancia vertical desde el punto en el círculo hasta el eje x. sen&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
-        "sinFormula": "opuesto / hipotenusa",
-        "tanDesc": "La línea naranja se dibuja en x&nbsp;=&nbsp;1, tangente al círculo. Su altura es tan&nbsp;&theta;, ya que tan&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;adyacente&nbsp;=&nbsp;sen&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
-        "tanFormula": "opuesto / adyacente",
-        "hint": "Utilice el control deslizante para cambiar el ángulo"
-    },
-    "qqq": {
-        "_name": "Name of the Trigonometry module",
-        "angle": "Label for the angle θ slider. Uses &theta; HTML entity.",
-        "cosDesc": "Description of the cosine function shown in the proof panel. Uses HTML entities and formatting.",
-        "cosFormula": "Formula for cosine (adjacent / hypotenuse)",
-        "hideProof": "Button label to hide the trigonometric proof panel",
-        "prove": "Button label to show the trigonometric proof panel",
-        "sinDesc": "Description of the sine function shown in the proof panel. Uses HTML entities and formatting.",
-        "sinFormula": "Formula for sine (opposite / hypotenuse)",
-        "tanDesc": "Description of the tangent function shown in the proof panel. Uses HTML entities and formatting.",
-        "tanFormula": "Formula for tangent (opposite / adjacent)",
-        "hint": "Instruction text for the unit circle interaction"
-    },
-    "skr-arab": {
-        "_name": "مثلثیات",
-        "angle": "زاویہ &theta;",
-        "cosDesc": "نیلی لکیر <strong>مجاور</strong> ضلع اے &mdash; مبدا توں عمود دے قاعدے تائیں افقی فاصلہ۔ cos&nbsp;&theta;&nbsp;=&nbsp;مجاور&nbsp;&divide;&nbsp;وتر&nbsp;(=&nbsp;1)۔",
-        "cosFormula": "مجاور / وتر",
-        "hideProof": "ثبوت لکاؤ",
-        "prove": "ثابت کرو",
-        "sinDesc": "سبز لکیر <strong>مقابل</strong> ضلع اے &mdash; دائرے تے نقطے توں x-محور تائیں عمودی فاصلہ۔ sin&nbsp;&theta;&nbsp;=&nbsp;مقابل&nbsp;&divide;&nbsp;وتر&nbsp;(=&nbsp;1)۔",
-        "sinFormula": "مقابل / وتر",
-        "tanDesc": "نارنجی لکیر x&nbsp;=&nbsp;1 تے بنائی گئی اے، دائرے کوں مماس۔ ایندی اُچائی tan&nbsp;&theta; اے، کیوں جو tan&nbsp;&theta;&nbsp;=&nbsp;مقابل&nbsp;&divide;&nbsp;مجاور&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;۔",
-        "tanFormula": "مقابل / مجاور",
-        "hint": "زاویہ بدلݨ کیتے سلائیڈر ورتو"
+        "angle": "Angle &theta;"
     },
     "ko": {
         "_name": "삼각법",
@@ -149,6 +25,121 @@ var messages = /* I18N_START */ {
         "tanFormula": "반대편 / 인접",
         "hint": "슬라이더를 사용하여 각도를 변경하세요"
     },
+    "it": {
+        "_name": "Trigonometria",
+        "prove": "Dimostra"
+    },
+    "qqq": {
+        "_name": "Name of the Trigonometry module",
+        "angle": "Label for the angle θ slider. Uses &theta; HTML entity.",
+        "cosDesc": "Description of the cosine function shown in the proof panel. Uses HTML entities and formatting.",
+        "cosFormula": "Formula for cosine (adjacent / hypotenuse)",
+        "hideProof": "Button label to hide the trigonometric proof panel",
+        "prove": "Button label to show the trigonometric proof panel",
+        "sinDesc": "Description of the sine function shown in the proof panel. Uses HTML entities and formatting.",
+        "sinFormula": "Formula for sine (opposite / hypotenuse)",
+        "tanDesc": "Description of the tangent function shown in the proof panel. Uses HTML entities and formatting.",
+        "tanFormula": "Formula for tangent (opposite / adjacent)",
+        "hint": "Instruction text for the unit circle interaction"
+    },
+    "nl": {
+        "_name": "Goniometrie",
+        "angle": "Hoek &theta;",
+        "cosDesc": "De blauwe lijn is de <strong>aanliggende</strong> zijde &mdash; de horizontale afstand van de oorsprong tot de basis van de loodlijn. cos&nbsp;&theta;&nbsp;=&nbsp;aanliggende&nbsp;&divide;&nbsp;schuine&nbsp;zijde&nbsp;(=&nbsp;1).",
+        "cosFormula": "aanliggende / schuine",
+        "hideProof": "Bewijs verbergen",
+        "prove": "Bewijs",
+        "sinDesc": "De groene lijn is de <strong>overstaande</strong> zijde &mdash; de verticale afstand van het punt op de cirkel tot de x-as. sin&nbsp;&theta;&nbsp;=&nbsp;overstaande&nbsp;&divide;&nbsp;schuine&nbsp;zijde&nbsp;(=&nbsp;1).",
+        "sinFormula": "overstaande / schuine",
+        "tanDesc": "De oranje lijn is getekend op x&nbsp;=&nbsp;1, rakend aan de cirkel. De hoogte is tan&nbsp;&theta;, aangezien tan&nbsp;&theta;&nbsp;=&nbsp;overstaande&nbsp;&divide;&nbsp;aanliggende&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "overstaande / aanliggende",
+        "hint": "Gebruik de schuifregelaar om de hoek te wijzigen"
+    },
+    "es": {
+        "_name": "Trigonometría",
+        "angle": "Ángulo &theta;",
+        "cosDesc": "La línea azul es el lado <strong>adyacente</strong> &mdash; la distancia horizontal desde el origen hasta la base de la perpendicular. cos&nbsp;&theta;&nbsp;=&nbsp;adyacente&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
+        "cosFormula": "adyacente / hipotenusa",
+        "hideProof": "Ocultar demostración",
+        "prove": "Demostrar",
+        "sinDesc": "La línea verde es el lado <strong>opuesto</strong> &mdash; la distancia vertical desde el punto en el círculo hasta el eje x. sen&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
+        "sinFormula": "opuesto / hipotenusa",
+        "tanDesc": "La línea naranja se dibuja en x&nbsp;=&nbsp;1, tangente al círculo. Su altura es tan&nbsp;&theta;, ya que tan&nbsp;&theta;&nbsp;=&nbsp;opuesto&nbsp;&divide;&nbsp;adyacente&nbsp;=&nbsp;sen&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "opuesto / adyacente",
+        "hint": "Utilice el control deslizante para cambiar el ángulo"
+    },
+    "sk": {
+        "_name": "Trigonometria",
+        "angle": "Uhol &theta;",
+        "cosDesc": "Modrá čiara je <strong>priľahlá</strong> strana &mdash; vodorovná vzdialenosť od počiatku k päte kolmice. cos&nbsp;&theta;&nbsp;=&nbsp;priľahlá&nbsp;&divide;&nbsp;prepona&nbsp;(=&nbsp;1).",
+        "cosFormula": "priľahlá / prepona",
+        "hideProof": "Skryť dôkaz",
+        "prove": "Dokázať",
+        "sinDesc": "Zelená čiara je <strong>protiľahlá</strong> strana &mdash; zvislá vzdialenosť od bodu na kružnici k osi x. sin&nbsp;&theta;&nbsp;=&nbsp;protiľahlá&nbsp;&divide;&nbsp;prepona&nbsp;(=&nbsp;1).",
+        "sinFormula": "protiľahlá / prepona",
+        "tanDesc": "Oranžová čiara je nakreslená pri x&nbsp;=&nbsp;1, dotyčnica ku kružnici. Jej výška je tan&nbsp;&theta;, keďže tan&nbsp;&theta;&nbsp;=&nbsp;protiľahlá&nbsp;&divide;&nbsp;priľahlá&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "protiľahlá / priľahlá",
+        "hint": "Pomocou posuvníka zmeníte uhol"
+    },
+    "en": {
+        "_name": "Trigonometry",
+        "angle": "Angle &theta;",
+        "cosDesc": "The blue line is the <strong>adjacent</strong> side &mdash; the horizontal distance from the origin to the base of the perpendicular. cos&nbsp;&theta;&nbsp;=&nbsp;adjacent&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
+        "cosFormula": "adjacent / hypotenuse",
+        "hideProof": "Hide proof",
+        "prove": "Prove",
+        "sinDesc": "The green line is the <strong>opposite</strong> side &mdash; the vertical distance from the point on the circle to the x-axis. sin&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
+        "sinFormula": "opposite / hypotenuse",
+        "tanDesc": "The orange line is drawn at x&nbsp;=&nbsp;1, tangent to the circle. Its height is tan&nbsp;&theta;, since tan&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "opposite / adjacent",
+        "hint": "Use the slider to change the angle"
+    },
+    "lb": {
+        "_name": "Trigonometrie",
+        "angle": "Wénkel &theta;",
+        "hideProof": "Beweis verstoppen",
+        "prove": "Beweisen",
+        "hint": "Benotzt de Slider, fir de Wénkel z'änneren"
+    },
+    "skr-arab": {
+        "_name": "مثلثیات",
+        "angle": "زاویہ &theta;",
+        "cosDesc": "نیلی لکیر <strong>مجاور</strong> ضلع اے &mdash; مبدا توں عمود دے قاعدے تائیں افقی فاصلہ۔ cos&nbsp;&theta;&nbsp;=&nbsp;مجاور&nbsp;&divide;&nbsp;وتر&nbsp;(=&nbsp;1)۔",
+        "cosFormula": "مجاور / وتر",
+        "hideProof": "ثبوت لکاؤ",
+        "prove": "ثابت کرو",
+        "sinDesc": "سبز لکیر <strong>مقابل</strong> ضلع اے &mdash; دائرے تے نقطے توں x-محور تائیں عمودی فاصلہ۔ sin&nbsp;&theta;&nbsp;=&nbsp;مقابل&nbsp;&divide;&nbsp;وتر&nbsp;(=&nbsp;1)۔",
+        "sinFormula": "مقابل / وتر",
+        "tanDesc": "نارنجی لکیر x&nbsp;=&nbsp;1 تے بنائی گئی اے، دائرے کوں مماس۔ ایندی اُچائی tan&nbsp;&theta; اے، کیوں جو tan&nbsp;&theta;&nbsp;=&nbsp;مقابل&nbsp;&divide;&nbsp;مجاور&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;۔",
+        "tanFormula": "مقابل / مجاور",
+        "hint": "زاویہ بدلݨ کیتے سلائیڈر ورتو"
+    },
+    "mk": {
+        "_name": "Тригонометрија",
+        "angle": "Агол &theta;",
+        "cosDesc": "Сината линија е <strong>соседната</strong> страна &mdash; хоризонталното растојание од почетокот до основата на нормалата. cos&nbsp;&theta;&nbsp;=&nbsp;adjacent&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
+        "cosFormula": "соседна / хипотенуза",
+        "hideProof": "Скриј доказ",
+        "prove": "Докажи",
+        "sinDesc": "Зелената линија е <strong>спротивната</strong> страна &mdash; вертикалното растојание од точката на кружницата до x-оската. sin&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;hypotenuse&nbsp;(=&nbsp;1).",
+        "sinFormula": "спротивна / хипотенуза",
+        "tanDesc": "Портокаловата линија е повлечена во x&nbsp;=&nbsp;1, допирна на кружницата. Нејзината висина е tan&nbsp;&theta;, бидејќи tan&nbsp;&theta;&nbsp;=&nbsp;opposite&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "спротивна / соседна",
+        "hint": "Повлечете го лизгачот за да го смените аголот"
+    },
+    "eu": {
+        "_name": "Trigonometria",
+        "angle": "Angelua &theta;",
+        "cosDesc": "Lerro urdina alde <strong>auzokidea</strong> da &mdash; jatorritik elkartzutaren oinarrira dagoen distantzia horizontala. cos&nbsp;&theta;&nbsp;=&nbsp;auzokidea&nbsp;&divide;&nbsp;hipotenisa&nbsp;(=&nbsp;1).",
+        "cosFormula": "auzokidea / hipotenusa",
+        "hideProof": "Froga ezkutatu",
+        "prove": "Frogatu",
+        "sinDesc": "Lerro berdea <strong>aurkako</strong> aldea da &mdash; zirkulu puntutik x-ardatzera dagoen distantzia bertikala sin&nbsp;&theta;&nbsp;=&nbsp;aurkakoa&nbsp;&divide;&nbsp;hipotenusa&nbsp;(=&nbsp;1).",
+        "sinFormula": "aurkakoa / hipotenusa",
+        "tanDesc": "Lerro laranja x&nbsp;=&nbsp;1 denean marrazten da, zirkuluarekiko tangentea. Bere altuera tan&nbsp;&theta; da, tan&nbsp;=&nbsp;aurkakoa&nbsp;&divide;&nbsp;auzokidea&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta; baita.",
+        "tanFormula": "aurkakoa / auzokidea",
+        "hint": "Erabili graduatzailea angelua aldatzeko"
+    },
     "ga": {
         "_name": "Triantánacht",
         "angle": "Uillinn &theta;",
@@ -162,9 +153,18 @@ var messages = /* I18N_START */ {
         "tanFormula": "os coinne / cóngarach",
         "hint": "Úsáid an sleamhnán chun an uillinn a athrú"
     },
-    "ca": {
-        "_name": "Trigonometria",
-        "angle": "Angle &theta;"
+    "fr": {
+        "_name": "Trigonométrie",
+        "angle": "Angle &theta;",
+        "cosDesc": "La ligne bleue est le côté <strong>adjacent</strong> &mdash; la distance horizontale de l'origine à la base de la perpendiculaire. cos&nbsp;&theta;&nbsp;=&nbsp;adyacente&nbsp;&divide;&nbsp;hypoténuse&nbsp;(=&nbsp;1).",
+        "cosFormula": "adjacent / hypoténuse",
+        "hideProof": "Masquer la preuve",
+        "prove": "Prouver",
+        "sinDesc": "La ligne verte est le côté <strong>opposé</strong> &mdash; la distance verticale du point sur le cercle à l'axe x. sin&nbsp;&theta;&nbsp;=&nbsp;opposé&nbsp;&divide;&nbsp;hypoténuse&nbsp;(=&nbsp;1).",
+        "sinFormula": "opposé / hypoténuse",
+        "tanDesc": "La ligne orange est tracée à x&nbsp;=&nbsp;1, tangente au cercle. Sa hauteur est tan&nbsp;&theta;, car tan&nbsp;&theta;&nbsp;=&nbsp;opposé&nbsp;&divide;&nbsp;adjacent&nbsp;=&nbsp;sin&nbsp;&theta;&nbsp;&divide;&nbsp;cos&nbsp;&theta;.",
+        "tanFormula": "opposé / adjacent",
+        "hint": "Utilisez le curseur pour changer l'angle"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';
