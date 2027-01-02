@@ -17,57 +17,57 @@
 
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "ko": {
-        "_name": "외심",
-        "hint": "꼭짓점을 드래그해서 외심을 탐구하세요"
-    },
-    "it": {
-        "_name": "Circumcentro",
-        "hint": "Trascina un vertice qualsiasi per esplorare il circocentro"
-    },
-    "qqq": {
-        "_name": "Name of the circumcentre module",
-        "hint": "Instruction text shown in the footer."
-    },
-    "nl": {
-        "_name": "Middelpunt omgeschreven cirkel",
-        "hint": "Sleep een hoekpunt om het middelpunt van de omgeschreven cirkel te verkennen"
-    },
-    "es": {
-        "_name": "Circuncentro",
-        "hint": "Arrastra un vértice para explorar el circuncentro"
-    },
-    "sk": {
-        "_name": "Stred opísanej kružnice",
-        "hint": "Potiahnutím ľubovoľného vrcholu preskúmate stred opísanej kružnice"
-    },
-    "en": {
-        "_name": "Circumcentre",
-        "hint": "Drag any vertex to explore the circumcentre"
+    "mk": {
+        "_name": "Центар на опишана кружница",
+        "hint": "Повлечете некое теме за да го истражите центарот на опишаната кружница"
     },
     "tr": {
         "_name": "Çevre merkezi",
         "hint": "Herhangi bir köşeyi sürükleyin · Ölçek: 1 cm = 40 px"
     },
-    "skr-arab": {
-        "_name": "گرد مرکز",
-        "hint": "گرد مرکز کوں کھوجݨ کیتے کہیں وی سرے کوں گھسیٹو"
+    "en": {
+        "_name": "Circumcentre",
+        "hint": "Drag any vertex to explore the circumcentre"
     },
-    "mk": {
-        "_name": "Центар на опишана кружница",
-        "hint": "Повлечете некое теме за да го истражите центарот на опишаната кружница"
+    "sk": {
+        "_name": "Stred opísanej kružnice",
+        "hint": "Potiahnutím ľubovoľného vrcholu preskúmate stred opísanej kružnice"
+    },
+    "nl": {
+        "_name": "Middelpunt omgeschreven cirkel",
+        "hint": "Sleep een hoekpunt om het middelpunt van de omgeschreven cirkel te verkennen"
     },
     "eu": {
         "_name": "Zirkunzentroa",
         "hint": "Erpinak mugitu ditzakezu zirkunzentroa ikusteko"
     },
-    "ga": {
-        "_name": "Lár-imlíne",
-        "hint": "Tarraing aon bhuaicphointe chun an t-imlár a iniúchadh"
-    },
     "fr": {
         "_name": "Circoncentre",
         "hint": "Tirez n'importe quel sommet pour explorer le circoncentre"
+    },
+    "it": {
+        "_name": "Circumcentro",
+        "hint": "Trascina un vertice qualsiasi per esplorare il circocentro"
+    },
+    "es": {
+        "_name": "Circuncentro",
+        "hint": "Arrastra un vértice para explorar el circuncentro"
+    },
+    "qqq": {
+        "_name": "Name of the circumcentre module",
+        "hint": "Instruction text shown in the footer."
+    },
+    "skr-arab": {
+        "_name": "گرد مرکز",
+        "hint": "گرد مرکز کوں کھوجݨ کیتے کہیں وی سرے کوں گھسیٹو"
+    },
+    "ko": {
+        "_name": "외심",
+        "hint": "꼭짓점을 드래그해서 외심을 탐구하세요"
+    },
+    "ga": {
+        "_name": "Lár-imlíne",
+        "hint": "Tarraing aon bhuaicphointe chun an t-imlár a iniúchadh"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';

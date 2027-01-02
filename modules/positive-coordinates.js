@@ -4,124 +4,9 @@
   
 /* ── I18N ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ── */
 var messages = /* I18N_START */ {
-    "ca": {
-        "btnNext": "Endavant →",
-        "feedbackCorrect": "✓ Correcte!"
-    },
-    "ko": {
-        "_name": "정수 좌표",
-        "btnChallenge": "🎯 도전",
-        "btnCheck": "확인 ✓",
-        "btnExplore": "🔭 탐색",
-        "btnNext": "다음 →",
-        "feedbackCorrect": "✓ 정답입니다!",
-        "feedbackWrong": "✗ 틀렸습니다. 희미한 별이 정답입니다.",
-        "hintChallenge": "★ 표시를 제시된 좌표로 이동한 후 확인을 클릭하세요",
-        "hintExplore": "★를 클릭하여 이동하세요. 정수 위치에 맞춰집니다",
-        "movePrompt": "★을 다음으로 이동:<br>($1, $2)",
-        "pointLabel": "점수:",
-        "titleExplore": "좌표계를 탐색하세요",
-        "hint": "별을 움직여 좌표를 탐색하세요"
-    },
-    "it": {
-        "_name": "Coordinate intere",
-        "btnNext": "Successivo →",
-        "feedbackCorrect": "✓ Corretto!",
-        "pointLabel": "Punto:"
-    },
-    "qqq": {
-        "_name": "Name of the Positive Coordinates module (integer grid variant)",
-        "btnChallenge": "Button label to switch to challenge mode",
-        "btnCheck": "Button label to check the player's answer",
-        "btnExplore": "Button label to switch to explore mode",
-        "btnNext": "Button label to proceed to the next challenge",
-        "feedbackCorrect": "Feedback shown when the player places the star correctly",
-        "feedbackWrong": "Feedback shown when the player places the star incorrectly",
-        "hintChallenge": "Instruction text shown in challenge mode",
-        "hintExplore": "Instruction text shown in explore mode",
-        "movePrompt": "Prompt telling the player where to move the star. Uses HTML. Parameters: $1 = target X coordinate, $2 = target Y coordinate.",
-        "pointLabel": "Label for the current point coordinates. Followed by coordinate values.",
-        "titleExplore": "Title shown in explore mode",
-        "hint": "Instruction text for the coordinate system interaction"
-    },
-    "nl": {
-        "_name": "Integercoördinaten",
-        "btnChallenge": "🎯 Uitdaging",
-        "btnCheck": "Controleren ✓",
-        "btnExplore": "🔭 Verkennen",
-        "btnNext": "Volgende →",
-        "feedbackCorrect": "✓ Klopt!",
-        "feedbackWrong": "✗ Onjuist. De zwakke ster was het juiste antwoord.",
-        "hintChallenge": "Verplaats ★ naar de voorgestelde coördinaten en klik op Controleren",
-        "hintExplore": "Verplaats ★ door erop te klikken — springt naar hele getallen",
-        "movePrompt": "Verplaats ★ naar:<br>($1, $2)",
-        "pointLabel": "Punt:",
-        "titleExplore": "Verken het coördinatensysteem",
-        "hint": "Verplaats de ster om de coördinaten te verkennen"
-    },
-    "es": {
-        "_name": "Coordenadas positivas",
-        "btnChallenge": "🎯 Reto",
-        "btnCheck": "Comprobar ✓",
-        "btnExplore": "🔭 Explorar",
-        "btnNext": "Siguiente →",
-        "feedbackCorrect": "✓ ¡Correcto!",
-        "feedbackWrong": "✗ Incorrecto. La estrella tenue era la respuesta correcta.",
-        "hintChallenge": "Mueve ★ a las coordenadas propuestas y pulsa Comprobar",
-        "hintExplore": "Mueve ★ haciendo clic en él — se ajusta a enteros",
-        "movePrompt": "Mueve ★ a:<br>($1, $2)",
-        "pointLabel": "Punto:",
-        "titleExplore": "Explorar el sistema de coordenadas",
-        "hint": "Mueve la estrella para explorar las coordenadas"
-    },
-    "sk": {
-        "_name": "Celočíselné súradnice",
-        "btnChallenge": "🎯 Výzva",
-        "btnCheck": "Skontrolovať ✓",
-        "btnExplore": "🔭 Skúmať",
-        "btnNext": "Ďalej →",
-        "feedbackCorrect": "✓ Správne!",
-        "feedbackWrong": "✗ Nesprávne. Správnou odpoveďou bola bledá hviezda.",
-        "hintChallenge": "Presuňte ★ na navrhnuté súradnice a kliknite na Skontrolovať",
-        "hintExplore": "Presuňte ★ kliknutím naň — prichytí sa na celé čísla",
-        "movePrompt": "Presuňte ★ na:<br>($1, $2)",
-        "pointLabel": "Bod:",
-        "titleExplore": "Skúmať súradnicovú sústavu",
-        "hint": "Presúvaním hviezdy skúmajte súradnice"
-    },
-    "en": {
-        "_name": "Integer Coordinates",
-        "btnChallenge": "🎯 Challenge",
-        "btnCheck": "Check ✓",
-        "btnExplore": "🔭 Explore",
-        "btnNext": "Next →",
-        "feedbackCorrect": "✓ Correct!",
-        "feedbackWrong": "✗ Incorrect. The faint star was the correct answer.",
-        "hintChallenge": "Move ★ to the proposed coordinates and click Check",
-        "hintExplore": "Move ★ by clicking on it — it snaps to integers",
-        "movePrompt": "Move ★ to:<br>($1, $2)",
-        "pointLabel": "Point:",
-        "titleExplore": "Explore Coordinate System",
-        "hint": "Move the star to explore coordinates"
-    },
     "lb": {
         "_name": "Ganzzueleg Koordinaten",
         "pointLabel": "Punkt:"
-    },
-    "skr-arab": {
-        "_name": "صحیح مختصات",
-        "btnChallenge": "🎯 چیلنج",
-        "btnCheck": "چیک کرو ✓",
-        "btnExplore": "🔭 کھوج",
-        "btnNext": "اڳلا ←",
-        "feedbackCorrect": "✓ ٹھیک!",
-        "feedbackWrong": "✗ غلط۔ مدھم ستارا ٹھیک جواب ہا۔",
-        "hintChallenge": "★ کوں مجوزہ مختصات تے گھن ونجو تے چیک دباؤ",
-        "hintExplore": "★ تے کلک کر کے اونکوں ہلاو — اوہ صحیح اعداد تے ٹک ویندے",
-        "movePrompt": "★ کوں اتھاں گھن ونجو:<br>($1, $2)",
-        "pointLabel": "نقطہ:",
-        "titleExplore": "مختصاتی نظام دی کھوج",
-        "hint": "ستارے کوں ہلا کے مختصات دی کھوج کرو"
     },
     "mk": {
         "_name": "Целобројни координати",
@@ -138,6 +23,51 @@ var messages = /* I18N_START */ {
         "titleExplore": "Истражете го координатниот систем",
         "hint": "Поместете ја ѕвездата за да истражите координати"
     },
+    "en": {
+        "_name": "Integer Coordinates",
+        "btnChallenge": "🎯 Challenge",
+        "btnCheck": "Check ✓",
+        "btnExplore": "🔭 Explore",
+        "btnNext": "Next →",
+        "feedbackCorrect": "✓ Correct!",
+        "feedbackWrong": "✗ Incorrect. The faint star was the correct answer.",
+        "hintChallenge": "Move ★ to the proposed coordinates and click Check",
+        "hintExplore": "Move ★ by clicking on it — it snaps to integers",
+        "movePrompt": "Move ★ to:<br>($1, $2)",
+        "pointLabel": "Point:",
+        "titleExplore": "Explore Coordinate System",
+        "hint": "Move the star to explore coordinates"
+    },
+    "sk": {
+        "_name": "Celočíselné súradnice",
+        "btnChallenge": "🎯 Výzva",
+        "btnCheck": "Skontrolovať ✓",
+        "btnExplore": "🔭 Skúmať",
+        "btnNext": "Ďalej →",
+        "feedbackCorrect": "✓ Správne!",
+        "feedbackWrong": "✗ Nesprávne. Správnou odpoveďou bola bledá hviezda.",
+        "hintChallenge": "Presuňte ★ na navrhnuté súradnice a kliknite na Skontrolovať",
+        "hintExplore": "Presuňte ★ kliknutím naň — prichytí sa na celé čísla",
+        "movePrompt": "Presuňte ★ na:<br>($1, $2)",
+        "pointLabel": "Bod:",
+        "titleExplore": "Skúmať súradnicovú sústavu",
+        "hint": "Presúvaním hviezdy skúmajte súradnice"
+    },
+    "nl": {
+        "_name": "Integercoördinaten",
+        "btnChallenge": "🎯 Uitdaging",
+        "btnCheck": "Controleren ✓",
+        "btnExplore": "🔭 Verkennen",
+        "btnNext": "Volgende →",
+        "feedbackCorrect": "✓ Klopt!",
+        "feedbackWrong": "✗ Onjuist. De zwakke ster was het juiste antwoord.",
+        "hintChallenge": "Verplaats ★ naar de voorgestelde coördinaten en klik op Controleren",
+        "hintExplore": "Verplaats ★ door erop te klikken — springt naar hele getallen",
+        "movePrompt": "Verplaats ★ naar:<br>($1, $2)",
+        "pointLabel": "Punt:",
+        "titleExplore": "Verken het coördinatensysteem",
+        "hint": "Verplaats de ster om de coördinaten te verkennen"
+    },
     "eu": {
         "_name": "Koordenatu positiboak",
         "btnChallenge": "🎯 Erronka",
@@ -152,6 +82,87 @@ var messages = /* I18N_START */ {
         "pointLabel": "Puntua:",
         "titleExplore": "Esploratu koordenatuen sistema",
         "hint": "Mugitu izarra koordenatuak aztertzeko"
+    },
+    "fr": {
+        "_name": "Coordonnées entières",
+        "btnChallenge": "🎯 Défi",
+        "btnCheck": "Vérifier ✓",
+        "btnExplore": "🔭 Explorer",
+        "btnNext": "Suivant →",
+        "feedbackCorrect": "✓ Correct !",
+        "feedbackWrong": "✗ Incorrect. L'étoile pâle était la bonne réponse.",
+        "hintChallenge": "Déplacez ★ vers les coordonnées proposées et cliquez sur Vérifier",
+        "hintExplore": "Déplacez ★ en cliquant dessus — il s'accroche aux entiers",
+        "movePrompt": "Déplacez ★ vers :<br>($1, $2)",
+        "pointLabel": "Point :",
+        "titleExplore": "Explorer le système de coordonnées",
+        "hint": "Déplacez l'étoile pour explorer les coordonnées"
+    },
+    "it": {
+        "_name": "Coordinate intere",
+        "btnNext": "Successivo →",
+        "feedbackCorrect": "✓ Corretto!",
+        "pointLabel": "Punto:"
+    },
+    "es": {
+        "_name": "Coordenadas positivas",
+        "btnChallenge": "🎯 Reto",
+        "btnCheck": "Comprobar ✓",
+        "btnExplore": "🔭 Explorar",
+        "btnNext": "Siguiente →",
+        "feedbackCorrect": "✓ ¡Correcto!",
+        "feedbackWrong": "✗ Incorrecto. La estrella tenue era la respuesta correcta.",
+        "hintChallenge": "Mueve ★ a las coordenadas propuestas y pulsa Comprobar",
+        "hintExplore": "Mueve ★ haciendo clic en él — se ajusta a enteros",
+        "movePrompt": "Mueve ★ a:<br>($1, $2)",
+        "pointLabel": "Punto:",
+        "titleExplore": "Explorar el sistema de coordenadas",
+        "hint": "Mueve la estrella para explorar las coordenadas"
+    },
+    "qqq": {
+        "_name": "Name of the Positive Coordinates module (integer grid variant)",
+        "btnChallenge": "Button label to switch to challenge mode",
+        "btnCheck": "Button label to check the player's answer",
+        "btnExplore": "Button label to switch to explore mode",
+        "btnNext": "Button label to proceed to the next challenge",
+        "feedbackCorrect": "Feedback shown when the player places the star correctly",
+        "feedbackWrong": "Feedback shown when the player places the star incorrectly",
+        "hintChallenge": "Instruction text shown in challenge mode",
+        "hintExplore": "Instruction text shown in explore mode",
+        "movePrompt": "Prompt telling the player where to move the star. Uses HTML. Parameters: $1 = target X coordinate, $2 = target Y coordinate.",
+        "pointLabel": "Label for the current point coordinates. Followed by coordinate values.",
+        "titleExplore": "Title shown in explore mode",
+        "hint": "Instruction text for the coordinate system interaction"
+    },
+    "skr-arab": {
+        "_name": "صحیح مختصات",
+        "btnChallenge": "🎯 چیلنج",
+        "btnCheck": "چیک کرو ✓",
+        "btnExplore": "🔭 کھوج",
+        "btnNext": "اڳلا ←",
+        "feedbackCorrect": "✓ ٹھیک!",
+        "feedbackWrong": "✗ غلط۔ مدھم ستارا ٹھیک جواب ہا۔",
+        "hintChallenge": "★ کوں مجوزہ مختصات تے گھن ونجو تے چیک دباؤ",
+        "hintExplore": "★ تے کلک کر کے اونکوں ہلاو — اوہ صحیح اعداد تے ٹک ویندے",
+        "movePrompt": "★ کوں اتھاں گھن ونجو:<br>($1, $2)",
+        "pointLabel": "نقطہ:",
+        "titleExplore": "مختصاتی نظام دی کھوج",
+        "hint": "ستارے کوں ہلا کے مختصات دی کھوج کرو"
+    },
+    "ko": {
+        "_name": "정수 좌표",
+        "btnChallenge": "🎯 도전",
+        "btnCheck": "확인 ✓",
+        "btnExplore": "🔭 탐색",
+        "btnNext": "다음 →",
+        "feedbackCorrect": "✓ 정답입니다!",
+        "feedbackWrong": "✗ 틀렸습니다. 희미한 별이 정답입니다.",
+        "hintChallenge": "★ 표시를 제시된 좌표로 이동한 후 확인을 클릭하세요",
+        "hintExplore": "★를 클릭하여 이동하세요. 정수 위치에 맞춰집니다",
+        "movePrompt": "★을 다음으로 이동:<br>($1, $2)",
+        "pointLabel": "점수:",
+        "titleExplore": "좌표계를 탐색하세요",
+        "hint": "별을 움직여 좌표를 탐색하세요"
     },
     "ga": {
         "_name": "Comhordanáidí Slánuimhreacha",
@@ -168,20 +179,9 @@ var messages = /* I18N_START */ {
         "titleExplore": "Iniúchadh a dhéanamh ar an gCóras Comhordanáidí",
         "hint": "Bog an réalta chun comhordanáidí a iniúchadh"
     },
-    "fr": {
-        "_name": "Coordonnées entières",
-        "btnChallenge": "🎯 Défi",
-        "btnCheck": "Vérifier ✓",
-        "btnExplore": "🔭 Explorer",
-        "btnNext": "Suivant →",
-        "feedbackCorrect": "✓ Correct !",
-        "feedbackWrong": "✗ Incorrect. L'étoile pâle était la bonne réponse.",
-        "hintChallenge": "Déplacez ★ vers les coordonnées proposées et cliquez sur Vérifier",
-        "hintExplore": "Déplacez ★ en cliquant dessus — il s'accroche aux entiers",
-        "movePrompt": "Déplacez ★ vers :<br>($1, $2)",
-        "pointLabel": "Point :",
-        "titleExplore": "Explorer le système de coordonnées",
-        "hint": "Déplacez l'étoile pour explorer les coordonnées"
+    "ca": {
+        "btnNext": "Endavant →",
+        "feedbackCorrect": "✓ Correcte!"
     }
 } /* I18N_END */
 var lang = (window.mw && mw.config.get('wgUserLanguage')) || 'en';
